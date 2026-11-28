@@ -56,6 +56,9 @@ export function coreEntries(): SitemapEntry[] {
       ? [{ path: '/mimecast-email-verification', lastModified: '2026-08-02' }]
       : []),
     { path: '/email-checker', lastModified: '2026-09-18' },
+    { path: '/bounce-email-checker', lastModified: '2026-11-29' },
+    { path: '/active-email-checker', lastModified: '2026-11-29' },
+    { path: '/fake-email-checker', lastModified: '2026-11-29' },
     { path: '/email-header-analyzer', lastModified: '2026-11-28' },
     { path: '/spf-flattener', lastModified: '2026-11-28' },
     { path: '/role-account-checker', lastModified: '2026-11-28' },

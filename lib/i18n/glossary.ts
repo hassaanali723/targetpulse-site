@@ -9,8 +9,8 @@ export const GLOSSARY_HUB: Record<Locale, string> = {
   en: '/glossary', it: '/it/glossario', de: '/de/glossar', es: '/es/glosario', 'pt-br': '/pt-br/glossario', fr: '/fr/glossaire', nl: '/nl/woordenlijst', pl: '/pl/slownik', id: '/id/glosarium', ja: '/ja/glossary', ko: '/ko/glossary', tr: '/tr/sozluk',
 }
 
-export type GlossaryCategory = 'results' | 'bounces' | 'authentication' | 'deliverability' | 'lists' | 'blacklists' | 'infrastructure'
-export const GLOSSARY_CATEGORIES: GlossaryCategory[] = ['results', 'bounces', 'authentication', 'deliverability', 'lists', 'blacklists', 'infrastructure']
+export type GlossaryCategory = 'basics' | 'results' | 'bounces' | 'authentication' | 'deliverability' | 'lists' | 'blacklists' | 'infrastructure' | 'marketing'
+export const GLOSSARY_CATEGORIES: GlossaryCategory[] = ['basics', 'results', 'bounces', 'authentication', 'deliverability', 'lists', 'blacklists', 'infrastructure', 'marketing']
 
 /** English slug -> category and the slug used in each other language. */
 export const GLOSSARY_TERMS: Record<string, { category: GlossaryCategory; it: string; de: string; es: string; 'pt-br': string; fr: string; nl: string; pl: string; id: string; ja: string; ko: string; tr: string }> = {
@@ -74,6 +74,22 @@ export const GLOSSARY_TERMS: Record<string, { category: GlossaryCategory; it: st
   'mta': { category: 'infrastructure', it: 'mail-transfer-agent', de: 'mail-transfer-agent', es: 'agente-de-transferencia-de-correo', 'pt-br': 'agente-de-transferencia-de-e-mail', fr: 'agent-de-transfert-de-courrier', nl: 'mail-transfer-agent', pl: 'mail-transfer-agent', id: 'mail-transfer-agent', ja: 'mta', ko: 'mta', tr: 'mail-transfer-agent' },
   'esp': { category: 'infrastructure', it: 'email-service-provider', de: 'e-mail-service-provider', es: 'proveedor-de-servicios-de-correo', 'pt-br': 'provedor-de-e-mail', fr: 'fournisseur-de-service-email', nl: 'e-mailserviceprovider', pl: 'dostawca-uslug-email', id: 'penyedia-layanan-email', ja: 'esp', ko: 'esp', tr: 'e-posta-servis-saglayicisi' },
   'secure-email-gateway': { category: 'infrastructure', it: 'secure-email-gateway', de: 'secure-email-gateway', es: 'secure-email-gateway', 'pt-br': 'secure-email-gateway', fr: 'passerelle-de-messagerie-securisee', nl: 'secure-email-gateway', pl: 'secure-email-gateway', id: 'secure-email-gateway', ja: 'secure-email-gateway', ko: 'secure-email-gateway', tr: 'guvenli-e-posta-ag-gecidi' },
+  // BillionVerify gap batch 1 (2026-11-29). English only so far: the other
+  // slugs are placeholders until each term is translated.
+  'undisclosed-recipients': { category: 'basics', it: 'undisclosed-recipients', de: 'undisclosed-recipients', es: 'undisclosed-recipients', 'pt-br': 'undisclosed-recipients', fr: 'undisclosed-recipients', nl: 'undisclosed-recipients', pl: 'undisclosed-recipients', id: 'undisclosed-recipients', ja: 'undisclosed-recipients', ko: 'undisclosed-recipients', tr: 'undisclosed-recipients' },
+  'email-sender': { category: 'basics', it: 'email-sender', de: 'email-sender', es: 'email-sender', 'pt-br': 'email-sender', fr: 'email-sender', nl: 'email-sender', pl: 'email-sender', id: 'email-sender', ja: 'email-sender', ko: 'email-sender', tr: 'email-sender' },
+  'web-based-email': { category: 'basics', it: 'web-based-email', de: 'web-based-email', es: 'web-based-email', 'pt-br': 'web-based-email', fr: 'web-based-email', nl: 'web-based-email', pl: 'web-based-email', id: 'web-based-email', ja: 'web-based-email', ko: 'web-based-email', tr: 'web-based-email' },
+  'email-alias': { category: 'basics', it: 'email-alias', de: 'email-alias', es: 'email-alias', 'pt-br': 'email-alias', fr: 'email-alias', nl: 'email-alias', pl: 'email-alias', id: 'email-alias', ja: 'email-alias', ko: 'email-alias', tr: 'email-alias' },
+  'mailto': { category: 'basics', it: 'mailto', de: 'mailto', es: 'mailto', 'pt-br': 'mailto', fr: 'mailto', nl: 'mailto', pl: 'mailto', id: 'mailto', ja: 'mailto', ko: 'mailto', tr: 'mailto' },
+  'inbound-email': { category: 'basics', it: 'inbound-email', de: 'inbound-email', es: 'inbound-email', 'pt-br': 'inbound-email', fr: 'inbound-email', nl: 'inbound-email', pl: 'inbound-email', id: 'inbound-email', ja: 'inbound-email', ko: 'inbound-email', tr: 'inbound-email' },
+  'email-otp': { category: 'basics', it: 'email-otp', de: 'email-otp', es: 'email-otp', 'pt-br': 'email-otp', fr: 'email-otp', nl: 'email-otp', pl: 'email-otp', id: 'email-otp', ja: 'email-otp', ko: 'email-otp', tr: 'email-otp' },
+  'burner-email': { category: 'results', it: 'burner-email', de: 'burner-email', es: 'burner-email', 'pt-br': 'burner-email', fr: 'burner-email', nl: 'burner-email', pl: 'burner-email', id: 'burner-email', ja: 'burner-email', ko: 'burner-email', tr: 'burner-email' },
+  'email-loop': { category: 'infrastructure', it: 'email-loop', de: 'email-loop', es: 'email-loop', 'pt-br': 'email-loop', fr: 'email-loop', nl: 'email-loop', pl: 'email-loop', id: 'email-loop', ja: 'email-loop', ko: 'email-loop', tr: 'email-loop' },
+  'email-archiving': { category: 'infrastructure', it: 'email-archiving', de: 'email-archiving', es: 'email-archiving', 'pt-br': 'email-archiving', fr: 'email-archiving', nl: 'email-archiving', pl: 'email-archiving', id: 'email-archiving', ja: 'email-archiving', ko: 'email-archiving', tr: 'email-archiving' },
+  'dynamic-email': { category: 'marketing', it: 'dynamic-email', de: 'dynamic-email', es: 'dynamic-email', 'pt-br': 'dynamic-email', fr: 'dynamic-email', nl: 'dynamic-email', pl: 'dynamic-email', id: 'dynamic-email', ja: 'dynamic-email', ko: 'dynamic-email', tr: 'dynamic-email' },
+  'email-rendering': { category: 'marketing', it: 'email-rendering', de: 'email-rendering', es: 'email-rendering', 'pt-br': 'email-rendering', fr: 'email-rendering', nl: 'email-rendering', pl: 'email-rendering', id: 'email-rendering', ja: 'email-rendering', ko: 'email-rendering', tr: 'email-rendering' },
+  'email-preference-center': { category: 'marketing', it: 'email-preference-center', de: 'email-preference-center', es: 'email-preference-center', 'pt-br': 'email-preference-center', fr: 'email-preference-center', nl: 'email-preference-center', pl: 'email-preference-center', id: 'email-preference-center', ja: 'email-preference-center', ko: 'email-preference-center', tr: 'email-preference-center' },
+  'order-confirmation-email': { category: 'marketing', it: 'order-confirmation-email', de: 'order-confirmation-email', es: 'order-confirmation-email', 'pt-br': 'order-confirmation-email', fr: 'order-confirmation-email', nl: 'order-confirmation-email', pl: 'order-confirmation-email', id: 'order-confirmation-email', ja: 'order-confirmation-email', ko: 'order-confirmation-email', tr: 'order-confirmation-email' },
 }
 
 /** The English slug for a localized slug, or undefined. */
@@ -91,7 +107,8 @@ export function glossaryLocalSlug(en: string, locale: Locale): string {
 // One cluster per term. Spread into CLUSTERS in lib/i18n/clusters.ts.
 export const GLOSSARY_CLUSTERS = {
   glossary: { en: '/glossary', it: '/it/glossario', de: '/de/glossar', es: '/es/glosario', 'pt-br': '/pt-br/glossario', fr: '/fr/glossaire', nl: '/nl/woordenlijst', pl: '/pl/slownik', id: '/id/glosarium', ja: '/ja/glossary', ko: '/ko/glossary', tr: '/tr/sozluk' },
-  glossValidEmail: { en: '/glossary/valid-email', it: '/it/glossario/email-valida', de: '/de/glossar/gueltige-e-mail-adresse', es: '/es/glosario/correo-valido', 'pt-br': '/pt-br/glossario/e-mail-valido', fr: '/fr/glossaire/adresse-mail-valide', nl: '/nl/woordenlijst/geldig-e-mailadres', pl: '/pl/slownik/prawidlowy-adres-email', id: '/id/glosarium/email-valid', ja: '/ja/glossary/valid-email', ko: '/ko/glossary/valid-email', tr: '/tr/sozluk/gecerli-e-posta' },
+  // English only until translated (2026-11-29); localized slugs are in GLOSSARY_TERMS.
+  glossValidEmail: { en: '/glossary/valid-email' },
   glossInvalidEmail: { en: '/glossary/invalid-email', it: '/it/glossario/email-non-valida', de: '/de/glossar/ungueltige-e-mail-adresse', es: '/es/glosario/correo-no-valido', 'pt-br': '/pt-br/glossario/e-mail-invalido', fr: '/fr/glossaire/adresse-mail-invalide', nl: '/nl/woordenlijst/ongeldig-e-mailadres', pl: '/pl/slownik/nieprawidlowy-adres-email', id: '/id/glosarium/email-tidak-valid', ja: '/ja/glossary/invalid-email', ko: '/ko/glossary/invalid-email', tr: '/tr/sozluk/gecersiz-e-posta' },
   glossRiskyEmail: { en: '/glossary/risky-email', it: '/it/glossario/email-rischiosa', de: '/de/glossar/riskante-e-mail', es: '/es/glosario/correo-arriesgado', 'pt-br': '/pt-br/glossario/e-mail-arriscado', fr: '/fr/glossaire/email-risque', nl: '/nl/woordenlijst/riskant-e-mailadres', pl: '/pl/slownik/ryzykowny-adres-email', id: '/id/glosarium/email-berisiko', ja: '/ja/glossary/risky-email', ko: '/ko/glossary/risky-email', tr: '/tr/sozluk/riskli-e-posta' },
   glossUnknownEmailResult: { en: '/glossary/unknown-email-result', it: '/it/glossario/risultato-sconosciuto', de: '/de/glossar/unbekanntes-ergebnis', es: '/es/glosario/resultado-desconocido', 'pt-br': '/pt-br/glossario/resultado-desconhecido', fr: '/fr/glossaire/resultat-inconnu', nl: '/nl/woordenlijst/onbekend-resultaat', pl: '/pl/slownik/nieznany-wynik', id: '/id/glosarium/hasil-tidak-diketahui', ja: '/ja/glossary/unknown-email-result', ko: '/ko/glossary/unknown-email-result', tr: '/tr/sozluk/bilinmeyen-sonuc' },
@@ -151,4 +168,21 @@ export const GLOSSARY_CLUSTERS = {
   glossMta: { en: '/glossary/mta', it: '/it/glossario/mail-transfer-agent', de: '/de/glossar/mail-transfer-agent', es: '/es/glosario/agente-de-transferencia-de-correo', 'pt-br': '/pt-br/glossario/agente-de-transferencia-de-e-mail', fr: '/fr/glossaire/agent-de-transfert-de-courrier', nl: '/nl/woordenlijst/mail-transfer-agent', pl: '/pl/slownik/mail-transfer-agent', id: '/id/glosarium/mail-transfer-agent', ja: '/ja/glossary/mta', ko: '/ko/glossary/mta', tr: '/tr/sozluk/mail-transfer-agent' },
   glossEsp: { en: '/glossary/esp', it: '/it/glossario/email-service-provider', de: '/de/glossar/e-mail-service-provider', es: '/es/glosario/proveedor-de-servicios-de-correo', 'pt-br': '/pt-br/glossario/provedor-de-e-mail', fr: '/fr/glossaire/fournisseur-de-service-email', nl: '/nl/woordenlijst/e-mailserviceprovider', pl: '/pl/slownik/dostawca-uslug-email', id: '/id/glosarium/penyedia-layanan-email', ja: '/ja/glossary/esp', ko: '/ko/glossary/esp', tr: '/tr/sozluk/e-posta-servis-saglayicisi' },
   glossSecureEmailGateway: { en: '/glossary/secure-email-gateway', it: '/it/glossario/secure-email-gateway', de: '/de/glossar/secure-email-gateway', es: '/es/glosario/secure-email-gateway', 'pt-br': '/pt-br/glossario/secure-email-gateway', fr: '/fr/glossaire/passerelle-de-messagerie-securisee', nl: '/nl/woordenlijst/secure-email-gateway', pl: '/pl/slownik/secure-email-gateway', id: '/id/glosarium/secure-email-gateway', ja: '/ja/glossary/secure-email-gateway', ko: '/ko/glossary/secure-email-gateway', tr: '/tr/sozluk/guvenli-e-posta-ag-gecidi' },
+  // BillionVerify gap batch 1 (2026-11-29). English only: the language
+  // switcher links every path listed here, so add the other languages when
+  // each term is translated (slugs are in GLOSSARY_TERMS).
+  glossUndisclosedRecipients: { en: '/glossary/undisclosed-recipients' },
+  glossEmailSender: { en: '/glossary/email-sender' },
+  glossWebBasedEmail: { en: '/glossary/web-based-email' },
+  glossEmailAlias: { en: '/glossary/email-alias' },
+  glossMailto: { en: '/glossary/mailto' },
+  glossInboundEmail: { en: '/glossary/inbound-email' },
+  glossEmailOtp: { en: '/glossary/email-otp' },
+  glossBurnerEmail: { en: '/glossary/burner-email' },
+  glossEmailLoop: { en: '/glossary/email-loop' },
+  glossEmailArchiving: { en: '/glossary/email-archiving' },
+  glossDynamicEmail: { en: '/glossary/dynamic-email' },
+  glossEmailRendering: { en: '/glossary/email-rendering' },
+  glossEmailPreferenceCenter: { en: '/glossary/email-preference-center' },
+  glossOrderConfirmationEmail: { en: '/glossary/order-confirmation-email' },
 } satisfies Record<string, Cluster>
