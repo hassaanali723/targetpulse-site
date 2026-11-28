@@ -12,6 +12,7 @@ import {
 } from '@/lib/competitorPricing'
 import { getStrings, type L10nLocale } from '@/lib/i18n/strings'
 import type { AltFacts, AltWideUi } from '@/lib/i18n/altBrands/types'
+import { CMP_FACTS } from '@/lib/i18n/comparePairsL10n/facts'
 import * as brands_it from '@/lib/i18n/altBrands/it/facts'
 import * as brands_es from '@/lib/i18n/altBrands/es/facts'
 import * as brands_ptbr from '@/lib/i18n/altBrands/pt-br/facts'
@@ -548,7 +549,7 @@ export const ALT_UI: Record<L10nLocale, AltUi> = {
       chargesUnknown: '不明の結果への課金',
       accuracy: '正確性の主張',
     },
-    gateways: (n) => `${n}種類のゲートウェイ`,
+    gateways: (n) => `${n}のゲートウェイ`,
     verdictHead: ['結果', '意味'],
     verdicts: [
       ['配信可能', 'メールボックスが存在し、メールを受け付けます'],
@@ -670,7 +671,7 @@ export const ALT_UI: Record<L10nLocale, AltUi> = {
       resolved: 'sonuç verilen catch-all adres oranı',
       accuracy: 'ölçülen genel doğruluk',
       source: (n) => `${n} rakamları, ${LEADMAGIC_BENCHMARK.publisher} tarafından ${LM_DATE.tr} tarihinde yayınlanan bir testten alınmıştır. Testte 10.000 gerçek B2B e-posta adresi kullanıldı ve bunların %28'i catch-all alan adlarındaydı.`,
-      caveat: 'Bu testi, rakip bir e-posta doğrulama aracı satan LeadMagic yayınladı. LeadMagic kendi sonuçlarında kendini birinci sıraya koydu. Bu testi tarafsız bir çalışma olarak değil, bir satıcının yaptığı test olarak okuyun. Giggal.ai bu testte ölçülen araçlar arasında değildi.',
+      caveat: 'Bu testi, rakip bir e-posta doğrulama aracı satan LeadMagic yayınladı. LeadMagic kendi sonuçlarında kendini birinci sıraya koydu. Bu testi tarafsız bir çalışma olarak değil, bir sağlayıcının yaptığı test olarak okuyun. Giggal.ai bu testte ölçülen araçlar arasında değildi.',
     },
     heroCta: '1.000 krediyle ücretsiz başlayın',
     compareAll: 'Tüm doğrulama araçlarını karşılaştırın (İngilizce)',
@@ -1015,6 +1016,12 @@ const BRAND_MODULES: Partial<Record<L10nLocale, { FACTS: Record<string, AltFacts
 for (const [loc, mod] of Object.entries(BRAND_MODULES) as [L10nLocale, { FACTS: Record<string, AltFacts>; WIDE_UI: AltWideUi | null }][]) {
   for (const [slug, f] of Object.entries(mod.FACTS)) FACTS[slug] = { ...FACTS[slug], [loc]: f }
   if (mod.WIDE_UI) ALT_WIDE_UI[loc] = mod.WIDE_UI
+}
+
+// The localized compare pages (lib/i18n/comparePairsL10n) add brands that have
+// no translated alternative page. They never replace facts already set above.
+for (const [loc, facts] of Object.entries(CMP_FACTS) as [L10nLocale, Record<string, AltFacts>][]) {
+  for (const [slug, f] of Object.entries(facts)) if (!FACTS[slug]?.[loc]) FACTS[slug] = { ...FACTS[slug], [loc]: f }
 }
 
 /** The competitor with its words translated; numbers untouched. */

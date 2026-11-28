@@ -8,6 +8,8 @@ import { tierAt, giggalTierAt, type Competitor } from '@/lib/competitorPricing'
 import { CLUSTERS, type ClusterId } from '@/lib/i18n/clusters'
 import type { L10nLocale } from '@/lib/i18n/strings'
 import { ALT_UI, giggalFacts, localizedCompetitor, usdL } from '@/lib/i18n/alternativesL10n'
+import { getProfile } from '@/lib/compareProfiles'
+import { CMP_L10N_PAIRS, compareContentL10n, compareUiL10n } from '@/lib/i18n/comparePairsL10n'
 
 /** The URL segment that holds comparison pages in each language. */
 export const COMPARE_SEGMENT: Record<L10nLocale, string> = {
@@ -24,17 +26,28 @@ export const COMPARE_SEGMENT: Record<L10nLocale, string> = {
   tr: 'karsilastirma',
 }
 
+const clusterIdOf = (versus: string) =>
+  ('cmp' + versus.split('-vs-').map((s) => s[0].toUpperCase() + s.slice(1)).join('')) as ClusterId
+
 const PAIRS: { versus: string; cluster: ClusterId }[] = [
   { versus: 'zerobounce-vs-neverbounce', cluster: 'cmpZerobounceNeverbounce' },
   { versus: 'zerobounce-vs-hunter', cluster: 'cmpZerobounceHunter' },
   { versus: 'neverbounce-vs-hunter', cluster: 'cmpNeverbounceHunter' },
+  // 2026-11-28: the hand-written pairs (lib/i18n/comparePairsL10n).
+  ...CMP_L10N_PAIRS.map((versus) => ({ versus, cluster: clusterIdOf(versus) })),
 ]
 
-/** The localized pairs of one language (only those whose cluster lists it). */
+/**
+ * The localized pairs of one language: those whose cluster lists it and, for
+ * the hand-written pairs, whose text exists in that language.
+ */
 export function comparePairs(locale: L10nLocale): { versus: string; cluster: ClusterId; path: string }[] {
+  const handWritten = new Set<string>(CMP_L10N_PAIRS)
   return PAIRS.flatMap((p) => {
     const path = (CLUSTERS[p.cluster] as Record<string, string | undefined>)[locale]
-    return path ? [{ ...p, path }] : []
+    if (!path) return []
+    if (handWritten.has(p.versus) && !compareContentL10n(locale, p.versus)) return []
+    return [{ ...p, path }]
   })
 }
 
@@ -276,7 +289,7 @@ const LANG: Record<L10nLocale, Lang> = {
     og: (A, B) => `${A} vs ${B}, y dónde queda Giggal.ai`,
     ui: {
       tableHeading: (A, B) => `Cómo se comparan ${A}, ${B} y Giggal.ai`,
-      tableNote: 'Cada precio y condición de esta tabla viene de los precios publicados por el proveedor. Si una herramienta no vende por volumen, la celda muestra "Bajo presupuesto", "Por usuario" o el precio de su plan mensual.',
+      tableNote: 'Cada precio y condición de esta tabla viene de los precios publicados por el proveedor. Si una herramienta no vende por volumen, la celda muestra "Precio bajo petición", "Por usuario" o el precio de su plan mensual.',
       promoHeading: 'Por qué los equipos eligen Giggal.ai en lugar de ambos',
       promo: (A, B) => `${A} y ${B} dejan sin confirmar un montón de direcciones catch-all y protegidas por gateways. Giggal.ai devuelve un resultado real en ellas a 1 crédito fijo, verifica detrás de 15 secure email gateways y publica un precio fijo de 9,90 $ por 10.000 con créditos que no caducan nunca.`,
       promoCta: 'Verifica 1.000 correos gratis',
@@ -448,7 +461,7 @@ const LANG: Record<L10nLocale, Lang> = {
     edges: [
       'Giggal.ai rozstrzyga adresy catch-all i zwraca prawdziwy wynik, dostarczalny albo niedostarczalny, za stały 1 kredyt za adres.',
       'Giggal.ai publikuje stałą cenę za użycie: 9,90 USD przy 10 000, 76 USD przy 100 000 i 680 USD przy milionie, z kredytami, które nigdy nie wygasają.',
-      'Giggal.ai rozpoznaje 15 konkretnych bramek bezpieczeństwa poczty (secure email gateway), w tym Mimecast, Proofpoint i Barracuda, i zwraca prawdziwy wynik dla adresów za nimi.',
+      'Giggal.ai rozpoznaje 15 wymienionych z nazwy bramek bezpieczeństwa poczty (secure email gateway), w tym Mimecast, Proofpoint i Barracuda, i zwraca prawdziwy wynik dla adresów za nimi.',
       'Kredyty Giggal.ai nigdy nie wygasają, za wyniki nieznane nie płacisz, a każda lista startuje z 1000 darmowych kredytów bez karty.',
     ],
     faqs: (A, B, a, b, pa, pb, ps) => [
@@ -551,7 +564,7 @@ const LANG: Record<L10nLocale, Lang> = {
       'Giggal.aiのクレジットに有効期限はなく、不明の結果には課金しません。どのリストも、無料クレジット1,000件で始められます。クレジットカードは不要です。',
     ],
     faqs: (A, B, a, b, pa, pb, ps) => [
-      { q: `${A}と${B}のどちらを選ぶべきですか？`, a: `リストによって違います。${A}は、${pa.bestFor}に向いています。${B}は、${pb.bestFor}に向いています。キャッチオールドメインのアドレスの判定と、セキュアメールゲートウェイへの対応がもっとも重要なら、Giggal.aiは10,000件US$9.90で両方に対応します。` },
+      { q: `${A}と${B}のどちらを選ぶべきですか？`, a: `リストによって違います。${A}は、${pa.bestFor}に向いています。${B}は、${pb.bestFor}に向いています。キャッチオールドメインのアドレスに結果を出すことと、セキュアメールゲートウェイへの対応がもっとも重要なら、Giggal.aiは10,000件US$9.90で両方に対応します。` },
       { q: `${A}と${B}の料金はどのくらい違いますか？`, a: `${ps[0]}。${ps[1]}。Giggal.aiは10,000件でUS$9.90、100,000件でUS$76、100万件でUS$680で、クレジットに有効期限はありません。` },
       { q: `${A}や${B}は、キャッチオールドメインのアドレスに結果を出せますか？`, a: `${LANG.ja.caResolve(a)}。${LANG.ja.caResolve(b)}。Giggal.aiは、キャッチオールドメインのアドレスに配信可能か配信不可かのはっきりした結果を返します。料金はメールアドレス1件あたり1クレジットで一定です。15のセキュアメールゲートウェイの背後のアドレスも検証します。` },
       { q: `${A}や${B}より良い選択肢はありますか？`, a: 'Giggal.aiは、両者が結果を出せないことの多い難しいアドレスのために作られています。キャッチオールドメインのアドレスにメールアドレス1件あたり1クレジットの一定料金ではっきりした結果を返し、15のセキュアメールゲートウェイの背後のアドレスも検証します。10,000件US$9.90の固定料金を公開しており、クレジットに有効期限はありません。無料クレジット1,000件でリストを試せます。クレジットカードは不要です。' },
@@ -647,7 +660,7 @@ const LANG: Record<L10nLocale, Lang> = {
     intro: (A, B, pa, pb) => `${A} ile ${B} arasındaki seçim, çoğu zaman her aracın listenizde gerçekten sorun çıkaran adresleri nasıl ele aldığına bağlıdır. ${A}, ${pa.oneLiner} ${B}, ${pb.oneLiner} Aşağıda iki aracın fiyatlarını, catch-all adreslerle ne yaptıklarını ve hangi doğruluğu iddia ettiklerini görebilirsiniz. Aynı listede Giggal.ai'ın nerede durduğunu da gösteriyoruz. Böylece karşılaştırma için üçüncü bir rakamınız olur.`,
     sections: (A, B, a, b, pa, pb, ps) => [
       { heading: `${A} ve ${B} catch-all adresleri nasıl ele alır`, prose: `${A} ${pa.catchAllApproach} ${B} ${pb.catchAllApproach} Catch-all alan adları her isme gelen e-postayı kabul eder. Bu yüzden normal bir kontrol, gerçek bir posta kutusunu var olmayan bir posta kutusundan ayıramaz. Listeler geçerli kişileri çoğu zaman bu noktada fark edilmeden kaybeder.`, label: "Giggal.ai'ın catch-all yaklaşımı:" },
-      { heading: `${A} ve ${B} fiyat karşılaştırması`, prose: `${ps[0]}. ${ps[1]}. İki rakam da her satıcının kendi yayınladığı fiyatlardan alınmıştır. Bunları her ay gönderdiğiniz e-posta sayısıyla karşılaştırın.`, label: "Giggal.ai'ın fiyatı:" },
+      { heading: `${A} ve ${B} fiyat karşılaştırması`, prose: `${ps[0]}. ${ps[1]}. İki rakam da her sağlayıcının kendi yayınladığı fiyatlardan alınmıştır. Bunları her ay gönderdiğiniz e-posta sayısıyla karşılaştırın.`, label: "Giggal.ai'ın fiyatı:" },
       { heading: 'Güvenli e-posta ağ geçidi (SEG) desteği', prose: `Kurumsal alan adlarında Mimecast, Proofpoint veya Barracuda gibi bir ağ geçidi çoğu zaman posta kutusunun önünde durur ve normal kontrolü engeller. ${A} ${a.advertisesSegSupport ? 'bu ağ geçitlerinin arkasında doğrulama yaptığını belirtir' : 'bu ağ geçitlerini kapsamaz'}. ${B} ${segB(a, b, ['da aynısını belirtir', 'ise bu ağ geçitlerinin arkasında doğrulama yaptığını belirtir', 'ise bunları kapsamaz', 'da bunları kapsamaz'])}.`, label: "Giggal.ai'ın ağ geçidi yaklaşımı:" },
       { heading: 'Krediler, ücretsiz paketler ve geçerlilik süresi', prose: `${LANG.tr.expiry(a)}. ${A} ${LANG.tr.free(a)}. ${LANG.tr.expiry(b)}. ${B} ${LANG.tr.free(b)}.`, label: "Giggal.ai'ın kredi politikası:" },
     ],
@@ -674,7 +687,7 @@ const LANG: Record<L10nLocale, Lang> = {
     og: (A, B) => `${A} vs ${B} ve Giggal.ai karşılaştırması`,
     ui: {
       tableHeading: (A, B) => `${A}, ${B} ve Giggal.ai karşılaştırması`,
-      tableNote: 'Buradaki her fiyat ve koşul, satıcının kendi yayınladığı fiyatlardan alınmıştır. Bir araç hacme göre satılmıyorsa hücrede satıcının ifadesi ya da aylık paket fiyatı gösterilir.',
+      tableNote: 'Buradaki her fiyat ve koşul, sağlayıcının kendi yayınladığı fiyatlardan alınmıştır. Bir araç miktara göre satılmıyorsa hücrede sağlayıcının ifadesi ya da aylık paket fiyatı gösterilir.',
       promoHeading: "Ekipler neden ikisinin yerine Giggal.ai'ı seçiyor",
       promo: (A, B) => `${A} ve ${B}, çok sayıda catch-all adresi ve ağ geçidi korumalı adresi doğrulanmamış bırakır. Giggal.ai bu adresler için sabit 1 krediyle gerçek bir sonuç verir, 15 güvenli e-posta ağ geçidinin arkasındaki adresleri doğrular ve 10.000 kredi için $9,90'lık sabit bir fiyat yayınlar. Kredilerin süresi hiç dolmaz.`,
       promoCta: '1.000 e-posta adresini ücretsiz doğrulayın',
@@ -692,7 +705,8 @@ export interface ComparisonL10n {
   b: Competitor
   rows: CmpRow[]
   intro: string
-  sections: { heading: string; prose: string; giggalEdge: string; giggalEdgeLabel: string }[]
+  giggalTop?: string // hand-written pairs: the Giggal.ai card text
+  sections: { heading: string; prose?: string; paragraphs?: string[]; giggalEdge?: string; giggalEdgeLabel?: string }[]
   faqs: FaqItem[]
   metaTitle: string
   metaDescription: string
@@ -706,10 +720,16 @@ export function buildComparisonL10n(locale: L10nLocale, versus: string): Compari
   const ui = ALT_UI[locale]
   const a = localizedCompetitor(aSlug, locale)
   const b = localizedCompetitor(bSlug, locale)
+  const content = compareContentL10n(locale, versus)
+  const cui = compareUiL10n(locale)
   const pa = PROFILES[aSlug]?.[locale]
   const pb = PROFILES[bSlug]?.[locale]
-  const metaTitle = TITLES[versus]?.[locale]
-  if (!pa || !pb || !metaTitle) throw new Error(`No ${locale} comparison for ${versus}`)
+  const metaTitle = content?.metaTitle ?? TITLES[versus]?.[locale]
+  if (!content && (!pa || !pb)) throw new Error(`No ${locale} comparison for ${versus}`)
+  if (!metaTitle) throw new Error(`No ${locale} title for ${versus}`)
+  if (content && !cui) throw new Error(`No ${locale} compare UI`)
+  const category = (slug: string, p: Profile | undefined) =>
+    content && cui ? cui.categories[getProfile(slug).category] : (p as Profile).category
   const g = giggalFacts(locale)
   const A = a.name
   const B = b.name
@@ -724,7 +744,7 @@ export function buildComparisonL10n(locale: L10nLocale, versus: string): Compari
   const bo = (yes: boolean | 'partial' | null): CmpValue => ({ kind: 'bool', yes })
   const r = L.rows
   const rows: CmpRow[] = [
-    { label: r[0], a: t(pa.category), b: t(pb.category), giggal: t(g.category) },
+    { label: r[0], a: t(category(aSlug, pa)), b: t(category(bSlug, pb)), giggal: t(g.category) },
     { label: r[1], a: bo(a.resolvesCatchAll), b: bo(b.resolvesCatchAll), giggal: bo(true) },
     { label: r[2], a: t(a.catchAllCreditCost), b: t(b.catchAllCreditCost), giggal: t(g.catchAllCreditCost) },
     { label: r[3], a: bo(a.advertisesSegSupport), b: bo(b.advertisesSegSupport), giggal: t(ui.gateways(g.segGatewayCount)) },
@@ -736,6 +756,22 @@ export function buildComparisonL10n(locale: L10nLocale, versus: string): Compari
     { label: r[9], a: bo(a.chargesForUnknown), b: bo(b.chargesForUnknown), giggal: bo(false) },
     { label: r[10], a: t(a.claimedAccuracy), b: t(b.claimedAccuracy), giggal: t(g.claimedAccuracy) },
   ]
+  if (content) {
+    return {
+      a,
+      b,
+      rows,
+      intro: content.intro,
+      giggalTop: content.giggalTop,
+      sections: content.sections,
+      faqs: content.faqs,
+      metaTitle,
+      metaDescription: content.metaDescription,
+      ogTitle: content.ogTitle,
+      ui: L.ui,
+    }
+  }
+  if (!pa || !pb) throw new Error(`No ${locale} comparison for ${versus}`)
   const ps: [string, string] = [L.priceSentence(a, (n) => cell(a, n)), L.priceSentence(b, (n) => cell(b, n))]
   const sections = L.sections(A, B, a, b, pa, pb, ps).map((s, i) => ({ heading: s.heading, prose: s.prose, giggalEdgeLabel: s.label, giggalEdge: L.edges[i] }))
 

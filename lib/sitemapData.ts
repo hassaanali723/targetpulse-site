@@ -12,6 +12,7 @@ import { MIMECAST_PAGE_LIVE } from '@/lib/flags'
 import { allPairs } from '@/lib/compare'
 import { ZAPIER_APPS } from '@/lib/zapierApps'
 import { BATCH3_SLUGS } from '@/lib/comparePairs'
+import { CMP_L10N_PAIRS } from '@/lib/i18n/comparePairsL10n'
 import { isAltIndexed, isCompareIndexed, isZapierIndexed, pastSitemapGrace } from '@/lib/indexPolicy'
 import { getAllPosts } from '@/lib/blog'
 import { getAllTerms } from '@/lib/glossary'
@@ -287,6 +288,14 @@ const ALT_BRAND_L10N_SHIPPED: Record<string, string> = Object.fromEntries(
       .map(([, path]) => [path, '2026-11-27']),
   ),
 )
+
+// The 20 hand-written compare pairs (lib/i18n/comparePairsL10n) shipped in
+// every language on this date.
+for (const versus of CMP_L10N_PAIRS) {
+  const id = `cmp${versus.split('-vs-').map((x) => x[0].toUpperCase() + x.slice(1)).join('')}`
+  for (const [loc, path] of Object.entries((CLUSTERS as Record<string, Cluster>)[id] ?? {}))
+    if (loc !== 'en') ALT_BRAND_L10N_SHIPPED[path] = '2026-11-28'
+}
 
 // The disposable email checker and providers directory shipped in all
 // languages on this date.

@@ -388,7 +388,7 @@ export const BATCH3_A: Record<string, PairContent> = {
         heading: 'Hunter vs LeadMagic pricing',
         paragraphs: [
           'Each Hunter verification costs half a credit. Growth covers 10,000 a month at $149, billed monthly. 100,000 or more a month needs an enterprise quote.',
-          'LeadMagic charges 0.25 credits per conclusive validation. Essential is $99 a month for 5,000 credits, which covers 20,000 checks. Professional is $499 a month for 50,000 credits, which covers 100,000 checks.',
+          'LeadMagic charges 0.25 credits per conclusive validation. Essential is $99 a month for 5,000 credits, which covers 20,000 checks. Professional is $499 a month for 50,000 credits. It is the smallest plan that covers 100,000 checks.',
           'A million checks needs 250,000 credits. That is above the LeadMagic Ultimate plan, which is $849 for 100,000 credits. LeadMagic gives two months free on annual billing.',
         ],
         giggalEdgeLabel: 'How Giggal.ai prices it.',
