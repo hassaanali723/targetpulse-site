@@ -111,9 +111,6 @@ export default function IpReputationCheckerPage() {
 
       {/* HERO */}
       <section className="max-w-6xl mx-auto px-6 pt-28 md:pt-32 pb-8 text-center space-y-4">
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">
-          Free Deliverability Tool · Live DNSBL & FCrDNS Check
-        </div>
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08] text-slate-900">
           Mail IP Reputation Checker
         </h1>

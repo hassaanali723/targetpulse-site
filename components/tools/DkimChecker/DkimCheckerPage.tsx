@@ -121,9 +121,6 @@ export default function DkimCheckerPage() {
 
       {/* HERO */}
       <section className="max-w-6xl mx-auto px-6 pt-28 md:pt-32 pb-8 text-center space-y-4">
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">
-          Free DNS Diagnostic · RFC 6376 & RFC 8463 Key Audit
-        </div>
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.08] text-slate-900">
           DKIM Record Checker
         </h1>

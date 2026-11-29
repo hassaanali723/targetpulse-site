@@ -2,6 +2,15 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const pages = [
+  { slug: 'b2b-leads', h1Snippet: 'B2B lead database' },
+  { slug: 'b2b-leads/signalhire', h1Snippet: 'SignalHire email verification' },
+  { slug: 'b2b-leads/skrapp', h1Snippet: 'Skrapp.io email verification' },
+  { slug: 'b2b-leads/evaboot', h1Snippet: 'Evaboot email verification' },
+  { slug: 'b2b-leads/contactout', h1Snippet: 'ContactOut email verification' },
+  { slug: 'b2b-leads/getprospect', h1Snippet: 'GetProspect email verification' },
+  { slug: 'b2b-leads/rocketreach', h1Snippet: 'RocketReach email verification' },
+  { slug: 'b2b-leads/wiza', h1Snippet: 'Wiza email verification' },
+  { slug: 'b2b-leads/aeroleads', h1Snippet: 'AeroLeads email verification' },
   { slug: 'email-header-analyzer', h1Snippet: 'Email Header Analyzer' },
   { slug: 'spf-flattener', h1Snippet: 'Free SPF Flattener Tool' },
   { slug: 'role-account-checker', h1Snippet: 'Role-Based Email Checker' },

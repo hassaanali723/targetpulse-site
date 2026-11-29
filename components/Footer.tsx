@@ -52,6 +52,17 @@ const agencyLeadsLinks = [
   { name: 'GoodFirms IT leads', href: '/agency-leads/goodfirms' },
 ]
 
+const b2bLeadsLinks = [
+  { name: 'SignalHire verification', href: '/b2b-leads/signalhire' },
+  { name: 'Skrapp.io verification', href: '/b2b-leads/skrapp' },
+  { name: 'Evaboot verification', href: '/b2b-leads/evaboot' },
+  { name: 'ContactOut verification', href: '/b2b-leads/contactout' },
+  { name: 'GetProspect verification', href: '/b2b-leads/getprospect' },
+  { name: 'RocketReach verification', href: '/b2b-leads/rocketreach' },
+  { name: 'Wiza verification', href: '/b2b-leads/wiza' },
+  { name: 'AeroLeads verification', href: '/b2b-leads/aeroleads' },
+]
+
 const useCasesLinks = [
   { name: 'B2B Lead Enrichment', href: '/use-cases/b2b-lead-enrichment' },
   { name: 'Outreach Deliverability', href: '/use-cases/outreach-email-deliverability' },
@@ -326,6 +337,18 @@ export default function Footer() {
               <p className={headingClass}>Legal</p>
               <ul className="space-y-2.5">
                 {legalLinks.map((link) => (
+                  <li key={link.name}>
+                    <Link href={link.href} className={linkClass}>
+                      {link.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <p className={headingClass}>B2B Leads</p>
+              <ul className="space-y-2.5">
+                {b2bLeadsLinks.map((link) => (
                   <li key={link.name}>
                     <Link href={link.href} className={linkClass}>
                       {link.name}

@@ -266,6 +266,28 @@ export function agencyLeadsEntries(): SitemapEntry[] {
   ]
 }
 
+export const B2B_LEADS_SLUGS = [
+  'signalhire',
+  'skrapp',
+  'evaboot',
+  'contactout',
+  'getprospect',
+  'rocketreach',
+  'wiza',
+  'aeroleads',
+] as const
+
+export function b2bLeadsEntries(): SitemapEntry[] {
+  return [
+    { path: '/b2b-leads', lastModified: '2026-11-29', priority: '0.85' },
+    ...B2B_LEADS_SLUGS.map((slug) => ({
+      path: `/b2b-leads/${slug}`,
+      lastModified: '2026-11-29',
+      priority: '0.85',
+    })),
+  ]
+}
+
 // ── italian ─────────────────────────────────────────────────────────────
 // Every Italian URL, from the cluster map plus the Italian-only pages. The
 // lastmod is the launch date for the static pages and the post's own date

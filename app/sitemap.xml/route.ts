@@ -11,6 +11,7 @@ export function GET() {
       'sitemap-verify-for.xml',
       'sitemap-scraped-leads.xml',
       'sitemap-agency-leads.xml',
+      'sitemap-b2b-leads.xml',
       'sitemap-alternatives.xml',
       'sitemap-compare.xml',
       'sitemap-integrations.xml',
