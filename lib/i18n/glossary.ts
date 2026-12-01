@@ -90,6 +90,23 @@ export const GLOSSARY_TERMS: Record<string, { category: GlossaryCategory; it: st
   'email-rendering': { category: 'marketing', it: 'email-rendering', de: 'email-rendering', es: 'email-rendering', 'pt-br': 'email-rendering', fr: 'email-rendering', nl: 'email-rendering', pl: 'email-rendering', id: 'email-rendering', ja: 'email-rendering', ko: 'email-rendering', tr: 'email-rendering' },
   'email-preference-center': { category: 'marketing', it: 'email-preference-center', de: 'email-preference-center', es: 'email-preference-center', 'pt-br': 'email-preference-center', fr: 'email-preference-center', nl: 'email-preference-center', pl: 'email-preference-center', id: 'email-preference-center', ja: 'email-preference-center', ko: 'email-preference-center', tr: 'email-preference-center' },
   'order-confirmation-email': { category: 'marketing', it: 'order-confirmation-email', de: 'order-confirmation-email', es: 'order-confirmation-email', 'pt-br': 'order-confirmation-email', fr: 'order-confirmation-email', nl: 'order-confirmation-email', pl: 'order-confirmation-email', id: 'order-confirmation-email', ja: 'order-confirmation-email', ko: 'order-confirmation-email', tr: 'order-confirmation-email' },
+  // BillionVerify gap batch 2 (2026-12-01). English only so far: the other
+  // slugs are placeholders until each term is translated.
+  'spammer': { category: 'deliverability', it: 'spammer', de: 'spammer', es: 'spammer', 'pt-br': 'spammer', fr: 'spammer', nl: 'spammer', pl: 'spammer', id: 'spammer', ja: 'spammer', ko: 'spammer', tr: 'spammer' },
+  'casl': { category: 'lists', it: 'casl', de: 'casl', es: 'casl', 'pt-br': 'casl', fr: 'casl', nl: 'casl', pl: 'casl', id: 'casl', ja: 'casl', ko: 'casl', tr: 'casl' },
+  'promotional-email': { category: 'marketing', it: 'promotional-email', de: 'promotional-email', es: 'promotional-email', 'pt-br': 'promotional-email', fr: 'promotional-email', nl: 'promotional-email', pl: 'promotional-email', id: 'promotional-email', ja: 'promotional-email', ko: 'promotional-email', tr: 'promotional-email' },
+  'mass-email': { category: 'marketing', it: 'mass-email', de: 'mass-email', es: 'mass-email', 'pt-br': 'mass-email', fr: 'mass-email', nl: 'mass-email', pl: 'mass-email', id: 'mass-email', ja: 'mass-email', ko: 'mass-email', tr: 'mass-email' },
+  'recipient-email': { category: 'basics', it: 'recipient-email', de: 'recipient-email', es: 'recipient-email', 'pt-br': 'recipient-email', fr: 'recipient-email', nl: 'recipient-email', pl: 'recipient-email', id: 'recipient-email', ja: 'recipient-email', ko: 'recipient-email', tr: 'recipient-email' },
+  'alternate-email': { category: 'basics', it: 'alternate-email', de: 'alternate-email', es: 'alternate-email', 'pt-br': 'alternate-email', fr: 'alternate-email', nl: 'alternate-email', pl: 'alternate-email', id: 'alternate-email', ja: 'alternate-email', ko: 'alternate-email', tr: 'alternate-email' },
+  'email-forwarding': { category: 'basics', it: 'email-forwarding', de: 'email-forwarding', es: 'email-forwarding', 'pt-br': 'email-forwarding', fr: 'email-forwarding', nl: 'email-forwarding', pl: 'email-forwarding', id: 'email-forwarding', ja: 'email-forwarding', ko: 'email-forwarding', tr: 'email-forwarding' },
+  'email-hostname': { category: 'infrastructure', it: 'email-hostname', de: 'email-hostname', es: 'email-hostname', 'pt-br': 'email-hostname', fr: 'email-hostname', nl: 'email-hostname', pl: 'email-hostname', id: 'email-hostname', ja: 'email-hostname', ko: 'email-hostname', tr: 'email-hostname' },
+  'email-hosting': { category: 'infrastructure', it: 'email-hosting', de: 'email-hosting', es: 'email-hosting', 'pt-br': 'email-hosting', fr: 'email-hosting', nl: 'email-hosting', pl: 'email-hosting', id: 'email-hosting', ja: 'email-hosting', ko: 'email-hosting', tr: 'email-hosting' },
+  'email-platform': { category: 'marketing', it: 'email-platform', de: 'email-platform', es: 'email-platform', 'pt-br': 'email-platform', fr: 'email-platform', nl: 'email-platform', pl: 'email-platform', id: 'email-platform', ja: 'email-platform', ko: 'email-platform', tr: 'email-platform' },
+  'email-integration': { category: 'marketing', it: 'email-integration', de: 'email-integration', es: 'email-integration', 'pt-br': 'email-integration', fr: 'email-integration', nl: 'email-integration', pl: 'email-integration', id: 'email-integration', ja: 'email-integration', ko: 'email-integration', tr: 'email-integration' },
+  'email-retargeting': { category: 'marketing', it: 'email-retargeting', de: 'email-retargeting', es: 'email-retargeting', 'pt-br': 'email-retargeting', fr: 'email-retargeting', nl: 'email-retargeting', pl: 'email-retargeting', id: 'email-retargeting', ja: 'email-retargeting', ko: 'email-retargeting', tr: 'email-retargeting' },
+  'mjml': { category: 'marketing', it: 'mjml', de: 'mjml', es: 'mjml', 'pt-br': 'mjml', fr: 'mjml', nl: 'mjml', pl: 'mjml', id: 'mjml', ja: 'mjml', ko: 'mjml', tr: 'mjml' },
+  'html-email': { category: 'marketing', it: 'html-email', de: 'html-email', es: 'html-email', 'pt-br': 'html-email', fr: 'html-email', nl: 'html-email', pl: 'html-email', id: 'html-email', ja: 'html-email', ko: 'html-email', tr: 'html-email' },
+  'email-testing': { category: 'deliverability', it: 'email-testing', de: 'email-testing', es: 'email-testing', 'pt-br': 'email-testing', fr: 'email-testing', nl: 'email-testing', pl: 'email-testing', id: 'email-testing', ja: 'email-testing', ko: 'email-testing', tr: 'email-testing' },
 }
 
 /** The English slug for a localized slug, or undefined. */
@@ -185,4 +202,20 @@ export const GLOSSARY_CLUSTERS = {
   glossEmailRendering: { en: '/glossary/email-rendering' },
   glossEmailPreferenceCenter: { en: '/glossary/email-preference-center' },
   glossOrderConfirmationEmail: { en: '/glossary/order-confirmation-email' },
+  // BillionVerify gap batch 2 (2026-12-01). English only until translated.
+  glossSpammer: { en: '/glossary/spammer' },
+  glossCasl: { en: '/glossary/casl' },
+  glossPromotionalEmail: { en: '/glossary/promotional-email' },
+  glossMassEmail: { en: '/glossary/mass-email' },
+  glossRecipientEmail: { en: '/glossary/recipient-email' },
+  glossAlternateEmail: { en: '/glossary/alternate-email' },
+  glossEmailForwarding: { en: '/glossary/email-forwarding' },
+  glossEmailHostname: { en: '/glossary/email-hostname' },
+  glossEmailHosting: { en: '/glossary/email-hosting' },
+  glossEmailPlatform: { en: '/glossary/email-platform' },
+  glossEmailIntegration: { en: '/glossary/email-integration' },
+  glossEmailRetargeting: { en: '/glossary/email-retargeting' },
+  glossMjml: { en: '/glossary/mjml' },
+  glossHtmlEmail: { en: '/glossary/html-email' },
+  glossEmailTesting: { en: '/glossary/email-testing' },
 } satisfies Record<string, Cluster>
