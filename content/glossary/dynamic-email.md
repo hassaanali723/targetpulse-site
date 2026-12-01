@@ -160,7 +160,7 @@ Gmail and Yahoo only show AMP from senders they have approved.
 
 Google's [registration page](https://developers.google.com/workspace/gmail/ampemail/register) sets these steps:
 
-1. Meet Google's guidelines. These include SPF, [DKIM](/glossary/dkim) and DMARC on your emails. These three checks prove that an email really comes from your domain. Google also asks for a low rate of spam complaints. The email must also include an HTML or plain-text version with the same content.
+1. Meet Google's guidelines. These include SPF, [DKIM](/glossary/dkim) and DMARC on your emails. These three checks prove that an email really comes from your domain. Google also asks for a low rate of spam complaints. The email must also include an HTML or plain-text version with similar content.
 2. Send a real, production-quality email with the AMP part from your production servers to `ampforemail.whitelisting@gmail.com`. Send it directly. Google says Gmail removes AMP parts when an email is forwarded.
 3. Fill in Google's registration form.
 
