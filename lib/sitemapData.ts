@@ -65,6 +65,7 @@ export function coreEntries(): SitemapEntry[] {
     { path: '/ip-reputation-checker', lastModified: '2026-11-28' },
     { path: '/dmarc-checker', lastModified: '2026-11-28' },
     { path: '/dkim-checker', lastModified: '2026-11-28' },
+    { path: '/whois-lookup', lastModified: '2026-12-01' },
     { path: '/disposable-email-checker', lastModified: '2026-10-02' },
     { path: '/disposable-email-providers', lastModified: '2026-10-02' },
     { path: '/free-email-providers', lastModified: '2026-10-12' },

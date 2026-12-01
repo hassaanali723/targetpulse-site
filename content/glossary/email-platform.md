@@ -42,7 +42,7 @@ A transactional email service sends one email to one person after they do someth
 
 Your website or app sends these through an API. An API is a way for one program to give instructions to another. The app says "send this receipt to this address", and the service sends it within seconds. Amazon SES, Postmark and SendGrid are examples.
 
-These services usually charge by the number of emails sent. Amazon SES lists outbound email at $0.10 per 1,000 emails ([Amazon SES pricing](https://aws.amazon.com/ses/pricing/), checked 1 December 2026).
+These services usually charge by the number of emails sent. Amazon SES lists outbound email at $0.10 per 1,000 emails on its à la carte pricing. New accounts start on its Essentials plan at $0.16 per 1,000 emails and can switch ([Amazon SES pricing](https://aws.amazon.com/ses/pricing/), checked 1 December 2026).
 
 ### Sales engagement tool
 
@@ -100,7 +100,7 @@ The pricing model often tells you what kind of platform you are looking at.
 | Pricing model | Common for | Example from the vendor's page |
 |---|---|---|
 | **Per contact** | Email marketing platforms | Mailchimp plans are priced by number of contacts. |
-| **Per email sent** | Transactional email services | Amazon SES: $0.10 per 1,000 emails. |
+| **Per email sent** | Transactional email services | Amazon SES: $0.10 per 1,000 emails à la carte, or $0.16 on the Essentials plan new accounts start on. |
 | **Per user per month** | Mailbox providers | Google Workspace Business Starter: $7 per user per month with a one-year commitment. |
 
 Prices are as shown on each vendor's page on 1 December 2026. Check the current page before you buy.

@@ -107,6 +107,8 @@ export const GLOSSARY_TERMS: Record<string, { category: GlossaryCategory; it: st
   'mjml': { category: 'marketing', it: 'mjml', de: 'mjml', es: 'mjml', 'pt-br': 'mjml', fr: 'mjml', nl: 'mjml', pl: 'mjml', id: 'mjml', ja: 'mjml', ko: 'mjml', tr: 'mjml' },
   'html-email': { category: 'marketing', it: 'html-email', de: 'html-email', es: 'html-email', 'pt-br': 'html-email', fr: 'html-email', nl: 'html-email', pl: 'html-email', id: 'html-email', ja: 'html-email', ko: 'html-email', tr: 'html-email' },
   'email-testing': { category: 'deliverability', it: 'email-testing', de: 'email-testing', es: 'email-testing', 'pt-br': 'email-testing', fr: 'email-testing', nl: 'email-testing', pl: 'email-testing', id: 'email-testing', ja: 'email-testing', ko: 'email-testing', tr: 'email-testing' },
+  // BillionVerify gap batch 3 (2026-12-01). English only so far.
+  'gmail-multi-send': { category: 'marketing', it: 'gmail-multi-send', de: 'gmail-multi-send', es: 'gmail-multi-send', 'pt-br': 'gmail-multi-send', fr: 'gmail-multi-send', nl: 'gmail-multi-send', pl: 'gmail-multi-send', id: 'gmail-multi-send', ja: 'gmail-multi-send', ko: 'gmail-multi-send', tr: 'gmail-multi-send' },
 }
 
 /** The English slug for a localized slug, or undefined. */
@@ -218,4 +220,6 @@ export const GLOSSARY_CLUSTERS = {
   glossMjml: { en: '/glossary/mjml' },
   glossHtmlEmail: { en: '/glossary/html-email' },
   glossEmailTesting: { en: '/glossary/email-testing' },
+  // BillionVerify gap batch 3 (2026-12-01). English only until translated.
+  glossGmailMultiSend: { en: '/glossary/gmail-multi-send' },
 } satisfies Record<string, Cluster>

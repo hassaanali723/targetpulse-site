@@ -153,7 +153,7 @@ Costs depend on the tool, your list size and how often you send. Most ESPs use o
 Two examples from vendors' own pricing pages, as of 1 December 2026:
 
 - **Mailchimp** lists a free plan with a limit of 250 contacts and a maximum of 500 sends a month, or 250 a day, on its [pricing page](https://mailchimp.com/pricing/marketing/). Paid plans are priced by contact tier.
-- **Amazon SES** lists outbound email at $0.10 per 1,000 emails under its à la carte pricing, on its [pricing page](https://aws.amazon.com/ses/pricing/). SES is a sending service. It does not include a visual editor or list management like a marketing ESP.
+- **Amazon SES** lists outbound email at $0.10 per 1,000 emails under its à la carte pricing, on its [pricing page](https://aws.amazon.com/ses/pricing/). New accounts start on its Essentials plan at $0.16 per 1,000 emails and can switch to à la carte. SES is a sending service. It does not include a visual editor or list management like a marketing ESP.
 
 Other costs to plan for:
 

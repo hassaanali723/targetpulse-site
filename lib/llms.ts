@@ -75,6 +75,7 @@ returns valid or invalid instead of a shrug.
 - [Mail IP reputation checker](${SITE}/ip-reputation-checker): scan mail server IPs across DNSBLs and verify FCrDNS compliance
 - [DMARC checker](${SITE}/dmarc-checker): inspect DMARC records, test p=reject policies, and verify DMARCbis RFC 9989 compliance
 - [DKIM checker](${SITE}/dkim-checker): inspect DKIM selectors, verify 2048-bit RSA and Ed25519 keys, and chase CNAME delegation
+- [WHOIS lookup](${SITE}/whois-lookup): free WHOIS and RDAP domain lookup showing the registrar, registration and expiry dates, domain age, status codes, name servers and DNSSEC
 - [Disposable email checker](${SITE}/disposable-email-checker): detect temporary, burner and throwaway inboxes, no account
 - [Free email providers](${SITE}/free-email-providers): list of free email providers and 417 free email domains with working MX records, a checker and CSV download
 - [Email extractor](${SITE}/email-extractor): extract and deduplicate emails from text, files and spreadsheets in the browser
