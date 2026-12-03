@@ -37,7 +37,7 @@ export default function RefundPolicyPage() {
           <span className="bg-gradient-to-r from-indigo-600 via-indigo-500 to-emerald-600 bg-clip-text text-transparent">Policy</span>
         </h1>
         <p className="text-sm md:text-base text-slate-500 font-semibold">
-          Last Updated: October 22, 2026
+          Last Updated: December 2, 2026
         </p>
       </section>
 
@@ -60,7 +60,7 @@ export default function RefundPolicyPage() {
           <ul className="list-disc pl-6 mb-4 space-y-1.5 text-slate-600 leading-relaxed marker:text-indigo-400">
             <li><strong>1 Credit = 1 Email Validation:</strong> Each email address verification consumes 1 credit from your account</li>
             <li><strong>Pay-As-You-Go:</strong> Purchase credits in bulk at any time (packages from 3,000 to 1,000,000 credits)</li>
-            <li><strong>Recurring Credits:</strong> Subscribe to monthly recurring credit packages with a 10% discount</li>
+            <li><strong>Recurring Credits:</strong> Subscribe to monthly credit packages with a 25% discount, or yearly credit packages with a 40% discount</li>
             <li><strong>No Expiration:</strong> Credits never expire and remain in your account until used</li>
           </ul>
 
@@ -89,10 +89,10 @@ export default function RefundPolicyPage() {
 
           <h3 className="text-lg md:text-xl font-bold text-slate-900 mt-6 mb-3">4.2 Recurring Credit Subscriptions</h3>
           <p className="text-slate-600 leading-relaxed mb-4">
-            For recurring monthly credit subscriptions:
+            For recurring monthly and yearly credit subscriptions:
           </p>
           <ul className="list-disc pl-6 mb-4 space-y-1.5 text-slate-600 leading-relaxed marker:text-indigo-400">
-            <li>Credits are billed and added to your account monthly</li>
+            <li>Credits are billed and added to your account each month, or all 12 months at once on a yearly plan</li>
             <li>You may cancel your subscription at any time before the next billing cycle</li>
             <li>Credits already added to your account are non-refundable</li>
             <li>Cancellation takes effect at the end of your current billing period</li>

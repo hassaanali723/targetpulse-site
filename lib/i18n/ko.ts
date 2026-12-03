@@ -167,7 +167,10 @@ export const consoleStrings = {
 export const pricing = {
   payg: '종량제(1회 결제)',
   subscription: '월 구독',
-  save: '10% 할인',
+  save: '25% 할인',
+  yearly: '연 구독',
+  saveYearly: '40% 할인',
+  billedYearly: '{total} 연 1회 청구',
   colVolume: '크레딧 수량',
   colRate: '크레딧당 가격',
   colSave: '할인',

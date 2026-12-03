@@ -21,7 +21,7 @@ const sections: LegalSection[] = [
   { heading: '2. Cara Kerja Sistem Kredit Kami', paragraphs: ['Giggal.ai menggunakan sistem berbasis kredit untuk verifikasi email:'], list: [
     '1 kredit = 1 validasi email: setiap verifikasi alamat email memakai 1 kredit dari akun Anda',
     'Bayar sesuai pemakaian: beli kredit dalam jumlah besar kapan saja (paket mulai dari 3.000 hingga 1.000.000 kredit)',
-    'Kredit berulang: berlangganan paket kredit bulanan berulang dengan diskon 10%',
+    'Kredit berulang: berlangganan paket kredit bulanan dengan diskon 25%, atau paket kredit tahunan dengan diskon 40%',
     'Tanpa masa berlaku: kredit tidak pernah kedaluwarsa dan tetap ada di akun Anda sampai dipakai',
   ]},
   { heading: '3. Kredit Uji Coba Gratis', paragraphs: ['Pengguna baru mendapat 1.000 kredit uji coba gratis untuk mencoba layanan verifikasi email kami. Harap diperhatikan:'], list: [
@@ -36,8 +36,8 @@ const sections: LegalSection[] = [
     'Kredit tidak kedaluwarsa dan nilainya tetap tanpa batas waktu',
     'Anda bebas memakainya kapan saja',
   ]},
-  { heading: '4.2 Langganan Kredit Berulang', level: 3, paragraphs: ['Untuk langganan kredit bulanan berulang:'], list: [
-    'Kredit ditagih dan ditambahkan ke akun Anda setiap bulan',
+  { heading: '4.2 Langganan Kredit Berulang', level: 3, paragraphs: ['Untuk langganan kredit bulanan dan tahunan berulang:'], list: [
+    'Kredit ditagih dan ditambahkan ke akun Anda setiap bulan, atau untuk 12 bulan sekaligus pada paket tahunan',
     'Anda dapat membatalkan langganan kapan saja sebelum siklus penagihan berikutnya',
     'Kredit yang sudah ditambahkan ke akun Anda tidak dapat dikembalikan',
     'Pembatalan berlaku di akhir periode penagihan Anda yang sedang berjalan',
@@ -109,7 +109,7 @@ export default function PengembalianDanaPage() {
       path="/id/pengembalian-dana"
       title="Kebijakan Pengembalian Dana"
       accent="untuk kredit"
-      updated="22 Oktober 2026"
+      updated="2 Desember 2026"
       englishHref="/refund-policy"
       sections={sections}
     />

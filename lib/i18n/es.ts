@@ -164,7 +164,10 @@ export const consoleStrings = {
 export const pricing = {
   payg: 'Pago por uso (una sola vez)',
   subscription: 'Suscripción mensual',
-  save: 'Ahorra un 10 %',
+  save: 'Ahorra un 25 %',
+  yearly: 'Suscripción anual',
+  saveYearly: 'Ahorra un 40 %',
+  billedYearly: '{total} facturados al año',
   colVolume: 'Créditos',
   colRate: 'Precio por crédito',
   colSave: 'Ahorro',

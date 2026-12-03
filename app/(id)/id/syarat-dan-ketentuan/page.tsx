@@ -36,7 +36,7 @@ const sections: LegalSection[] = [
   { heading: '2.2 Sistem Berbasis Kredit', level: 3, paragraphs: ['Layanan kami berjalan dengan model berbasis kredit, dengan ketentuan berikut:'], list: [
     '1 kredit = 1 verifikasi email: setiap verifikasi alamat email memakai tepat 1 kredit dari saldo akun Anda',
     'Bayar sesuai pemakaian: beli kredit kapan saja dalam paket mulai dari 3.000 hingga 1.000.000 kredit',
-    'Langganan berulang: berlangganan paket kredit bulanan berulang dengan diskon 10% dari harga normal',
+    'Langganan berulang: berlangganan paket kredit bulanan dengan diskon 25%, atau paket kredit tahunan dengan diskon 40%, dari harga normal',
     'Tanpa masa berlaku: kredit tidak pernah kedaluwarsa dan tetap tersedia di akun Anda sampai dipakai',
     'Uji coba gratis: akun baru mendapat 1.000 kredit gratis untuk mencoba layanan',
   ]},
@@ -64,7 +64,8 @@ const sections: LegalSection[] = [
   ]},
   { heading: '4.1 Pilihan Pembelian Kredit', level: 3, paragraphs: ['Anda dapat membeli kredit dengan cara berikut:'], list: [
     'Pembelian satu kali (bayar sesuai pemakaian): beli paket kredit sesuai kebutuhan, dan kredit langsung ditambahkan ke akun Anda',
-    'Langganan bulanan berulang: terima kredit secara otomatis setiap bulan dengan diskon 10%',
+    'Langganan bulanan berulang: terima kredit secara otomatis setiap bulan dengan diskon 25%',
+    'Langganan tahunan: bayar sekali setahun dengan diskon 40% dan terima kredit untuk 12 bulan sekaligus',
   ]},
   { heading: '4.2 Harga dan Penagihan', level: 3, paragraphs: [
     'Semua harga ditampilkan dalam USD dan sudah termasuk biaya yang berlaku. Kredit langsung ditambahkan ke akun Anda setelah pembayaran berhasil dikonfirmasi. Semua pembelian kredit tidak dapat dikembalikan, kecuali jika diwajibkan oleh hukum atau dinyatakan secara tegas dalam Kebijakan Pengembalian Dana kami.',
@@ -76,12 +77,12 @@ const sections: LegalSection[] = [
     'Dapat dipakai untuk memverifikasi hingga 1.000 alamat email',
     'Membantu Anda menilai kualitas layanan kami sebelum membeli',
   ]},
-  { heading: '5. Layanan Langganan Berulang', paragraphs: ['Langganan kredit bulanan berulang ditagih secara otomatis setiap bulan. Anda akan ditagih di muka setiap bulan, dan kredit akan ditambahkan ke akun Anda setelah pembayaran berhasil. Ketentuan utamanya:'], list: [
+  { heading: '5. Layanan Langganan Berulang', paragraphs: ['Langganan kredit berulang ditagih secara otomatis dan di muka, setiap bulan untuk paket bulanan dan setiap tahun untuk paket tahunan. Kredit ditambahkan ke akun Anda setelah pembayaran berhasil. Paket tahunan menambahkan kredit untuk 12 bulan sekaligus di awal setiap periode penagihan tahunan. Ketentuan utamanya:'], list: [
     'Langganan diperpanjang otomatis di akhir setiap siklus penagihan, kecuali dibatalkan',
     'Anda dapat membatalkan langganan kapan saja sebelum tanggal penagihan berikutnya',
     'Pembatalan berlaku di akhir periode penagihan yang sedang berjalan',
     'Kredit yang sudah ditambahkan ke akun Anda tetap tersedia setelah pembatalan',
-    'Pelanggan langganan berulang mendapat diskon 10% dibandingkan harga bayar sesuai pemakaian',
+    'Pelanggan bulanan mendapat diskon 25% dan pelanggan tahunan mendapat diskon 40% dibandingkan harga bayar sesuai pemakaian',
   ]},
   { heading: '6. Penggunaan dan Pengelolaan Kredit' },
   { heading: '6.1 Pemakaian Kredit', level: 3, paragraphs: ['Kredit dipakai dengan cara berikut:'], list: [
@@ -167,7 +168,7 @@ export default function SyaratDanKetentuanPage() {
       path="/id/syarat-dan-ketentuan"
       title="Syarat dan Ketentuan"
       accent="Giggal.ai"
-      updated="22 Oktober 2026"
+      updated="2 Desember 2026"
       englishHref="/terms-of-service"
       sections={sections}
     />

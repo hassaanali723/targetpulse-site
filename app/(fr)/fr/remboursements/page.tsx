@@ -17,7 +17,7 @@ const sections: LegalSection[] = [
   { heading: '2. Fonctionnement de notre système de crédits', paragraphs: ['Giggal.ai fonctionne avec un système de crédits pour la vérification d’email :'], list: [
     '1 crédit = 1 validation d’email : chaque vérification d’une adresse email consomme 1 crédit de votre compte',
     'Paiement à l’usage : vous achetez des crédits en volume à tout moment (packs de 3 000 à 1 000 000 crédits)',
-    'Crédits récurrents : vous souscrivez à des packs de crédits mensuels récurrents avec une remise de 10 %',
+    'Crédits récurrents : vous souscrivez à des packs de crédits mensuels avec une remise de 25 %, ou à des packs de crédits annuels avec une remise de 40 %',
     'Sans expiration : les crédits n’expirent jamais et restent sur votre compte jusqu’à leur utilisation',
   ]},
   { heading: '3. Crédits d’essai gratuits', paragraphs: ['Les nouveaux utilisateurs reçoivent 1 000 crédits d’essai gratuits pour tester notre service de vérification d’email. Veuillez noter que :'], list: [
@@ -32,8 +32,8 @@ const sections: LegalSection[] = [
     'Les crédits n’expirent pas et conservent leur valeur indéfiniment',
     'Vous avez la liberté de les utiliser à tout moment',
   ]},
-  { heading: '4.2 Abonnements de crédits récurrents', level: 3, paragraphs: ['Pour les abonnements de crédits mensuels récurrents :'], list: [
-    'Les crédits sont facturés et ajoutés à votre compte chaque mois',
+  { heading: '4.2 Abonnements de crédits récurrents', level: 3, paragraphs: ['Pour les abonnements de crédits récurrents, mensuels et annuels :'], list: [
+    'Les crédits sont facturés et ajoutés à votre compte chaque mois, ou pour les 12 mois en une seule fois avec un abonnement annuel',
     'Vous pouvez résilier votre abonnement à tout moment avant le prochain cycle de facturation',
     'Les crédits déjà ajoutés à votre compte ne sont pas remboursables',
     'La résiliation prend effet à la fin de votre période de facturation en cours',
@@ -105,7 +105,7 @@ export default function RemboursementsPage() {
       path="/fr/remboursements"
       title="Politique de"
       accent="remboursement"
-      updated="22 octobre 2026"
+      updated="2 décembre 2026"
       englishHref="/refund-policy"
       sections={sections}
     />

@@ -98,7 +98,7 @@ const content: HomeContent = {
       { title: 'Weryfikacja catch-all', body: 'Jasna odpowiedź na domenach catch-all zamiast etykiety „ryzykowny”.', points: ['Jeden kredyt, jak każda inna weryfikacja', 'Działa za bramkami, takimi jak Mimecast i Proofpoint'], link: 'Jak działa weryfikacja catch-all' },
       { title: 'API dla programistów', body: 'Sprawdzaj adresy w formularzach rejestracji i w swoich aplikacjach.', points: ['Jeden adres lub cała lista w jednym wywołaniu', 'Klucze API w twoim panelu'], link: 'Dokumentacja API' },
       { title: 'Integracje z CRM i aplikacjami', body: 'Wysyłaj wyczyszczone kontakty do HubSpot, Mailchimp i wielu innych narzędzi.', points: ['Działa z narzędziami, których już używasz', 'Zapier i n8n do wszystkiego innego'], link: 'Zobacz wszystkie integracje' },
-      { title: 'Płatność za użycie', body: 'Wszystkie ceny są publiczne. Kredyty nie wygasają.', points: ['Bez miesięcznego zobowiązania', 'Doładowujesz tylko wtedy, gdy potrzebujesz'], link: 'Zobacz cały cennik' },
+      { title: 'Płatność za użycie lub taniej w abonamencie', body: 'Wszystkie ceny są publiczne. Kredyty nie wygasają.', points: ['Pakiety jednorazowe, bez zobowiązań', '25% taniej miesięcznie lub 40% rocznie'], link: 'Zobacz cały cennik' },
       { title: 'Priorytetowe wsparcie', body: 'Potrzebujesz pomocy? Nasi inżynierowie pomagają bezpośrednio.', points: ['Prawdziwi ludzie, a nie bot', 'Przez e-mail lub formularz kontaktowy'], link: 'Skontaktuj się ze wsparciem' },
     ],
     preview: {
@@ -121,7 +121,7 @@ const content: HomeContent = {
     fallbackTitle: 'Prosty cennik w dolarach',
     priceLine: (p) => `${p} za 10 000 adresów e-mail, weryfikacja catch-all w cenie.`,
     claim: { before: '', link: 'Porównaj z innymi weryfikatorami', after: '.' },
-    text: 'Płacisz tylko za to, czego używasz. Kredyty nie wygasają.',
+    text: 'Bez ukrytych opłat. Wybierz jednorazowe pakiety kredytów, abonament miesięczny z rabatem 25% albo roczny z rabatem 40%. Kredyty nie wygasają.',
   },
   switcher: {
     id: 'alternatywy',

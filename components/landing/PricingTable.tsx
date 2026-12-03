@@ -1,27 +1,36 @@
 'use client'
 
 import React, { useState } from 'react'
-import { RAW_OFFERS } from '@/components/landing/pricingOffers'
+import { RAW_OFFERS, planCents, type Offer, type PlanMode } from '@/components/landing/pricingOffers'
 
 // Checkout lives in the dashboard, not on this site. Same host the navbar's
 // sign-in/sign-up links use.
 const DASHBOARD_PRICING_URL = 'https://emailverifier.giggal.ai/pricing'
 
-// payRate = pack total ÷ credits; subRate = payRate × (1 − 0.10) monthly discount.
-const SUBSCRIPTION_DISCOUNT_RATE = 0.1
+// The dashboard's names for the three modes, used in the ?mode= deep link.
+const DASHBOARD_MODE: Record<PlanMode, string> = { pay: 'payg', sub: 'subscription', year: 'yearly' }
 
-const OFFERS = RAW_OFFERS.map((o) => ({
-  ...o,
-  payRate: o.price / o.credits,
-  subRate: (o.price / o.credits) * (1 - SUBSCRIPTION_DISCOUNT_RATE),
-}))
+// Credits added per payment: one pack, one month, or twelve months up front.
+function creditsPerPayment(offer: Offer, mode: PlanMode): number {
+  return mode === 'year' ? offer.credits * 12 : offer.credits
+}
 
-type Mode = 'pay' | 'sub'
+// Dollars per credit for this mode, from the exact cents the backend charges.
+function ratePerCredit(offer: Offer, mode: PlanMode): number {
+  return planCents(offer, mode) / 100 / creditsPerPayment(offer, mode)
+}
 
 export interface PricingStrings {
   payg: string
   subscription: string
+  // Badge on the monthly tab, for example "Save 25%".
   save: string
+  yearly: string
+  // Badge on the yearly tab, for example "Save 40%".
+  saveYearly: string
+  // Line under the yearly per-month price. "{total}" is replaced with the
+  // amount charged once a year, already formatted with the currency.
+  billedYearly: string
   colVolume: string
   colRate: string
   colSave: string
@@ -58,7 +67,10 @@ export interface PricingStrings {
 export const EN_PRICING_STRINGS: PricingStrings = {
   payg: 'Pay-As-You-Go (One-Time)',
   subscription: 'Monthly Subscription',
-  save: 'Save 10%',
+  save: 'Save 25%',
+  yearly: 'Yearly Subscription',
+  saveYearly: 'Save 40%',
+  billedYearly: '{total} billed yearly',
   colVolume: 'Credit Volume',
   colRate: 'Price per Credit',
   colSave: 'Save',
@@ -88,33 +100,41 @@ function money(t: PricingStrings, n: number, digits: number): string {
 
 export default function PricingTable({ strings = EN_PRICING_STRINGS }: { strings?: PricingStrings } = {}) {
   const t = strings
-  const [mode, setMode] = useState<Mode>('pay')
+  // Opens on Monthly, the same default as the dashboard's pricing page.
+  const [mode, setMode] = useState<PlanMode>('sub')
 
-  const baseRate = mode === 'pay' ? OFFERS[0].payRate : OFFERS[0].subRate
+  // "Save" is always measured against the smallest one-time pack, on every
+  // tab, so plan rows show the volume and plan discounts together.
+  const baseRate = ratePerCredit(RAW_OFFERS[0], 'pay')
   const unitLabel = mode === 'pay' ? t.oneTime : t.perMonth
   const btnText = mode === 'pay' ? t.buy : t.subscribe
 
   const activeBtn = 'bg-white text-slate-800 shadow-sm border border-slate-200/50'
   const idleBtn = 'text-slate-500 hover:text-slate-800'
+  const tabs: { id: PlanMode; label: string; badge?: string }[] = [
+    { id: 'pay', label: t.payg },
+    { id: 'sub', label: t.subscription, badge: t.save },
+    { id: 'year', label: t.yearly, badge: t.saveYearly },
+  ]
 
   return (
     <>
       {/* Mode selector */}
       <div className="flex justify-center">
-        <div className="bg-slate-100 p-1.5 rounded-2xl inline-flex items-center space-x-1 border border-slate-200">
-          <button
-            onClick={() => setMode('pay')}
-            className={`px-6 py-2.5 rounded-xl text-xs font-black transition-all ${mode === 'pay' ? activeBtn : idleBtn}`}
-          >
-            {t.payg}
-          </button>
-          <button
-            onClick={() => setMode('sub')}
-            className={`px-6 py-2.5 rounded-xl text-xs font-black transition-all ${mode === 'sub' ? activeBtn : idleBtn}`}
-          >
-            {t.subscription}
-            <span className="bg-emerald-100 text-emerald-700 text-[9px] px-1.5 py-0.5 rounded-md font-bold ml-1">{t.save}</span>
-          </button>
+        <div className="bg-slate-100 p-1.5 rounded-2xl inline-flex flex-wrap items-center justify-center gap-1 border border-slate-200">
+          {tabs.map((tab) => (
+            <button
+              key={tab.id}
+              type="button"
+              onClick={() => setMode(tab.id)}
+              className={`px-4 sm:px-6 py-2.5 rounded-xl text-xs font-black transition-all ${mode === tab.id ? activeBtn : idleBtn}`}
+            >
+              {tab.label}
+              {tab.badge && (
+                <span className="bg-emerald-100 text-emerald-700 text-[9px] px-1.5 py-0.5 rounded-md font-bold ml-1">{tab.badge}</span>
+              )}
+            </button>
+          ))}
         </div>
       </div>
 
@@ -131,11 +151,17 @@ export default function PricingTable({ strings = EN_PRICING_STRINGS }: { strings
 
         {/* Rows */}
         <div className="divide-y divide-slate-100">
-          {OFFERS.map((offer, index) => {
-            const rate = mode === 'pay' ? offer.payRate : offer.subRate
-            const total = offer.credits * rate
+          {RAW_OFFERS.map((offer) => {
+            const rate = ratePerCredit(offer, mode)
+            const chargedCents = planCents(offer, mode)
+            // Yearly is shown per month, like the dashboard; the yearly charge
+            // goes on the line below it.
+            const shownCents = mode === 'year' ? Math.round(chargedCents / 12) : chargedCents
             const rateText = money(t, rate, 4)
-            const totalText = money(t, total, 2)
+            const totalText = money(t, shownCents / 100, 2)
+            // One-time price of the same monthly pack, struck through on plans.
+            const listText = mode === 'pay' ? null : money(t, offer.price, 2)
+            const billedText = mode === 'year' ? t.billedYearly.replace('{total}', money(t, chargedCents / 100, 2)) : null
             const savingsPercent = Math.round((1 - rate / baseRate) * 100)
             const rowBg = offer.popular
               ? 'bg-indigo-50/30 border-l-4 border-indigo-600'
@@ -165,7 +191,7 @@ export default function PricingTable({ strings = EN_PRICING_STRINGS }: { strings
                 <div className="col-span-12 md:col-span-2 flex items-center justify-between md:justify-end md:text-right">
                   <span className="text-[10px] font-black text-slate-400 md:hidden uppercase tracking-wider">{t.mobSave}</span>
                   <div className="flex items-baseline justify-end">
-                    {index > 0 && savingsPercent > 0 ? (
+                    {savingsPercent > 0 ? (
                       <span className="bg-emerald-50 text-emerald-600 text-[11px] px-2 py-0.5 rounded-lg font-extrabold border border-emerald-200 shadow-sm shrink-0">{t.saveBadge.replace('{pct}', String(savingsPercent))}</span>
                     ) : (
                       // Base tier has nothing to save against. Plain hyphen
@@ -178,9 +204,17 @@ export default function PricingTable({ strings = EN_PRICING_STRINGS }: { strings
                 {/* Price */}
                 <div className="col-span-12 md:col-span-2 flex items-center justify-between md:justify-end md:text-right">
                   <span className="text-[10px] font-black text-slate-400 md:hidden uppercase tracking-wider">{t.mobPrice}</span>
-                  <div className="flex items-baseline justify-end">
-                    <span className="text-xl font-black text-slate-900">{totalText}</span>
-                    <span className="text-[10px] text-slate-500 font-bold ml-1">{unitLabel}</span>
+                  <div className="flex flex-col items-end">
+                    <div className="flex items-baseline justify-end">
+                      {listText && (
+                        <span className="text-xs font-bold text-slate-400 line-through mr-1.5">{listText}</span>
+                      )}
+                      <span className="text-xl font-black text-slate-900">{totalText}</span>
+                      <span className="text-[10px] text-slate-500 font-bold ml-1">{unitLabel}</span>
+                    </div>
+                    {billedText && (
+                      <span className="text-[10px] text-slate-500 font-semibold mt-0.5 whitespace-nowrap">{billedText}</span>
+                    )}
                   </div>
                 </div>
 
@@ -199,11 +233,10 @@ export default function PricingTable({ strings = EN_PRICING_STRINGS }: { strings
                       dropping them at the top of a nine-row table. The credit
                       tiers are identical on both sides, and `mode` is
                       translated to the dashboard's own naming (payg /
-                      subscription) rather than this component's pay / sub. */}
+                      subscription / yearly) rather than this component's
+                      pay / sub / year. */}
                   <a
-                    href={`${DASHBOARD_PRICING_URL}?credits=${offer.credits}&mode=${
-                      mode === 'pay' ? 'payg' : 'subscription'
-                    }`}
+                    href={`${DASHBOARD_PRICING_URL}?credits=${offer.credits}&mode=${DASHBOARD_MODE[mode]}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className={`w-full md:w-auto px-6 py-2.5 text-xs font-black rounded-xl transition-all text-center ${

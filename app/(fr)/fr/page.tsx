@@ -90,7 +90,7 @@ const content: HomeContent = {
       { title: 'Vérification catch-all', body: 'Une vraie réponse sur les domaines catch-all, plutôt qu’un «\u00a0risqué\u00a0».', points: ['Un crédit, comme toute autre vérification', 'Fonctionne derrière des passerelles comme Mimecast et Proofpoint'], link: 'Comment fonctionne la vérification catch-all' },
       { title: 'API pour les développeurs', body: 'Vérifiez les adresses dans vos formulaires d’inscription et vos applications.', points: ['Une adresse ou une liste entière par appel', 'Clés API depuis votre tableau de bord'], link: 'Documentation de l’API' },
       { title: 'Intégrations CRM et applications', body: 'Envoyez les contacts nettoyés vers HubSpot, Mailchimp et bien d’autres.', points: ['Fonctionne avec les outils que vous utilisez déjà', 'Zapier et n8n pour tout le reste'], link: 'Voir toutes les intégrations' },
-      { title: 'Paiement à l’usage', body: 'Tous les prix sont publics. Les crédits n’expirent pas.', points: ['Sans engagement mensuel', 'Rechargez seulement quand vous en avez besoin'], link: 'Voir tous les tarifs' },
+      { title: 'Paiement à l’usage ou abonnement avec remise', body: 'Tous les prix sont publics. Les crédits n’expirent pas.', points: ['Packs en achat unique, sans engagement', 'Économisez 25 % en mensuel ou 40 % en annuel'], link: 'Voir tous les tarifs' },
       { title: 'Support prioritaire', body: 'Bloqué sur un point\u00a0? Nos ingénieurs vous aident directement.', points: ['De vraies personnes, pas un bot', 'Par email ou via le formulaire de contact'], link: 'Contacter le support' },
     ],
     preview: {
@@ -113,7 +113,7 @@ const content: HomeContent = {
     fallbackTitle: 'Des tarifs simples, en dollars',
     priceLine: (p) => `${p} pour 10\u00a0000 emails, vérification catch-all comprise.`,
     claim: { before: '', link: 'Comparez avec les autres vérificateurs', after: '.' },
-    text: 'Vous ne payez que ce que vous utilisez. Les crédits n’expirent pas.',
+    text: 'Pas de frais cachés. Choisissez des packs de crédits en achat unique, un abonnement mensuel avec 25 % de remise ou un abonnement annuel avec 40 % de remise. Les crédits n’expirent pas.',
   },
   switcher: {
     id: 'alternatives',

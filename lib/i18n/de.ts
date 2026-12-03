@@ -166,7 +166,10 @@ export const consoleStrings = {
 export const pricing = {
   payg: 'Einmalig (Pay as you go)',
   subscription: 'Monatsabo',
-  save: '10 % sparen',
+  save: '25 % sparen',
+  yearly: 'Jahresabo',
+  saveYearly: '40 % sparen',
+  billedYearly: '{total} jährlich abgerechnet',
   colVolume: 'Credits',
   colRate: 'Preis pro Credit',
   colSave: 'Ersparnis',

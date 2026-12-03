@@ -25,13 +25,14 @@ const features = [
 const howItWorks = [
   { Icon: CreditCard, wrap: 'bg-indigo-600 shadow-indigo-600/10', title: '1 Credit = 1 Email', body: 'Each email verification uses exactly one credit from your balance, including catch-all and SEG-protected addresses.' },
   { Icon: TrendingDown, wrap: 'bg-emerald-500 shadow-emerald-500/10', title: 'Volume savings', body: 'Buy more credits, pay less per credit, from $0.0017 down to $0.0007.' },
-  { Icon: Percent, wrap: 'bg-violet-600 shadow-violet-600/10', title: '10% subscription discount', body: 'Subscribe monthly and save 10% automatically on every package.' },
+  { Icon: Percent, wrap: 'bg-violet-600 shadow-violet-600/10', title: '25% off monthly, 40% off yearly', body: 'Subscribe monthly and save 25% on every package. Pay yearly and save 40%, with all 12 months of credits added at once.' },
   { Icon: InfinityIcon, wrap: 'bg-amber-500 shadow-amber-500/10', title: 'Credits never expire', body: 'Use your credits anytime. They stay in your account until you need them.' },
 ]
 
 const faqs: FaqItem[] = [
   { q: 'What payment methods do you accept?', a: 'We accept all major credit and debit cards through our secure Stripe payment processor.' },
   { q: 'Can I cancel my subscription anytime?', a: "Yes! Cancel anytime. You'll keep all credits already in your account and won't be charged again." },
+  { q: 'How does the yearly plan work?', a: 'You pay once a year with 40% off. All 12 months of credits are added to your account at once, and they never expire.' },
   { q: 'What happens if I run out of credits?', a: 'Simply purchase more credits anytime. Your account is topped up instantly.' },
   { q: 'Do you offer refunds?', a: 'Credits are generally non-refundable. We handle exceptional circumstances on a case-by-case basis. See our Refund Policy for details.' },
   { q: 'Is there a minimum purchase?', a: 'The minimum purchase is 3,000 credits ($5.00). You also get 1,000 free trial credits before purchasing.' },
@@ -55,7 +56,7 @@ export default function PricingPage() {
           <span className="bg-gradient-to-r from-indigo-600 via-indigo-500 to-emerald-600 bg-clip-text text-transparent">pricing</span>
         </h1>
         <p className="text-base md:text-lg text-slate-600 font-medium max-w-2xl mx-auto leading-relaxed">
-          Pay only for what you use. No monthly fees, no hidden charges, and credits never expire.
+          Buy credits once, or subscribe and save 25% monthly or 40% yearly. No hidden charges, and credits never expire.
           Start with <strong className="text-indigo-600 font-extrabold">1,000 free trial credits</strong>, no card required.
         </p>
       </section>

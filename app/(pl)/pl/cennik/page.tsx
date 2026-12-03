@@ -7,7 +7,7 @@ import { hreflangAlternates } from '@/lib/i18n/clusters'
 
 const PATH = '/pl/cennik'
 const DESC =
-  'Cennik weryfikacji email: od 9,90 USD za 10 000 kredytów, do 0,0007 USD za adres. Płatność za użycie lub abonament z rabatem 10%. Kredyty nie wygasają.'
+  'Cennik weryfikacji email: od 9,90 USD za 10 000 kredytów, do 0,0007 USD za adres. Płatność za użycie lub rabat: 25% miesięcznie, 40% rocznie. Kredyty nie wygasają.'
 
 export const metadata: Metadata = {
   title: { absolute: 'Cennik weryfikacji email: 10 000 adresów za 9,90 USD | Giggal.ai' },
@@ -31,7 +31,7 @@ const content: PricingContent = {
   h1Accent: 'email',
   intro: (
     <>
-      Płacisz tylko za to, czego używasz. Nie ma obowiązkowego abonamentu ani ukrytych opłat, a kredyty nie wygasają.
+      Kup kredyty jednorazowo albo wybierz abonament i oszczędzaj 25% miesięcznie lub 40% rocznie. Nie ma ukrytych opłat, a kredyty nie wygasają.
       Na start dostajesz <strong className="text-indigo-600 font-extrabold">1000 darmowych kredytów próbnych</strong>, bez karty.
     </>
   ),
@@ -56,7 +56,7 @@ const content: PricingContent = {
   rules: [
     { title: '1 kredyt = 1 adres', body: 'Każda weryfikacja zużywa dokładnie jeden kredyt z twojego salda. Dotyczy to także adresów catch-all i adresów za bramkami bezpieczeństwa.' },
     { title: 'Rabat za wolumen', body: 'Im więcej kredytów kupujesz, tym mniej płacisz za kredyt: od 0,0017 USD do 0,0007 USD.' },
-    { title: '10% rabatu w abonamencie', body: 'W abonamencie miesięcznym automatycznie oszczędzasz 10% na każdym pakiecie.' },
+    { title: '25% taniej miesięcznie, 40% taniej rocznie', body: 'W abonamencie miesięcznym oszczędzasz 25% na każdym pakiecie. Przy płatności rocznej oszczędzasz 40%, a kredyty za wszystkie 12 miesięcy trafiają na konto od razu.' },
     { title: 'Kredyty nie wygasają', body: 'Używasz ich, kiedy chcesz. Zostają na koncie tak długo, jak ich potrzebujesz.' },
   ],
   faqTitle: 'Najczęstsze pytania',
@@ -64,6 +64,7 @@ const content: PricingContent = {
   faq: [
     { q: 'Jakie metody płatności akceptujecie?', a: 'Wszystkie popularne karty kredytowe i debetowe, przez Stripe. Ceny są w dolarach amerykańskich. Kurs wymiany stosuje twój bank.' },
     { q: 'Czy mogę zrezygnować z abonamentu w dowolnej chwili?', a: 'Tak, w dowolnej chwili. Zachowujesz wszystkie kredyty na koncie i nie płacisz nic więcej.' },
+    { q: 'Jak działa abonament roczny?', a: 'Płacisz raz w roku, z rabatem 40%. Kredyty za wszystkie 12 miesięcy trafiają na twoje konto od razu i nigdy nie wygasają.' },
     { q: 'Co się stanie, gdy skończą mi się kredyty?', a: 'Dokupujesz je, kiedy chcesz. Saldo aktualizuje się od razu.' },
     { q: 'Czy zwracacie pieniądze?', a: 'Co do zasady kredyty nie podlegają zwrotowi. Wyjątkowe przypadki rozpatrujemy indywidualnie. Za wyniki „nieznany” zwracamy kredyty. Szczegóły są w polityce zwrotów.' },
     { q: 'Czy jest minimalny zakup?', a: 'Najmniejszy pakiet to 3000 kredytów (5,00 USD). Przed zakupem masz do dyspozycji 1000 darmowych kredytów próbnych.' },

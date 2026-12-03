@@ -36,7 +36,7 @@ const sections: LegalSection[] = [
   { heading: '2.2 Sistema a crediti', level: 3, paragraphs: ['Il nostro servizio funziona con un modello a crediti in cui:'], list: [
     '1 credito = 1 verifica email: ogni verifica di un indirizzo email consuma esattamente 1 credito dal saldo del tuo account',
     'A consumo: acquista crediti in qualsiasi momento, in pacchetti da 3.000 a 1.000.000 di crediti',
-    'Abbonamenti ricorrenti: sottoscrivi pacchetti di crediti mensili ricorrenti con uno sconto del 10% sul prezzo normale',
+    'Abbonamenti ricorrenti: sottoscrivi pacchetti di crediti mensili con uno sconto del 25%, o pacchetti di crediti annuali con uno sconto del 40%, sul prezzo normale',
     'Nessuna scadenza: i crediti non scadono mai e restano disponibili nel tuo account finché non vengono usati',
     'Prova gratuita: i nuovi account ricevono 1.000 crediti omaggio per provare il servizio',
   ]},
@@ -64,7 +64,8 @@ const sections: LegalSection[] = [
   ]},
   { heading: '4.1 Modalità di acquisto dei crediti', level: 3, paragraphs: ['Puoi acquistare crediti con le seguenti modalità:'], list: [
     'Acquisto una tantum (a consumo): acquista pacchetti di crediti quando ti servono, con aggiunta immediata al tuo account',
-    'Abbonamento mensile ricorrente: ricevi crediti automaticamente ogni mese con uno sconto del 10%',
+    'Abbonamento mensile ricorrente: ricevi crediti automaticamente ogni mese con uno sconto del 25%',
+    'Abbonamento annuale: paghi una volta all\'anno con uno sconto del 40% e ricevi in una sola volta i crediti di tutti e 12 i mesi',
   ]},
   { heading: '4.2 Prezzi e fatturazione', level: 3, paragraphs: [
     'Tutti i prezzi sono indicati in USD e includono le spese applicabili. I crediti vengono aggiunti immediatamente al tuo account alla conferma del pagamento. Nessun acquisto di crediti è rimborsabile, salvo quanto richiesto dalla legge o quanto espressamente previsto dalla nostra Politica sui rimborsi.',
@@ -76,12 +77,12 @@ const sections: LegalSection[] = [
     'Possono essere usati per verificare fino a 1.000 indirizzi email',
     'Ti aiutano a valutare la qualità del nostro servizio prima dell\'acquisto',
   ]},
-  { heading: '5. Servizi in abbonamento ricorrente', paragraphs: ['Gli abbonamenti mensili ricorrenti ai crediti vengono addebitati automaticamente ogni mese. L\'addebito avviene in anticipo su base mensile ricorrente, e i crediti vengono aggiunti al tuo account al buon esito del pagamento. Le condizioni principali sono:'], list: [
+  { heading: '5. Servizi in abbonamento ricorrente', paragraphs: ['Gli abbonamenti ricorrenti ai crediti vengono addebitati automaticamente e in anticipo, ogni mese con il piano mensile e ogni anno con il piano annuale. I crediti vengono aggiunti al tuo account al buon esito del pagamento. Il piano annuale aggiunge i crediti di tutti e 12 i mesi all\'inizio di ogni periodo di fatturazione annuale. Le condizioni principali sono:'], list: [
     'Gli abbonamenti si rinnovano automaticamente alla fine di ogni ciclo di fatturazione, salvo disdetta',
     'Puoi disdire l\'abbonamento in qualsiasi momento prima della successiva data di fatturazione',
     'La disdetta ha effetto alla fine del periodo di fatturazione in corso',
     'I crediti già aggiunti al tuo account restano disponibili dopo la disdetta',
-    'Gli abbonati ricorrenti ricevono uno sconto del 10% rispetto al prezzo a consumo',
+    'Gli abbonati mensili ricevono uno sconto del 25% e gli abbonati annuali uno sconto del 40% rispetto al prezzo a consumo',
   ]},
   { heading: '6. Uso e gestione dei crediti' },
   { heading: '6.1 Consumo dei crediti', level: 3, paragraphs: ['I crediti vengono consumati come segue:'], list: [
@@ -174,7 +175,7 @@ export default function TerminiPage() {
       path="/it/termini"
       title="Termini di"
       accent="servizio"
-      updated="22 ottobre 2026"
+      updated="2 dicembre 2026"
       englishHref="/terms-of-service"
       sections={sections}
     />

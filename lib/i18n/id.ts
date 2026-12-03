@@ -163,7 +163,10 @@ export const consoleStrings = {
 export const pricing = {
   payg: 'Bayar sesuai pemakaian (pembelian sekali)',
   subscription: 'Langganan bulanan',
-  save: 'Hemat 10%',
+  save: 'Hemat 25%',
+  yearly: 'Langganan tahunan',
+  saveYearly: 'Hemat 40%',
+  billedYearly: '{total} ditagih per tahun',
   colVolume: 'Kredit',
   colRate: 'Harga per kredit',
   colSave: 'Penghematan',

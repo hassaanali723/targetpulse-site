@@ -21,7 +21,7 @@ const sections: LegalSection[] = [
   { heading: '2. Come funziona il nostro sistema a crediti', paragraphs: ['Giggal.ai funziona con un sistema a crediti per la verifica email:'], list: [
     '1 credito = 1 convalida email: ogni verifica di un indirizzo email consuma 1 credito dal tuo account',
     'A consumo: acquista crediti in blocco in qualsiasi momento (pacchetti da 3.000 a 1.000.000 di crediti)',
-    'Crediti ricorrenti: sottoscrivi pacchetti di crediti mensili ricorrenti con uno sconto del 10%',
+    'Crediti ricorrenti: sottoscrivi pacchetti di crediti mensili con uno sconto del 25%, o pacchetti di crediti annuali con uno sconto del 40%',
     'Nessuna scadenza: i crediti non scadono mai e restano nel tuo account finché non vengono usati',
   ]},
   { heading: '3. Crediti di prova gratuiti', paragraphs: ['I nuovi utenti ricevono 1.000 crediti di prova gratuiti per provare il nostro servizio di verifica email. Tieni presente che:'], list: [
@@ -36,8 +36,8 @@ const sections: LegalSection[] = [
     'I crediti non scadono e mantengono il loro valore a tempo indeterminato',
     'Hai la flessibilità di usarli in qualsiasi momento',
   ]},
-  { heading: '4.2 Abbonamenti a crediti ricorrenti', level: 3, paragraphs: ['Per gli abbonamenti mensili ricorrenti ai crediti:'], list: [
-    'I crediti vengono addebitati e aggiunti al tuo account ogni mese',
+  { heading: '4.2 Abbonamenti a crediti ricorrenti', level: 3, paragraphs: ['Per gli abbonamenti ricorrenti ai crediti, mensili e annuali:'], list: [
+    'I crediti vengono addebitati e aggiunti al tuo account ogni mese, oppure, con il piano annuale, quelli di tutti e 12 i mesi in una sola volta',
     'Puoi disdire l\'abbonamento in qualsiasi momento prima del ciclo di fatturazione successivo',
     'I crediti già aggiunti al tuo account non sono rimborsabili',
     'La disdetta ha effetto alla fine del periodo di fatturazione in corso',
@@ -108,7 +108,7 @@ export default function RimborsiPage() {
       path="/it/rimborsi"
       title="Politica sui"
       accent="rimborsi"
-      updated="22 ottobre 2026"
+      updated="2 dicembre 2026"
       englishHref="/refund-policy"
       sections={sections}
     />

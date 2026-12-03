@@ -172,7 +172,10 @@ export const consoleStrings = {
 export const pricing = {
   payg: 'Kullandıkça öde (tek seferlik)',
   subscription: 'Aylık abonelik',
-  save: '%10 tasarruf',
+  save: '%25 tasarruf',
+  yearly: 'Yıllık abonelik',
+  saveYearly: '%40 tasarruf',
+  billedYearly: 'Yıllık {total} olarak faturalandırılır',
   colVolume: 'Kredi miktarı',
   colRate: 'Kredi başına fiyat',
   colSave: 'Tasarruf',

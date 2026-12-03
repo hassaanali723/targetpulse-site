@@ -89,7 +89,7 @@ const content: HomeContent = {
       { title: 'Verificação catch-all', body: 'Uma resposta de verdade em domínios catch-all, em vez de "arriscado".', points: ['Custa o mesmo crédito que qualquer outra verificação', 'Funciona com domínios protegidos por gateways como Mimecast e Proofpoint'], link: 'Como funciona a verificação catch-all' },
       { title: 'API para desenvolvedores', body: 'Verifique endereços nos seus formulários de cadastro e nos seus apps.', points: ['Um endereço ou uma lista inteira por chamada', 'Chaves de API no seu painel'], link: 'Documentação da API' },
       { title: 'Integrações com CRM e apps', body: 'Envie os contatos limpos para HubSpot, Mailchimp e outros.', points: ['Funciona com as ferramentas que você já usa', 'Zapier e n8n para todo o resto'], link: 'Ver todas as integrações' },
-      { title: 'Preços por uso', body: 'Todos os preços são públicos. Os créditos não expiram.', points: ['Sem mensalidade obrigatória', 'Compre mais só quando precisar'], link: 'Ver todos os preços' },
+      { title: 'Pague pelo uso ou economize com um plano', body: 'Todos os preços são públicos. Os créditos não expiram.', points: ['Pacotes de compra única, sem compromisso', 'Economize 25 % ao mês ou 40 % ao ano'], link: 'Ver todos os preços' },
       { title: 'Suporte prioritário', body: 'Travou em algo? Fale direto com nossos engenheiros.', points: ['Pessoas de verdade, não um bot', 'Fale por e-mail ou pelo formulário de contato'], link: 'Falar com o suporte' },
     ],
     preview: {
@@ -112,7 +112,7 @@ const content: HomeContent = {
     fallbackTitle: 'Preços simples, em dólares',
     priceLine: (p) => `${p} por 10.000 e-mails, verificação catch-all incluída.`,
     claim: { before: '', link: 'Compare com outros verificadores', after: '.' },
-    text: 'Você paga só pelo que usa. Os créditos não expiram.',
+    text: 'Sem custos escondidos. Escolha pacotes de créditos de compra única, planos mensais com 25 % de desconto ou planos anuais com 40 % de desconto. Os créditos não expiram.',
   },
   switcher: {
     id: 'alternativas',

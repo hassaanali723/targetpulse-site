@@ -9,7 +9,7 @@ import { hreflangAlternates } from '@/lib/i18n/clusters'
 const PATH = '/tr/fiyatlar'
 const TITLE = 'E-posta doğrulama fiyatları: 10.000 kredi $9,90'
 const DESC =
-  'E-posta doğrulama fiyatları: 10.000 kredi $9,90, adres başına en düşük $0,0007. Tek seferlik alın veya abonelikle %10 tasarruf edin. Kredilerin süresi dolmaz.'
+  'E-posta doğrulama fiyatları: 10.000 kredi $9,90, adres başına en düşük $0,0007. Tek seferlik alın veya aylık %25, yıllık %40 tasarruf edin. Kredilerin süresi dolmaz.'
 
 export const metadata: Metadata = {
   title: { absolute: `${TITLE} | Giggal.ai` },
@@ -33,7 +33,7 @@ const content: PricingContent = {
   h1Accent: 'fiyatları',
   intro: (
     <>
-      Yalnızca kullandığınız kadar ödersiniz. Aylık ücret yok, gizli masraf yok ve kredilerin süresi hiç dolmaz.{' '}
+      Kredileri tek seferlik satın alın ya da abone olup aylık planda %25, yıllık planda %40 tasarruf edin. Gizli masraf yok ve kredilerin süresi hiç dolmaz.{' '}
       <strong className="text-indigo-600 font-extrabold">1.000 ücretsiz deneme kredisiyle</strong> başlarsınız, kart gerekmez.
     </>
   ),
@@ -58,7 +58,7 @@ const content: PricingContent = {
   rules: [
     { title: '1 kredi = 1 e-posta', body: 'Her e-posta doğrulaması bakiyenizden tam olarak bir kredi kullanır. Catch-all adresler ve SEG korumalı adresler de buna dahildir.' },
     { title: 'Hacim indirimi', body: 'Ne kadar çok kredi alırsanız kredi başına o kadar az ödersiniz: $0,0017 ila $0,0007.' },
-    { title: 'Abonelikte %10 indirim', body: 'Aylık abone olun, her pakette otomatik olarak %10 tasarruf edin.' },
+    { title: 'Aylık planda %25, yıllık planda %40 indirim', body: 'Aylık abone olun, her pakette %25 tasarruf edin. Yıllık ödeyin, %40 tasarruf edin. 12 ayın tüm kredileri hesabınıza tek seferde eklenir.' },
     { title: 'Kredilerin süresi dolmaz', body: 'Kredilerinizi istediğiniz zaman kullanın. İhtiyacınız olana kadar hesabınızda kalır.' },
   ],
   faqTitle: 'Sık sorulan sorular',
@@ -66,6 +66,7 @@ const content: PricingContent = {
   faq: [
     { q: 'Hangi ödeme yöntemlerini kabul ediyorsunuz?', a: 'Güvenli ödeme altyapımız Stripe üzerinden tüm yaygın kredi kartlarını ve banka kartlarını kabul ediyoruz. Fiyatlar ABD doları cinsindendir. Döviz kurunu bankanız uygular.' },
     { q: 'Aboneliğimi istediğim zaman iptal edebilir miyim?', a: 'Evet, istediğiniz zaman iptal edebilirsiniz. Hesabınızdaki tüm krediler sizde kalır ve sizden tekrar ücret alınmaz.' },
+    { q: 'Yıllık plan nasıl işler?', a: 'Yılda bir kez %40 indirimle ödersiniz. 12 ayın tüm kredileri hesabınıza tek seferde eklenir ve kredilerin süresi hiç dolmaz.' },
     { q: 'Kredilerim biterse ne olur?', a: 'İstediğiniz zaman yeni kredi satın alabilirsiniz. Bakiyeniz anında yüklenir.' },
     { q: 'İade yapıyor musunuz?', a: 'Krediler genel olarak iade edilmez. İstisnai durumları tek tek değerlendiririz. Sonucu "bilinmiyor" olan doğrulamaların kredisi size geri verilir. Ayrıntılar iade politikamızda yer alır.' },
     { q: 'Asgari satın alma tutarı var mı?', a: 'En küçük paket 3.000 kredidir ($5,00). Satın almadan önce 1.000 ücretsiz deneme kredisi de alırsınız.' },

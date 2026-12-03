@@ -17,7 +17,7 @@ const sections: LegalSection[] = [
   { heading: '2. So funktioniert unser Credit-System', paragraphs: ['Giggal.ai arbeitet bei der E-Mail-Verifizierung mit einem Credit-System:'], list: [
     '1 Credit = 1 E-Mail-Prüfung: Jede Prüfung einer E-Mail-Adresse verbraucht 1 Credit von Ihrem Konto',
     'Pay as you go: Sie können jederzeit Credits in größeren Mengen kaufen (Pakete von 3.000 bis 1.000.000 Credits)',
-    'Wiederkehrende Credits: Sie können monatlich wiederkehrende Credit-Pakete mit 10 % Rabatt abonnieren',
+    'Wiederkehrende Credits: Sie können monatliche Credit-Pakete mit 25 % Rabatt oder jährliche Credit-Pakete mit 40 % Rabatt abonnieren',
     'Kein Verfall: Credits verfallen nie und bleiben auf Ihrem Konto, bis sie genutzt werden',
   ]},
   { heading: '3. Kostenlose Test-Credits', paragraphs: ['Neue Nutzer erhalten 1.000 kostenlose Test-Credits, um unseren E-Mail-Verifizierungsdienst zu testen. Bitte beachten Sie:'], list: [
@@ -32,8 +32,8 @@ const sections: LegalSection[] = [
     'Credits nicht verfallen und ihren Wert unbegrenzt behalten',
     'Sie flexibel sind und die Credits jederzeit nutzen können',
   ]},
-  { heading: '4.2 Wiederkehrende Credit-Abonnements', level: 3, paragraphs: ['Für monatlich wiederkehrende Credit-Abonnements gilt:'], list: [
-    'Credits werden monatlich abgerechnet und Ihrem Konto gutgeschrieben',
+  { heading: '4.2 Wiederkehrende Credit-Abonnements', level: 3, paragraphs: ['Für wiederkehrende monatliche und jährliche Credit-Abonnements gilt:'], list: [
+    'Credits werden jeden Monat abgerechnet und Ihrem Konto gutgeschrieben, bei einem Jahresabonnement für alle 12 Monate auf einmal',
     'Sie können Ihr Abonnement jederzeit vor dem nächsten Abrechnungszeitraum kündigen',
     'Bereits auf Ihr Konto gutgeschriebene Credits sind nicht erstattbar',
     'Die Kündigung wird zum Ende Ihres laufenden Abrechnungszeitraums wirksam',
@@ -105,7 +105,7 @@ export default function RueckerstattungPage() {
       path="/de/rueckerstattung"
       title=""
       accent="Rückerstattungsrichtlinie"
-      updated="22. Oktober 2026"
+      updated="2. Dezember 2026"
       englishHref="/refund-policy"
       sections={sections}
     />

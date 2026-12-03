@@ -90,7 +90,7 @@ const content: HomeContent = {
       { title: 'Catch-all-verificatie', body: 'Een echt antwoord op catch-all-domeinen, in plaats van "riskant".', points: ['Eén credit, net als elke andere controle', 'Werkt achter gateways zoals Mimecast en Proofpoint'], link: 'Zo werkt catch-all-verificatie' },
       { title: 'API voor ontwikkelaars', body: 'Controleer adressen in je aanmeldformulieren en je apps.', points: ['Eén adres of een hele lijst per aanroep', 'API-sleutels in je dashboard'], link: 'API-documentatie' },
       { title: 'Integraties met CRM en apps', body: 'Stuur opgeschoonde contacten naar HubSpot, Mailchimp en meer.', points: ['Werkt met de tools die je al gebruikt', 'Zapier en n8n voor al het andere'], link: 'Alle integraties bekijken' },
-      { title: 'Betalen per gebruik', body: 'Alle prijzen zijn openbaar. Credits verlopen niet.', points: ['Geen maandelijkse verplichting', 'Bijkopen alleen als je het nodig hebt'], link: 'Alle prijzen bekijken' },
+      { title: 'Betalen per gebruik of besparen met een abonnement', body: 'Alle prijzen zijn openbaar. Credits verlopen niet.', points: ['Losse pakketten, zonder verplichting', 'Bespaar 25% per maand of 40% per jaar'], link: 'Alle prijzen bekijken' },
       { title: 'Support met voorrang', body: 'Heb je een probleem? Onze engineers helpen je direct.', points: ['Echte mensen, geen bot', 'Via e-mail of het contactformulier'], link: 'Contact opnemen met support' },
     ],
     preview: {
@@ -113,7 +113,7 @@ const content: HomeContent = {
     fallbackTitle: 'Eenvoudige prijzen in dollars',
     priceLine: (p) => `${p} voor 10.000 e-mails, inclusief catch-all-verificatie.`,
     claim: { before: '', link: 'Vergelijk met andere verificatietools', after: '.' },
-    text: 'Je betaalt alleen voor wat je gebruikt. Credits verlopen niet.',
+    text: 'Geen verborgen kosten. Kies losse creditpakketten, een maandabonnement met 25% korting of een jaarabonnement met 40% korting. Credits verlopen niet.',
   },
   switcher: {
     id: 'alternatieven',

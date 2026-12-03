@@ -37,7 +37,7 @@ const sections: LegalSection[] = [
   { heading: '2.2 Sistema de créditos', level: 3, paragraphs: ['Nosso serviço funciona com um modelo baseado em créditos, no qual:'], list: [
     '1 crédito = 1 verificação de e-mail: cada verificação de endereço de e-mail consome exatamente 1 crédito do saldo da sua conta',
     'Pagamento pelo uso: compre créditos a qualquer momento, em pacotes de 3.000 a 1.000.000 de créditos',
-    'Assinaturas recorrentes: assine pacotes mensais recorrentes de créditos com 10 % de desconto sobre o preço normal',
+    'Assinaturas recorrentes: assine pacotes mensais de créditos com 25 % de desconto, ou pacotes anuais de créditos com 40 % de desconto, sobre o preço normal',
     'Sem validade: os créditos nunca expiram e permanecem disponíveis na sua conta até serem usados',
     'Teste grátis: as contas novas recebem 1.000 créditos gratuitos para testar o serviço',
   ]},
@@ -65,7 +65,8 @@ const sections: LegalSection[] = [
   ]},
   { heading: '4.1 Modalidades de compra de créditos', level: 3, paragraphs: ['Você pode comprar créditos pelas seguintes modalidades:'], list: [
     'Compra única (pagamento pelo uso): compre pacotes de créditos conforme a necessidade, com adição imediata à conta',
-    'Assinatura mensal recorrente: receba créditos automaticamente todo mês com 10 % de desconto',
+    'Assinatura mensal recorrente: receba créditos automaticamente todo mês com 25 % de desconto',
+    'Assinatura anual: pague uma vez por ano com 40 % de desconto e receba os créditos dos 12 meses de uma vez',
   ]},
   { heading: '4.2 Preços e cobrança', level: 3, paragraphs: [
     'Todos os preços são exibidos em dólares americanos (USD) e incluem as taxas aplicáveis. Os créditos são adicionados à sua conta imediatamente após a confirmação do pagamento. Nenhuma compra de créditos é reembolsável, salvo quando a lei exigir ou quando a nossa Política de reembolso previr expressamente.',
@@ -77,12 +78,12 @@ const sections: LegalSection[] = [
     'Podem ser usados para verificar até 1.000 endereços de e-mail',
     'Ajudam você a avaliar a qualidade do nosso serviço antes de comprar',
   ]},
-  { heading: '5. Serviços de assinatura recorrente', paragraphs: ['As assinaturas mensais recorrentes de créditos são cobradas automaticamente todo mês. A cobrança é feita antecipadamente, de forma mensal e recorrente, e os créditos são adicionados à sua conta após a confirmação do pagamento. Os principais termos incluem:'], list: [
+  { heading: '5. Serviços de assinatura recorrente', paragraphs: ['As assinaturas recorrentes de créditos são cobradas automaticamente e antecipadamente, todo mês no plano mensal e todo ano no plano anual. Os créditos são adicionados à sua conta após a confirmação do pagamento. O plano anual adiciona os créditos dos 12 meses no início de cada período de cobrança anual. Os principais termos incluem:'], list: [
     'As assinaturas se renovam automaticamente ao fim de cada ciclo de cobrança, salvo cancelamento',
     'Você pode cancelar a sua assinatura a qualquer momento antes da próxima data de cobrança',
     'O cancelamento produz efeito ao fim do período de cobrança em curso',
     'Os créditos já adicionados à sua conta continuam disponíveis após o cancelamento',
-    'Os assinantes recorrentes recebem 10 % de desconto em relação aos preços do pagamento pelo uso',
+    'Os assinantes mensais recebem 25 % de desconto e os assinantes anuais recebem 40 % de desconto em relação aos preços do pagamento pelo uso',
   ]},
   { heading: '6. Uso e gestão dos créditos' },
   { heading: '6.1 Consumo de créditos', level: 3, paragraphs: ['Os créditos são consumidos da seguinte forma:'], list: [
@@ -171,7 +172,7 @@ export default function TermosPage() {
       path="/pt-br/termos"
       title="Termos de"
       accent="serviço"
-      updated="22 de outubro de 2026"
+      updated="2 de dezembro de 2026"
       englishHref="/terms-of-service"
       sections={sections}
     />

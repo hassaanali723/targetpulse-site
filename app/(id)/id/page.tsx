@@ -92,7 +92,7 @@ const content: HomeContent = {
       { title: 'Verifikasi catch-all', body: 'Hasil yang jelas untuk domain catch-all, bukan sekadar "berisiko".', points: ['Satu kredit, sama seperti pengecekan lain', 'Juga untuk alamat di balik gateway seperti Mimecast dan Proofpoint'], link: 'Cara kerja verifikasi catch-all' },
       { title: 'API untuk developer', body: 'Cek alamat email di formulir pendaftaran dan aplikasi Anda.', points: ['Satu alamat atau seluruh daftar per panggilan', 'API key (kunci API) ada di dashboard Anda'], link: 'Dokumentasi API' },
       { title: 'Integrasi dengan CRM dan aplikasi', body: 'Kirim kontak yang sudah bersih ke HubSpot, Mailchimp, dan lainnya.', points: ['Bekerja dengan alat yang sudah Anda pakai', 'Zapier dan n8n untuk semua alat lainnya'], link: 'Lihat semua integrasi' },
-      { title: 'Bayar sesuai pemakaian', body: 'Semua harga terbuka untuk umum. Kredit tidak kedaluwarsa.', points: ['Tanpa kewajiban bulanan', 'Beli kredit lagi hanya saat Anda membutuhkannya'], link: 'Lihat semua harga' },
+      { title: 'Bayar sesuai pemakaian atau hemat dengan langganan', body: 'Semua harga terbuka untuk umum. Kredit tidak kedaluwarsa.', points: ['Paket sekali beli, tanpa kewajiban', 'Hemat 25% bulanan atau 40% tahunan'], link: 'Lihat semua harga' },
       { title: 'Dukungan prioritas', body: 'Ada masalah? Engineer kami langsung membantu Anda.', points: ['Orang sungguhan, bukan bot', 'Lewat email atau formulir kontak'], link: 'Hubungi tim dukungan' },
     ],
     preview: {
@@ -115,7 +115,7 @@ const content: HomeContent = {
     fallbackTitle: 'Harga sederhana dalam dolar AS',
     priceLine: (p) => `${p} untuk 10.000 email, termasuk verifikasi catch-all.`,
     claim: { before: '', link: 'Bandingkan dengan alat verifikasi lain', after: '.' },
-    text: 'Anda hanya membayar yang Anda pakai. Kredit tidak kedaluwarsa.',
+    text: 'Tanpa biaya tersembunyi. Pilih paket kredit sekali beli, paket bulanan dengan diskon 25%, atau paket tahunan dengan diskon 40%. Kredit tidak kedaluwarsa.',
   },
   switcher: {
     id: 'alternatif',

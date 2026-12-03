@@ -9,7 +9,7 @@ import { hreflangAlternates } from '@/lib/i18n/clusters'
 const PATH = '/id/harga'
 const TITLE = 'Harga Verifikasi Email: 10.000 kredit untuk US$9,90'
 const DESC =
-  'Harga verifikasi email: US$9,90 untuk 10.000 kredit, hingga US$0,0007 per alamat. Beli satu kali atau berlangganan dengan diskon 10%. Kredit tidak kedaluwarsa.'
+  'Harga verifikasi email: US$9,90 untuk 10.000 kredit, hingga US$0,0007 per alamat. Beli satu kali, atau hemat 25% bulanan atau 40% tahunan. Kredit tidak kedaluwarsa.'
 
 export const metadata: Metadata = {
   title: { absolute: `${TITLE} | Giggal.ai` },
@@ -33,7 +33,7 @@ const content: PricingContent = {
   h1Accent: 'verifikasi email',
   intro: (
     <>
-      Anda hanya membayar yang Anda pakai. Tanpa langganan wajib, tanpa biaya tersembunyi, dan kredit tidak kedaluwarsa.
+      Beli kredit satu kali, atau berlangganan dan hemat 25% untuk paket bulanan atau 40% untuk paket tahunan. Tanpa biaya tersembunyi, dan kredit tidak kedaluwarsa.
       Anda mulai dengan <strong className="text-indigo-600 font-extrabold">1.000 kredit uji coba gratis</strong>, tanpa kartu kredit.
     </>
   ),
@@ -58,7 +58,7 @@ const content: PricingContent = {
   rules: [
     { title: '1 kredit = 1 alamat', body: 'Setiap pengecekan memakai tepat satu kredit dari saldo Anda. Ini juga berlaku untuk alamat catch-all dan alamat di balik gateway keamanan email.' },
     { title: 'Diskon volume', body: 'Makin banyak kredit yang Anda beli, makin murah harga per kredit: dari US$0,0017 sampai US$0,0007.' },
-    { title: 'Diskon 10% dengan langganan', body: 'Dengan langganan bulanan, Anda otomatis hemat 10% untuk setiap paket.' },
+    { title: 'Diskon 25% bulanan, 40% tahunan', body: 'Dengan langganan bulanan, Anda hemat 25% untuk setiap paket. Dengan pembayaran tahunan, Anda hemat 40%, dan kredit untuk 12 bulan langsung ditambahkan sekaligus.' },
     { title: 'Kredit tidak kedaluwarsa', body: 'Pakai kapan saja. Kredit tetap ada di akun Anda selama Anda membutuhkannya.' },
   ],
   faqTitle: 'Pertanyaan yang sering diajukan',
@@ -66,6 +66,7 @@ const content: PricingContent = {
   faq: [
     { q: 'Metode pembayaran apa yang diterima?', a: 'Semua kartu kredit dan kartu debit utama, melalui Stripe. Harga dalam dolar AS. Bank Anda yang menerapkan kurs.' },
     { q: 'Bisakah saya membatalkan langganan kapan saja?', a: 'Bisa, kapan saja. Semua kredit tetap ada di akun Anda dan Anda tidak membayar apa pun lagi.' },
+    { q: 'Bagaimana cara kerja paket tahunan?', a: 'Anda membayar sekali setahun dengan diskon 40%. Kredit untuk 12 bulan langsung ditambahkan ke akun Anda sekaligus, dan kredit tidak pernah kedaluwarsa.' },
     { q: 'Apa yang terjadi jika kredit saya habis?', a: 'Anda bisa membeli kredit baru kapan saja. Saldo Anda langsung diperbarui.' },
     { q: 'Apakah saya bisa mendapat pengembalian dana?', a: 'Pada dasarnya kredit tidak dapat dikembalikan. Kasus luar biasa kami tinjau satu per satu. Untuk hasil "tidak diketahui", kredit Anda dikembalikan. Rinciannya ada di kebijakan pengembalian dana.' },
     { q: 'Apakah ada pembelian minimum?', a: 'Paket terkecil adalah 3.000 kredit (US$5,00). Sebelum membeli, Anda mendapat 1.000 kredit uji coba gratis.' },

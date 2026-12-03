@@ -13,7 +13,7 @@ import { pricing } from '@/lib/i18n/it'
 
 const PATH = '/it/prezzi'
 const DESC =
-  'Prezzi della verifica email: da 9,90 $ per 10.000 crediti, fino a 0,0007 $ a email. A consumo o in abbonamento con il 10% di sconto. I crediti non scadono.'
+  'Prezzi della verifica email: da 9,90 $ per 10.000 crediti, fino a 0,0007 $ a email. A consumo, o risparmi il 25% al mese o il 40% all\'anno. I crediti non scadono.'
 
 export const metadata: Metadata = {
   title: { absolute: 'Prezzi Verifica Email: 10.000 Crediti a 9,90 $ | Giggal.ai' },
@@ -47,13 +47,14 @@ const features = [
 const howItWorks = [
   { Icon: CreditCard, wrap: 'bg-indigo-600 shadow-indigo-600/10', title: '1 credito = 1 email', body: 'Ogni verifica usa esattamente un credito dal tuo saldo, anche per gli indirizzi catch-all e quelli dietro gateway di sicurezza.' },
   { Icon: TrendingDown, wrap: 'bg-emerald-500 shadow-emerald-500/10', title: 'Sconti sul volume', body: 'Più crediti compri, meno paghi per credito: da 0,0017 $ fino a 0,0007 $.' },
-  { Icon: Percent, wrap: 'bg-violet-600 shadow-violet-600/10', title: '10% di sconto in abbonamento', body: 'Con l\'abbonamento mensile risparmi automaticamente il 10% su ogni pacchetto.' },
+  { Icon: Percent, wrap: 'bg-violet-600 shadow-violet-600/10', title: '25% di sconto al mese, 40% all\'anno', body: 'Con l\'abbonamento mensile risparmi il 25% su ogni pacchetto. Con il pagamento annuale risparmi il 40%, e i crediti di tutti e 12 i mesi vengono aggiunti in una sola volta.' },
   { Icon: InfinityIcon, wrap: 'bg-amber-500 shadow-amber-500/10', title: 'I crediti non scadono', body: 'Usali quando vuoi. Restano sul tuo account finché ti servono.' },
 ]
 
 const faqs: FaqItem[] = [
   { q: 'Quali metodi di pagamento accettate?', a: 'Tutte le principali carte di credito e debito, tramite Stripe. I prezzi sono in dollari USA; la tua banca applica il cambio.' },
   { q: 'Posso annullare l\'abbonamento quando voglio?', a: 'Sì, in qualsiasi momento. Conservi tutti i crediti già presenti sul tuo account e non ti verrà addebitato altro.' },
+  { q: 'Come funziona il piano annuale?', a: 'Paghi una volta all\'anno con il 40% di sconto. I crediti di tutti e 12 i mesi vengono aggiunti al tuo account in una sola volta, e non scadono mai.' },
   { q: 'Cosa succede se finisco i crediti?', a: 'Ne acquisti altri quando vuoi. Il saldo si aggiorna subito.' },
   { q: 'Fate rimborsi?', a: 'I crediti di norma non sono rimborsabili. I casi eccezionali vengono valutati uno per uno; i risultati "sconosciuta" vengono rimborsati in crediti. I dettagli sono nella politica sui rimborsi.' },
   { q: 'C\'è un acquisto minimo?', a: 'Il pacchetto minimo è di 3.000 crediti (5,00 $). Prima di acquistare hai 1.000 crediti di prova gratuiti.' },
@@ -75,7 +76,7 @@ export default function PrezziPage() {
           <span className="bg-gradient-to-r from-indigo-600 via-indigo-500 to-emerald-600 bg-clip-text text-transparent">email</span>
         </h1>
         <p className="text-base md:text-lg text-slate-600 font-medium max-w-2xl mx-auto leading-relaxed">
-          Paghi solo quello che usi. Nessun canone, nessun costo nascosto, e i crediti non scadono.
+          Acquisti i crediti una sola volta, oppure ti abboni e risparmi il 25% al mese o il 40% all&apos;anno. Nessun costo nascosto, e i crediti non scadono.
           Inizi con <strong className="text-indigo-600 font-extrabold">1.000 crediti di prova gratuiti</strong>, senza carta.
         </p>
       </section>

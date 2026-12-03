@@ -176,9 +176,9 @@ const FEATURES: {
     ),
   },
   {
-    title: 'Pay-as-you-go pricing',
+    title: 'Pay as you go or save with a plan',
     body: 'Every price is public. Credits never expire.',
-    points: ['No monthly commitment', 'Buy more only when you need it'],
+    points: ['One-time packs, no commitment', 'Save 25% monthly or 40% yearly'],
     iconBg: 'bg-amber-500',
     panelBg: 'bg-amber-50',
     linkColor: 'text-amber-600',
@@ -722,7 +722,7 @@ export default async function Home() {
             )}
           </p>
           <p className="mt-2 text-base text-slate-500">
-            No hidden fees. Choose between one-time credit packages or monthly plans to fit your outbound email volume.
+            No hidden fees. Choose one-time credit packages, monthly plans at 25% off, or yearly plans at 40% off.
           </p>
         </div>
 

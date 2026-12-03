@@ -222,7 +222,7 @@ const en: ListCleaningStrings = {
   pricingTitle: 'Email list cleaning pricing',
   pricingIntro:
     'Pay for the emails you clean, with no monthly commitment. One credit cleans one address, catch-all checks included. Credits never expire, and your first 1,000 are free.',
-  pricingFootnote: 'Cleaning a 10,000-contact list costs $9.90. Monthly plans save 10%. [See all prices](/pricing)',
+  pricingFootnote: 'Cleaning a 10,000-contact list costs $9.90. Monthly plans save 25% and yearly plans save 40%. [See all prices](/pricing)',
 
   oftenTitle: 'How often should you clean your email list?',
   oftenIntro:
@@ -428,7 +428,7 @@ const it: ListCleaningStrings = {
   pricingTitle: 'Prezzi della pulizia lista email',
   pricingIntro:
     'Paghi le email che pulisci, senza impegno mensile. Un credito pulisce un indirizzo, controlli catch-all inclusi. I crediti non scadono mai e i primi 1.000 sono gratuiti.',
-  pricingFootnote: 'Pulire una lista di 10.000 contatti costa 9,90 $. I piani mensili fanno risparmiare il 10%. [Vedi tutti i prezzi](/pricing)',
+  pricingFootnote: 'Pulire una lista di 10.000 contatti costa 9,90 $. I piani mensili fanno risparmiare il 25% e quelli annuali il 40%. [Vedi tutti i prezzi](/pricing)',
 
   oftenTitle: 'Ogni quanto dovresti pulire la tua lista email?',
   oftenIntro:
@@ -632,7 +632,7 @@ const de: ListCleaningStrings = {
   pricingTitle: 'Preise für die Bereinigung von E-Mail-Listen',
   pricingIntro:
     'Sie zahlen für die E-Mails, die Sie bereinigen, ohne monatliche Bindung. Ein Credit bereinigt eine Adresse, Catch-all-Prüfungen inklusive. Credits verfallen nie, und die ersten 1.000 sind kostenlos.',
-  pricingFootnote: 'Eine Liste mit 10.000 Kontakten zu bereinigen kostet 9,90 $. Mit dem Monatsabo sparen Sie 10 %. [Alle Preise ansehen](/pricing)',
+  pricingFootnote: 'Eine Liste mit 10.000 Kontakten zu bereinigen kostet 9,90 $. Mit dem Monatsabo sparen Sie 25 %, mit dem Jahresabo 40 %. [Alle Preise ansehen](/pricing)',
 
   oftenTitle: 'Wie oft sollten Sie Ihre E-Mail-Liste bereinigen?',
   oftenIntro:
@@ -836,7 +836,7 @@ const es: ListCleaningStrings = {
   pricingTitle: 'Precios de la limpieza de listas de correo',
   pricingIntro:
     'Paga por los correos que limpias, sin compromiso mensual. Un crédito limpia una dirección, con la comprobación catch-all incluida. Los créditos no caducan y los primeros 1.000 son gratis.',
-  pricingFootnote: 'Limpiar una lista de 10.000 contactos cuesta 9,90 $. Los planes mensuales ahorran un 10 %. [Ver todos los precios](/pricing)',
+  pricingFootnote: 'Limpiar una lista de 10.000 contactos cuesta 9,90 $. Los planes mensuales ahorran un 25 % y los anuales un 40 %. [Ver todos los precios](/pricing)',
 
   oftenTitle: '¿Cada cuánto deberías limpiar tu lista de correo?',
   oftenIntro:
@@ -1040,7 +1040,7 @@ const ptBr: ListCleaningStrings = {
   pricingTitle: 'Preços da limpeza de lista de e-mail',
   pricingIntro:
     'Pague pelos e-mails que você limpa, sem compromisso mensal. Um crédito limpa um endereço, com a verificação catch-all incluída. Os créditos nunca expiram e os primeiros 1.000 são grátis.',
-  pricingFootnote: 'Limpar uma lista de 10.000 contatos custa US$ 9,90. Os planos mensais economizam 10 %. [Ver todos os preços](/pricing)',
+  pricingFootnote: 'Limpar uma lista de 10.000 contatos custa US$ 9,90. Os planos mensais economizam 25 % e os anuais, 40 %. [Ver todos os preços](/pricing)',
 
   oftenTitle: 'Com que frequência você deve limpar sua lista de e-mail?',
   oftenIntro:
@@ -1243,7 +1243,7 @@ const ko: ListCleaningStrings = {
   pricingTitle: '이메일 리스트 정리 요금',
   pricingIntro:
     '정리한 이메일 수만큼만 결제하며, 월 약정은 없습니다. 크레딧 1개로 주소 1개를 정리하며, 캐치올 검사도 포함됩니다. 크레딧은 유효기간이 없고, 처음 1,000개는 무료입니다.',
-  pricingFootnote: '연락처 10,000개 리스트를 정리하는 비용은 US$9.90입니다. 월 구독은 10% 할인됩니다. [전체 요금 보기](/pricing)',
+  pricingFootnote: '연락처 10,000개 리스트를 정리하는 비용은 US$9.90입니다. 월 구독은 25%, 연간 구독은 40% 할인됩니다. [전체 요금 보기](/pricing)',
 
   oftenTitle: '이메일 리스트는 얼마나 자주 정리해야 합니까?',
   oftenIntro:
@@ -1433,7 +1433,7 @@ const tr: ListCleaningStrings = {
   beforeAfterOutro: 'Listeden çıkarılan adreslerin oranı: %{pct}. Standart bir temizleme aracının riskli olarak işaretleyeceği {kept} catch-all kişi listede tutuldu.',
   pricingTitle: 'Mail listesi temizleme fiyatları',
   pricingIntro: 'Aylık taahhüt olmadan, yalnızca temizlediğiniz e-postalar için ödeme yaparsınız. Bir kredi bir adresi temizler, catch-all kontrolleri dahildir. Kredilerin süresi dolmaz ve ilk 1.000 krediniz ücretsizdir.',
-  pricingFootnote: '10.000 kişilik bir listeyi temizlemek $9,90 tutar. Aylık planlarda %10 tasarruf edersiniz. [Tüm fiyatları görün](/pricing)',
+  pricingFootnote: '10.000 kişilik bir listeyi temizlemek $9,90 tutar. Aylık planlarda %25, yıllık planlarda %40 tasarruf edersiniz. [Tüm fiyatları görün](/pricing)',
   oftenTitle: 'Mail listenizi ne sıklıkla temizlemelisiniz?',
   oftenIntro: 'Adresler zamanla kendiliğinden eskir. İnsanlar iş değiştirir, şirketler alan adı değiştirir ve eski gelen kutuları kapatılır. En hızlı eskiyen listeler B2B listeleridir. Listenizi şu durumlarda temizleyin:',
   oftenBullets: [
@@ -1647,7 +1647,7 @@ const fr: ListCleaningStrings = {
   pricingIntro:
     'Payez les emails que vous nettoyez, sans engagement mensuel. Un crédit nettoie une adresse, contrôles catch-all compris. Les crédits n’expirent jamais, et les 1 000 premiers sont gratuits.',
   pricingFootnote:
-    'Nettoyer une liste de 10 000 contacts coûte 9,90 $. Les abonnements mensuels font économiser 10 %. [Voir tous les tarifs](/pricing)',
+    'Nettoyer une liste de 10 000 contacts coûte 9,90 $. Les abonnements mensuels font économiser 25 % et les abonnements annuels 40 %. [Voir tous les tarifs](/pricing)',
 
   oftenTitle: 'À quelle fréquence nettoyer votre liste email ?',
   oftenIntro:
@@ -1851,7 +1851,7 @@ const nl: ListCleaningStrings = {
   pricingTitle: 'Prijzen voor het opschonen van een e-maillijst',
   pricingIntro:
     'Je betaalt voor de e-mailadressen die je opschoont, zonder maandelijkse verplichting. Eén credit schoont één adres op, inclusief catch-all-controle. Credits verlopen nooit, en je eerste 1.000 zijn gratis.',
-  pricingFootnote: 'Een lijst van 10.000 contacten opschonen kost US$ 9,90. Met een maandabonnement bespaar je 10%. [Bekijk alle prijzen](/pricing)',
+  pricingFootnote: 'Een lijst van 10.000 contacten opschonen kost US$ 9,90. Met een maandabonnement bespaar je 25% en met een jaarabonnement 40%. [Bekijk alle prijzen](/pricing)',
 
   oftenTitle: 'Hoe vaak moet je je e-maillijst opschonen?',
   oftenIntro:
@@ -2065,7 +2065,7 @@ const pl: ListCleaningStrings = {
   pricingTitle: 'Cennik czyszczenia listy mailingowej',
   pricingIntro:
     'Płacisz za adresy, które czyścisz, bez miesięcznego zobowiązania. Jeden kredyt czyści jeden adres, a test catch-all jest w cenie. Kredyty nigdy nie wygasają, a pierwsze 1000 dostajesz za darmo.',
-  pricingFootnote: 'Wyczyszczenie listy 10 000 kontaktów kosztuje 9,90 USD. W abonamencie miesięcznym oszczędzasz 10%. [Zobacz wszystkie ceny](/pricing)',
+  pricingFootnote: 'Wyczyszczenie listy 10 000 kontaktów kosztuje 9,90 USD. W abonamencie miesięcznym oszczędzasz 25%, a w rocznym 40%. [Zobacz wszystkie ceny](/pricing)',
 
   oftenTitle: 'Jak często czyścić listę mailingową?',
   oftenIntro:
@@ -2278,7 +2278,7 @@ const id: ListCleaningStrings = {
   pricingIntro:
     'Bayar untuk email yang Anda bersihkan, tanpa komitmen bulanan. Satu kredit membersihkan satu alamat, termasuk pemeriksaan catch-all. Kredit tidak pernah kedaluwarsa, dan 1.000 kredit pertama Anda gratis.',
   pricingFootnote:
-    'Membersihkan daftar berisi 10.000 kontak seharga US$9,90. Dengan langganan bulanan, Anda hemat 10%. [Lihat semua harga](/pricing)',
+    'Membersihkan daftar berisi 10.000 kontak seharga US$9,90. Dengan langganan bulanan, Anda hemat 25%, dan dengan langganan tahunan 40%. [Lihat semua harga](/pricing)',
 
   oftenTitle: 'Seberapa sering Anda harus membersihkan daftar email?',
   oftenIntro:
@@ -2480,7 +2480,7 @@ const ja: ListCleaningStrings = {
   pricingTitle: 'メールリストのクリーニングの料金',
   pricingIntro:
     'クリーニングしたメールアドレスの分だけ支払います。月額の契約は不要です。1クレジットでアドレス1件をクリーニングでき、キャッチオールドメインのチェックも含まれます。クレジットに有効期限はなく、最初の1,000件は無料です。',
-  pricingFootnote: '10,000件のリストのクリーニングはUS$9.90です。月額プランは10%お得です。[すべての料金を見る](/pricing)',
+  pricingFootnote: '10,000件のリストのクリーニングはUS$9.90です。月額プランは25%、年額プランは40%お得です。[すべての料金を見る](/pricing)',
 
   oftenTitle: 'メールリストはどのくらいの頻度でクリーニングするべきですか？',
   oftenIntro:

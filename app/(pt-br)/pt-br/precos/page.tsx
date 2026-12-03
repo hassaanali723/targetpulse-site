@@ -4,7 +4,7 @@ import { hreflangAlternates } from '@/lib/i18n/clusters'
 
 const PATH = '/pt-br/precos'
 const DESC =
-  'Preços da verificação de e-mail: a partir de US$ 9,90 por 10.000 créditos, até US$ 0,0007 por e-mail. Pelo uso ou assinatura com 10 % de desconto. Sem validade.'
+  'Preços da verificação de e-mail: a partir de US$ 9,90 por 10.000 créditos, até US$ 0,0007 por e-mail. Pelo uso, ou economize 25 % ao mês ou 40 % ao ano. Sem validade.'
 
 export const metadata: Metadata = {
   title: { absolute: 'Preços: 10.000 Verificações de E-mail por US$ 9,90 | Giggal.ai' },
@@ -28,7 +28,7 @@ const content: PricingContent = {
   h1Accent: 'e-mail',
   intro: (
     <>
-      Você paga só o que usa. Sem mensalidade fixa, sem custos escondidos, e os créditos não expiram.
+      Você compra créditos uma única vez, ou assina e economiza 25 % ao mês ou 40 % ao ano. Sem custos escondidos, e os créditos não expiram.
       Comece com <strong className="text-indigo-600 font-extrabold">1.000 créditos de teste grátis</strong>, sem cartão.
     </>
   ),
@@ -53,7 +53,7 @@ const content: PricingContent = {
   rules: [
     { title: '1 crédito = 1 e-mail', body: 'Cada verificação usa exatamente um crédito do seu saldo, também em endereços catch-all e atrás de gateways de segurança.' },
     { title: 'Desconto por volume', body: 'Quanto mais créditos você compra, menos paga por crédito: de US$ 0,0017 a US$ 0,0007.' },
-    { title: '10 % de desconto na assinatura', body: 'Com a assinatura mensal você economiza automaticamente 10 % em cada pacote.' },
+    { title: '25 % de desconto no mensal, 40 % no anual', body: 'Com a assinatura mensal você economiza 25 % em cada pacote. No plano anual você economiza 40 %, e os créditos dos 12 meses são adicionados de uma vez.' },
     { title: 'Os créditos não expiram', body: 'Use quando quiser. Eles ficam na sua conta enquanto você precisar.' },
   ],
   faqTitle: 'Perguntas frequentes',
@@ -61,6 +61,7 @@ const content: PricingContent = {
   faq: [
     { q: 'Quais formas de pagamento vocês aceitam?', a: 'Todos os cartões de crédito e débito comuns, via Stripe. Os preços estão em dólares americanos; o seu banco aplica o câmbio.' },
     { q: 'Posso cancelar a assinatura quando quiser?', a: 'Sim, a qualquer momento. Você mantém todos os créditos da sua conta e nada mais é cobrado.' },
+    { q: 'Como funciona o plano anual?', a: 'Você paga uma vez por ano com 40 % de desconto. Os créditos dos 12 meses são adicionados à sua conta de uma vez, e eles nunca expiram.' },
     { q: 'O que acontece se os créditos acabarem?', a: 'Você compra mais quando quiser. O saldo é atualizado na hora.' },
     { q: 'Vocês fazem reembolso?', a: 'Os créditos normalmente não são reembolsáveis. Os casos excepcionais são avaliados um a um; os resultados "desconhecido" são devolvidos em créditos. Os detalhes estão na política de reembolso.' },
     { q: 'Existe compra mínima?', a: 'O pacote mínimo é de 3.000 créditos (US$ 5,00). Antes de comprar você tem 1.000 créditos de teste grátis.' },

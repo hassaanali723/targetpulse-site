@@ -17,7 +17,7 @@ const sections: LegalSection[] = [
   { heading: '2. Zo werkt ons creditsysteem', paragraphs: ['Giggal.ai werkt voor e-mailverificatie met een systeem van credits:'], list: [
     '1 credit = 1 e-mailvalidatie: elke verificatie van een e-mailadres kost 1 credit van je account',
     'Betalen per gebruik: je koopt op elk moment credits in bulk (pakketten van 3.000 tot 1.000.000 credits)',
-    'Terugkerende credits: je neemt een abonnement op maandelijkse creditpakketten met 10% korting',
+    'Terugkerende credits: je neemt een abonnement op maandelijkse creditpakketten met 25% korting, of op jaarlijkse creditpakketten met 40% korting',
     'Geen vervaldatum: credits verlopen nooit en blijven op je account tot je ze gebruikt',
   ]},
   { heading: '3. Gratis testcredits', paragraphs: ['Nieuwe gebruikers krijgen 1.000 gratis testcredits om onze dienst voor e-mailverificatie te testen. Let op:'], list: [
@@ -32,8 +32,8 @@ const sections: LegalSection[] = [
     'Credits verlopen niet en houden hun waarde onbeperkt',
     'Je kunt ze op elk moment gebruiken',
   ]},
-  { heading: '4.2 Abonnementen met terugkerende credits', level: 3, paragraphs: ['Voor maandelijkse abonnementen op credits geldt:'], list: [
-    'Credits worden elke maand gefactureerd en aan je account toegevoegd',
+  { heading: '4.2 Abonnementen met terugkerende credits', level: 3, paragraphs: ['Voor terugkerende maand- en jaarabonnementen op credits geldt:'], list: [
+    'Credits worden elke maand gefactureerd en aan je account toegevoegd, of bij een jaarabonnement voor alle 12 maanden in één keer',
     'Je kunt je abonnement op elk moment opzeggen vóór de volgende factuurperiode',
     'Credits die al aan je account zijn toegevoegd, worden niet terugbetaald',
     'De opzegging gaat in aan het einde van je lopende factuurperiode',
@@ -105,7 +105,7 @@ export default function TerugbetalingenPage() {
       path="/nl/terugbetalingen"
       title="Terugbetalingsbeleid"
       accent="voor credits"
-      updated="22 oktober 2026"
+      updated="2 december 2026"
       englishHref="/refund-policy"
       sections={sections}
     />

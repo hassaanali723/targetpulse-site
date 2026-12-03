@@ -12,7 +12,7 @@
 // which is the only way a file like this stays honest over a year.
 // ─────────────────────────────────────────────────────────────────────────────
 
-import { RAW_OFFERS } from '@/components/landing/pricingOffers'
+import { RAW_OFFERS, MONTHLY_PERCENT_OFF, YEARLY_PERCENT_OFF } from '@/components/landing/pricingOffers'
 import { GIGGAL, ALL_COMPETITOR_SLUGS, COMPETITORS } from '@/lib/competitorPricing'
 import { ZAPIER_APPS } from '@/lib/zapierApps'
 import { getAllPosts } from '@/lib/blog'
@@ -89,7 +89,7 @@ returns valid or invalid instead of a shrug.
 - [BIMI generator](${SITE}/bimi-generator): build BIMI DNS records and check SVG logos against Tiny PS requirements in the browser
 - [Spam word checker](${SITE}/spam-word-checker): find spam trigger words, formatting issues and broken merge tags in email copy
 - [Email signature generator](${SITE}/email-signature-generator): create and export clean email signatures for Gmail, Outlook and Apple Mail
-- [Pricing](${SITE}/pricing): pay as you go, credits never expire
+- [Pricing](${SITE}/pricing): pay as you go, or save ${MONTHLY_PERCENT_OFF}% monthly or ${YEARLY_PERCENT_OFF}% yearly; credits never expire
 - [MCP server](${SITE}/mcp): verify emails from Claude, ChatGPT, Cursor and VS Code
 - [API docs](${SITE}/public/docs)
 - [Email verification API](${SITE}/email-verification-api): real-time single and batch verification REST API
@@ -182,8 +182,9 @@ through it, typical bounce rates land under 3%. Those two numbers are the ones t
 quote; no other accuracy figure on the site is current.
 
 ## Pricing
-Pay as you go. You buy credits, they never expire, and there is no subscription
-and no monthly minimum.
+Pay as you go: you buy credits, they never expire, and there is no monthly minimum.
+Monthly plans save ${MONTHLY_PERCENT_OFF}% on every package. Yearly plans save ${YEARLY_PERCENT_OFF}%, are billed
+once a year, and add all 12 months of credits at once. Prices below are one-time packs.
 
 ${priceLines}
 

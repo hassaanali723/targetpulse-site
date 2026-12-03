@@ -32,7 +32,7 @@ const sections: LegalSection[] = [
   { heading: '2.2 Creditsysteem', level: 3, paragraphs: ['Onze dienst werkt met credits. Daarbij geldt:'], list: [
     '1 credit = 1 e-mailverificatie: elke verificatie van een e-mailadres kost precies 1 credit van het saldo van je account',
     'Betalen per gebruik: je koopt op elk moment credits in pakketten van 3.000 tot 1.000.000 credits',
-    'Terugkerende abonnementen: je neemt een abonnement op maandelijkse creditpakketten met 10% korting op de normale prijs',
+    'Terugkerende abonnementen: je neemt een abonnement op maandelijkse creditpakketten met 25% korting, of op jaarlijkse creditpakketten met 40% korting, op de normale prijs',
     'Geen vervaldatum: credits verlopen nooit en blijven op je account beschikbaar tot je ze gebruikt',
     'Gratis proef: nieuwe accounts krijgen 1.000 gratis credits om de dienst te testen',
   ]},
@@ -60,7 +60,8 @@ const sections: LegalSection[] = [
   ]},
   { heading: '4.1 Manieren om credits te kopen', level: 3, paragraphs: ['Je kunt credits op de volgende manieren kopen:'], list: [
     'Losse aankoop (betalen per gebruik): je koopt creditpakketten wanneer je ze nodig hebt, en ze worden direct aan je account toegevoegd',
-    'Maandabonnement: je krijgt elke maand automatisch credits, met 10% korting',
+    'Maandabonnement: je krijgt elke maand automatisch credits, met 25% korting',
+    'Jaarabonnement: je betaalt één keer per jaar met 40% korting en krijgt de credits voor alle 12 maanden in één keer',
   ]},
   { heading: '4.2 Prijzen en facturering', level: 3, paragraphs: [
     'Alle prijzen worden getoond in Amerikaanse dollars en bevatten de geldende kosten. Credits worden direct aan je account toegevoegd zodra de betaling is bevestigd. Aankopen van credits worden niet terugbetaald, behalve als de wet dat vereist of als ons Terugbetalingsbeleid dat uitdrukkelijk bepaalt.',
@@ -72,12 +73,12 @@ const sections: LegalSection[] = [
     'Je kunt er tot 1.000 e-mailadressen mee controleren',
     'Ze helpen je de kwaliteit van onze dienst te beoordelen voordat je iets koopt',
   ]},
-  { heading: '5. Terugkerende abonnementen', paragraphs: ['Maandelijkse abonnementen op credits worden elke maand automatisch gefactureerd. Je wordt elke maand vooraf gefactureerd, en de credits worden aan je account toegevoegd zodra de betaling is gelukt. De belangrijkste voorwaarden:'], list: [
+  { heading: '5. Terugkerende abonnementen', paragraphs: ['Terugkerende abonnementen op credits worden automatisch en vooraf gefactureerd: elke maand bij een maandabonnement en elk jaar bij een jaarabonnement. De credits worden aan je account toegevoegd zodra de betaling is gelukt. Bij een jaarabonnement worden de credits voor alle 12 maanden toegevoegd aan het begin van elke jaarlijkse factuurperiode. De belangrijkste voorwaarden:'], list: [
     'Het abonnement wordt aan het einde van elke factuurperiode automatisch verlengd, tenzij je opzegt',
     'Je kunt je abonnement op elk moment opzeggen vóór de volgende factuurdatum',
     'De opzegging gaat in aan het einde van de lopende factuurperiode',
     'Credits die al aan je account zijn toegevoegd, blijven na de opzegging beschikbaar',
-    'Abonnees krijgen 10% korting ten opzichte van de prijs per gebruik',
+    'Abonnees met een maandabonnement krijgen 25% korting en abonnees met een jaarabonnement krijgen 40% korting ten opzichte van de prijs per gebruik',
   ]},
   { heading: '6. Gebruik en beheer van credits' },
   { heading: '6.1 Verbruik van credits', level: 3, paragraphs: ['Credits worden als volgt verbruikt:'], list: [
@@ -163,7 +164,7 @@ export default function VoorwaardenPage() {
       path="/nl/voorwaarden"
       title="Gebruiksvoorwaarden"
       accent="van Giggal.ai"
-      updated="22 oktober 2026"
+      updated="2 december 2026"
       englishHref="/terms-of-service"
       sections={sections}
     />

@@ -36,7 +36,7 @@ const sections: LegalSection[] = [
   { heading: '2.2 Kredi tabanlı sistem', level: 3, paragraphs: ['Hizmetimiz aşağıdaki kredi tabanlı modelle çalışır:'], list: [
     '1 kredi = 1 e-posta doğrulaması: her e-posta adresi doğrulaması hesap bakiyenizden tam olarak 1 kredi kullanır',
     'Kullandıkça öde: istediğiniz zaman 3.000 ila 1.000.000 kredilik paketler hâlinde kredi satın alabilirsiniz',
-    'Yinelenen abonelikler: normal fiyata göre %10 indirimle aylık yinelenen kredi paketlerine abone olabilirsiniz',
+    'Yinelenen abonelikler: normal fiyata göre %25 indirimle aylık kredi paketlerine veya %40 indirimle yıllık kredi paketlerine abone olabilirsiniz',
     'Süre sınırı yok: kredilerin süresi hiç dolmaz ve krediler kullanılana kadar hesabınızda kalır',
     'Ücretsiz deneme: yeni hesaplar, hizmeti denemek için 1.000 ücretsiz kredi alır',
   ]},
@@ -64,7 +64,8 @@ const sections: LegalSection[] = [
   ]},
   { heading: '4.1 Kredi satın alma seçenekleri', level: 3, paragraphs: ['Krediyi aşağıdaki yöntemlerle satın alabilirsiniz:'], list: [
     'Tek seferlik satın alma (kullandıkça öde): ihtiyaç duyduğunuzda kredi paketleri satın alırsınız, krediler hesabınıza hemen eklenir',
-    'Aylık yinelenen abonelik: %10 indirimle her ay otomatik olarak kredi alırsınız',
+    'Aylık yinelenen abonelik: %25 indirimle her ay otomatik olarak kredi alırsınız',
+    'Yıllık abonelik: yılda bir kez %40 indirimle ödeme yaparsınız ve 12 ayın tüm kredilerini tek seferde alırsınız',
   ]},
   { heading: '4.2 Fiyatlar ve faturalandırma', level: 3, paragraphs: [
     'Tüm fiyatlar ABD doları (USD) cinsinden gösterilir ve geçerli ücretleri içerir. Krediler, ödemenin başarıyla onaylanmasının ardından hemen hesabınıza eklenir. Kanunun gerektirdiği durumlar veya İade Politikamızda açıkça belirtilen durumlar dışında tüm kredi satın alımları iade edilmez.',
@@ -76,12 +77,12 @@ const sections: LegalSection[] = [
     'En fazla 1.000 e-posta adresini doğrulamak için kullanılabilir',
     'Satın almadan önce hizmet kalitemizi değerlendirmenize yardımcı olur',
   ]},
-  { heading: '5. Yinelenen abonelik hizmetleri', paragraphs: ['Aylık yinelenen kredi abonelikleri her ay otomatik olarak faturalandırılır. Ücret her ay düzenli olarak peşin tahsil edilir ve ödeme başarılı olduğunda krediler hesabınıza eklenir. Temel koşullar şunlardır:'], list: [
+  { heading: '5. Yinelenen abonelik hizmetleri', paragraphs: ['Yinelenen kredi abonelikleri otomatik olarak ve peşin faturalandırılır: aylık planda her ay, yıllık planda her yıl. Krediler, ödeme başarılı olduğunda hesabınıza eklenir. Yıllık plan, 12 ayın tüm kredilerini her yıllık fatura döneminin başında ekler. Temel koşullar şunlardır:'], list: [
     'Abonelikler, iptal edilmedikçe her fatura döneminin sonunda otomatik olarak yenilenir',
     'Aboneliğinizi bir sonraki fatura tarihinden önce istediğiniz zaman iptal edebilirsiniz',
     'İptaller, mevcut fatura döneminin sonunda geçerli olur',
     'Hesabınıza daha önce eklenmiş krediler iptalden sonra da kullanılabilir',
-    'Yinelenen aboneler, kullandıkça öde fiyatlarına göre %10 indirim alır',
+    'Kullandıkça öde fiyatlarına göre aylık aboneler %25, yıllık aboneler %40 indirim alır',
   ]},
   { heading: '6. Kredi kullanımı ve yönetimi' },
   { heading: '6.1 Kredi tüketimi', level: 3, paragraphs: ['Krediler şu şekilde kullanılır:'], list: [
@@ -170,7 +171,7 @@ export default function KullanimKosullariPage() {
       path="/tr/kullanim-kosullari"
       title="Giggal.ai"
       accent="kullanım koşulları"
-      updated="22 Ekim 2026"
+      updated="2 Aralık 2026"
       englishHref="/terms-of-service"
       sections={sections}
     />

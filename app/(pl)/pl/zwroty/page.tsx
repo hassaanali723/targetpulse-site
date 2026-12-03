@@ -24,7 +24,7 @@ const sections: LegalSection[] = [
   { heading: '2. Jak działa nasz system kredytów', paragraphs: ['Giggal.ai działa w oparciu o system kredytów na weryfikację e-mail:'], list: [
     '1 kredyt = 1 walidacja adresu e-mail: każda weryfikacja adresu zużywa 1 kredyt z twojego konta',
     `Płatność za użycie: kredyty kupujesz hurtowo w dowolnej chwili (pakiety od 3000 do 1${K}000${K}000 kredytów)`,
-    'Kredyty cykliczne: miesięczne pakiety kredytów w abonamencie, z rabatem 10%',
+    'Kredyty cykliczne: miesięczne pakiety kredytów w abonamencie z rabatem 25% lub roczne z rabatem 40%',
     'Bez terminu ważności: kredyty nigdy nie wygasają i zostają na koncie do czasu ich wykorzystania',
   ]},
   { heading: '3. Darmowe kredyty próbne', paragraphs: ['Nowi użytkownicy otrzymują 1000 darmowych kredytów próbnych do przetestowania naszej usługi weryfikacji e-mail. Pamiętaj, że:'], list: [
@@ -39,8 +39,8 @@ const sections: LegalSection[] = [
     'Nie wygasają i bezterminowo zachowują swoją wartość',
     'Możesz z nich skorzystać w dowolnej chwili',
   ]},
-  { heading: '4.2 Abonamenty z kredytami cyklicznymi', level: 3, paragraphs: ['W przypadku miesięcznych abonamentów kredytowych:'], list: [
-    'Kredyty są rozliczane i dodawane do konta co miesiąc',
+  { heading: '4.2 Abonamenty z kredytami cyklicznymi', level: 3, paragraphs: ['W przypadku cyklicznych abonamentów kredytowych, miesięcznych i rocznych:'], list: [
+    'Kredyty są rozliczane i dodawane do konta co miesiąc, a w abonamencie rocznym za wszystkie 12 miesięcy od razu',
     'Możesz zrezygnować z abonamentu w dowolnej chwili przed kolejnym okresem rozliczeniowym',
     'Kredyty już dodane do konta nie podlegają zwrotowi',
     'Rezygnacja zaczyna obowiązywać na koniec bieżącego okresu rozliczeniowego',
@@ -109,7 +109,7 @@ export default function ZwrotyPage() {
       path="/pl/zwroty"
       title="Polityka"
       accent="zwrotów"
-      updated="22 października 2026"
+      updated="2 grudnia 2026"
       englishHref="/refund-policy"
       sections={sections}
     />

@@ -163,7 +163,10 @@ export const consoleStrings = {
 export const pricing = {
   payg: 'Betalen per gebruik (eenmalige aankoop)',
   subscription: 'Maandabonnement',
-  save: 'Bespaar 10%',
+  save: 'Bespaar 25%',
+  yearly: 'Jaarabonnement',
+  saveYearly: 'Bespaar 40%',
+  billedYearly: '{total} per jaar gefactureerd',
   colVolume: 'Credits',
   colRate: 'Prijs per credit',
   colSave: 'Besparing',

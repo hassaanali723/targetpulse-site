@@ -90,7 +90,7 @@ const content: HomeContent = {
       { title: 'Verifica catch-all', body: 'Una risposta certa sui domini catch-all, non "a rischio".', points: ['Costa quanto ogni altra verifica', 'Funziona dietro gateway come Mimecast e Proofpoint'], link: 'Come funziona la verifica catch-all' },
       { title: 'API per sviluppatori', body: 'Verifica gli indirizzi nei moduli di registrazione e nelle tue app.', points: ['Un indirizzo o una lista intera per chiamata', 'Chiavi API dalla tua dashboard'], link: 'Documentazione API' },
       { title: 'Integrazioni con CRM e app', body: 'Invia i contatti puliti a HubSpot, Mailchimp e altri.', points: ['Funziona con gli strumenti che usi già', 'Zapier e n8n per tutto il resto'], link: 'Vedi tutte le integrazioni' },
-      { title: 'Prezzi a consumo', body: 'Tutti i prezzi sono pubblici. I crediti non scadono.', points: ['Nessun abbonamento obbligatorio', 'Ricarichi solo quando ti serve'], link: 'Vedi tutti i prezzi' },
+      { title: 'Paghi a consumo o risparmi con un piano', body: 'Tutti i prezzi sono pubblici. I crediti non scadono.', points: ['Pacchetti una tantum, senza vincoli', 'Risparmi il 25% al mese o il 40% all\'anno'], link: 'Vedi tutti i prezzi' },
       { title: 'Supporto prioritario', body: 'Bloccato su qualcosa? I nostri tecnici ti aiutano direttamente.', points: ['Persone vere, non un bot', 'Scrivici per email o dal modulo di contatto'], link: 'Contatta il supporto' },
     ],
     preview: {
@@ -115,7 +115,7 @@ const content: HomeContent = {
     fallbackTitle: 'Prezzi semplici, in dollari USA',
     priceLine: (p) => `${p} per 10.000 email, verifica catch-all inclusa.`,
     claim: { before: '', link: 'Confronta con gli altri verificatori', after: '.' },
-    text: 'Paghi solo quello che usi. I crediti non scadono.',
+    text: 'Nessun costo nascosto. Scegli pacchetti di crediti una tantum, piani mensili con il 25% di sconto o piani annuali con il 40% di sconto. I crediti non scadono.',
   },
   switcher: {
     id: 'alternative',

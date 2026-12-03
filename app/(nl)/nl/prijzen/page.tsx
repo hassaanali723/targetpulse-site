@@ -9,7 +9,7 @@ import { hreflangAlternates } from '@/lib/i18n/clusters'
 
 const PATH = '/nl/prijzen'
 const DESC =
-  'Prijzen voor e-mailverificatie: US$ 9,90 voor 10.000 credits, tot US$ 0,0007 per adres. Losse aankoop of abonnement met 10% korting. Credits verlopen niet.'
+  'E-mailverificatie: US$ 9,90 voor 10.000 credits, tot US$ 0,0007 per adres. Losse aankoop, of bespaar 25% per maand of 40% per jaar. Credits verlopen niet.'
 
 export const metadata: Metadata = {
   title: { absolute: 'Prijzen voor e-mailverificatie: 10.000 credits voor US$ 9,90' },
@@ -33,7 +33,7 @@ const content: PricingContent = {
   h1Accent: 'e-mailverificatie',
   intro: (
     <>
-      Je betaalt alleen voor wat je gebruikt. Geen verplicht abonnement, geen verborgen kosten, en credits verlopen niet.
+      Koop credits los, of neem een abonnement en bespaar 25% per maand of 40% per jaar. Geen verborgen kosten, en credits verlopen niet.
       Je start met <strong className="text-indigo-600 font-extrabold">1.000 gratis testcredits</strong>, zonder creditcard.
     </>
   ),
@@ -58,7 +58,7 @@ const content: PricingContent = {
   rules: [
     { title: '1 credit = 1 adres', body: 'Elke controle kost precies één credit van je saldo. Dat geldt ook voor catch-all-adressen en adressen achter beveiligingsgateways.' },
     { title: 'Korting op volume', body: 'Hoe meer credits je koopt, hoe minder je per credit betaalt: van US$ 0,0017 tot US$ 0,0007.' },
-    { title: '10% korting met een abonnement', body: 'Met het maandabonnement bespaar je automatisch 10% op elk pakket.' },
+    { title: '25% korting per maand, 40% per jaar', body: 'Met het maandabonnement bespaar je 25% op elk pakket. Betaal je per jaar, dan bespaar je 40% en krijg je de credits voor alle 12 maanden in één keer.' },
     { title: 'Credits verlopen niet', body: 'Gebruik ze wanneer je wilt. Ze blijven op je account staan zolang je ze nodig hebt.' },
   ],
   faqTitle: 'Veelgestelde vragen',
@@ -66,6 +66,7 @@ const content: PricingContent = {
   faq: [
     { q: 'Welke betaalmethoden accepteren jullie?', a: 'Alle gangbare creditcards en debitcards, via Stripe. De prijzen zijn in Amerikaanse dollars. Je bank past de wisselkoers toe.' },
     { q: 'Kan ik het abonnement op elk moment opzeggen?', a: 'Ja, op elk moment. Je houdt alle credits op je account en je betaalt niets meer.' },
+    { q: 'Hoe werkt het jaarabonnement?', a: 'Je betaalt één keer per jaar, met 40% korting. De credits voor alle 12 maanden komen in één keer op je account, en ze verlopen niet.' },
     { q: 'Wat gebeurt er als mijn credits op zijn?', a: 'Je koopt nieuwe credits wanneer je wilt. Je saldo wordt direct bijgewerkt.' },
     { q: 'Krijg ik mijn geld terug?', a: 'Credits worden in principe niet terugbetaald. Uitzonderlijke gevallen bekijken we een voor een. Voor resultaten met "onbekend" krijg je de credits terug. De details staan in het terugbetalingsbeleid.' },
     { q: 'Is er een minimale aankoop?', a: 'Het kleinste pakket is 3.000 credits (US$ 5,00). Voor je iets koopt, krijg je 1.000 gratis testcredits.' },

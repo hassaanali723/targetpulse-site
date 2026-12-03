@@ -21,7 +21,7 @@ const sections: LegalSection[] = [
   { heading: '2. Kredi sistemimiz nasıl çalışır', paragraphs: ['Giggal.ai, e-posta doğrulama için kredi tabanlı bir sistemle çalışır:'], list: [
     '1 kredi = 1 e-posta doğrulaması: her e-posta adresi doğrulaması hesabınızdan 1 kredi kullanır',
     'Kullandıkça öde: istediğiniz zaman toplu olarak kredi satın alabilirsiniz (3.000 ila 1.000.000 kredilik paketler)',
-    'Yinelenen krediler: %10 indirimle aylık yinelenen kredi paketlerine abone olabilirsiniz',
+    'Yinelenen krediler: %25 indirimle aylık kredi paketlerine veya %40 indirimle yıllık kredi paketlerine abone olabilirsiniz',
     'Süre sınırı yok: kredilerin süresi hiç dolmaz ve krediler kullanılana kadar hesabınızda kalır',
   ]},
   { heading: '3. Ücretsiz deneme kredileri', paragraphs: ['Yeni kullanıcılar, e-posta doğrulama hizmetimizi denemek için 1.000 ücretsiz deneme kredisi alır. Lütfen şunlara dikkat edin:'], list: [
@@ -36,8 +36,8 @@ const sections: LegalSection[] = [
     'Kredilerin süresi dolmaz ve değerlerini süresiz olarak korur',
     'Kredileri istediğiniz zaman kullanma esnekliğine sahipsiniz',
   ]},
-  { heading: '4.2 Yinelenen kredi abonelikleri', level: 3, paragraphs: ['Aylık yinelenen kredi abonelikleri için:'], list: [
-    'Krediler her ay faturalandırılır ve hesabınıza eklenir',
+  { heading: '4.2 Yinelenen kredi abonelikleri', level: 3, paragraphs: ['Aylık ve yıllık yinelenen kredi abonelikleri için:'], list: [
+    'Krediler her ay faturalandırılır ve hesabınıza eklenir, yıllık planda ise 12 ayın tüm kredileri tek seferde eklenir',
     'Aboneliğinizi bir sonraki fatura döneminden önce istediğiniz zaman iptal edebilirsiniz',
     'Hesabınıza daha önce eklenmiş krediler iade edilmez',
     'İptal, mevcut fatura döneminizin sonunda geçerli olur',
@@ -109,7 +109,7 @@ export default function IadePolitikasiPage() {
       path="/tr/iade-politikasi"
       title="Giggal.ai"
       accent="iade politikası"
-      updated="22 Ekim 2026"
+      updated="2 Aralık 2026"
       englishHref="/refund-policy"
       sections={sections}
     />

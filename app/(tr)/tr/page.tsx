@@ -93,7 +93,7 @@ const content: HomeContent = {
       { title: 'Catch-all doğrulama', body: 'Catch-all alan adlarında "riskli" yerine net bir sonuç.', points: ['Diğer her kontrol gibi 1 kredi', 'Mimecast ve Proofpoint gibi ağ geçitlerinin arkasında da çalışır'], link: 'Catch-all doğrulama nasıl çalışır' },
       { title: 'Geliştiriciler için API', body: 'Kayıt formlarınızda ve uygulamalarınızda adresleri doğrulayın.', points: ['Her çağrıda tek bir adres veya bütün bir liste', 'API anahtarları panelinizde'], link: 'API dokümantasyonu' },
       { title: 'CRM ve uygulama entegrasyonları', body: 'Temizlenmiş kişileri HubSpot, Mailchimp ve diğer araçlara gönderin.', points: ['Zaten kullandığınız araçlarla çalışır', 'Diğer tüm araçlar için Zapier ve n8n'], link: 'Tüm entegrasyonları görün' },
-      { title: 'Kullandıkça ödeme', body: 'Tüm fiyatlar herkese açıktır. Kredilerin süresi dolmaz.', points: ['Aylık taahhüt yok', 'Yalnızca ihtiyacınız olduğunda yeni kredi alın'], link: 'Tüm fiyatları görün' },
+      { title: 'Kullandıkça ödeme veya abonelikle tasarruf', body: 'Tüm fiyatlar herkese açıktır. Kredilerin süresi dolmaz.', points: ['Tek seferlik paketler, taahhüt yok', 'Aylık planda %25, yıllık planda %40 tasarruf'], link: 'Tüm fiyatları görün' },
       { title: 'Öncelikli destek', body: 'Bir konuda takıldınız mı? Mühendislerimiz size doğrudan yardım eder.', points: ['Bot değil, gerçek kişiler', 'Bize e-posta gönderin veya iletişim formunu kullanın'], link: 'Destek ekibine ulaşın' },
     ],
     preview: {
@@ -116,7 +116,7 @@ const content: HomeContent = {
     fallbackTitle: 'ABD doları ile basit fiyatlandırma',
     priceLine: (p) => `10.000 e-posta ${p}, catch-all kontrolleri dahil.`,
     claim: { before: '', link: 'Diğer doğrulama araçlarıyla karşılaştırın', after: '.' },
-    text: 'Gizli ücret yok. Gönderim hacminize göre tek seferlik kredi paketleri veya aylık planlar arasından seçim yapın.',
+    text: 'Gizli ücret yok. Tek seferlik kredi paketleri, %25 indirimli aylık planlar veya %40 indirimli yıllık planlar arasından seçim yapın. Kredilerin süresi dolmaz.',
   },
   switcher: {
     id: 'alternatifler',

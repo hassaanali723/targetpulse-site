@@ -37,7 +37,7 @@ const sections: LegalSection[] = [
   { heading: '2.2 Système de crédits', level: 3, paragraphs: ['Notre service fonctionne selon un modèle à crédits, dans lequel :'], list: [
     '1 crédit = 1 vérification d’email : chaque vérification d’adresse email consomme exactement 1 crédit du solde de votre compte',
     'Paiement à l’usage : achetez à tout moment des crédits en packs de 3 000 à 1 000 000 crédits',
-    'Abonnements récurrents : abonnez-vous à des packs de crédits mensuels récurrents avec une remise de 10 % sur le prix normal',
+    'Abonnements récurrents : abonnez-vous à des packs de crédits mensuels avec une remise de 25 %, ou à des packs de crédits annuels avec une remise de 40 %, sur le prix normal',
     'Sans expiration : les crédits n’expirent jamais et restent disponibles sur votre compte jusqu’à leur utilisation',
     'Essai gratuit : les nouveaux comptes reçoivent 1 000 crédits offerts pour tester le service',
   ]},
@@ -65,7 +65,8 @@ const sections: LegalSection[] = [
   ]},
   { heading: '4.1 Options d’achat de crédits', level: 3, paragraphs: ['Vous pouvez acheter des crédits selon les modalités suivantes :'], list: [
     'Achat unique (paiement à l’usage) : achetez des packs de crédits selon vos besoins, ajoutés immédiatement à votre compte',
-    'Abonnement mensuel récurrent : recevez automatiquement des crédits chaque mois avec une remise de 10 %',
+    'Abonnement mensuel récurrent : recevez automatiquement des crédits chaque mois avec une remise de 25 %',
+    'Abonnement annuel : payez une fois par an avec une remise de 40 % et recevez en une seule fois les crédits des 12 mois',
   ]},
   { heading: '4.2 Prix et facturation', level: 3, paragraphs: [
     'Tous les prix sont affichés en dollars américains (USD) et incluent les frais applicables. Les crédits sont ajoutés immédiatement à votre compte dès la confirmation du paiement. Aucun achat de crédits n’est remboursable, sauf si la loi l’exige ou si notre Politique de remboursement le prévoit expressément.',
@@ -77,12 +78,12 @@ const sections: LegalSection[] = [
     'Permettent de vérifier jusqu’à 1 000 adresses email',
     'Vous aident à évaluer la qualité de notre service avant tout achat',
   ]},
-  { heading: '5. Services d’abonnement récurrent', paragraphs: ['Les abonnements mensuels récurrents de crédits sont facturés automatiquement chaque mois. Vous êtes facturé d’avance sur une base mensuelle récurrente, et les crédits sont ajoutés à votre compte une fois le paiement réussi. Les principales conditions sont les suivantes :'], list: [
+  { heading: '5. Services d’abonnement récurrent', paragraphs: ['Les abonnements récurrents de crédits sont facturés automatiquement et d’avance, chaque mois pour un abonnement mensuel et chaque année pour un abonnement annuel. Les crédits sont ajoutés à votre compte une fois le paiement réussi. Un abonnement annuel ajoute les crédits des 12 mois au début de chaque période de facturation annuelle. Les principales conditions sont les suivantes :'], list: [
     'Les abonnements se renouvellent automatiquement à la fin de chaque cycle de facturation, sauf résiliation',
     'Vous pouvez résilier votre abonnement à tout moment avant la prochaine date de facturation',
     'La résiliation prend effet à la fin de la période de facturation en cours',
     'Les crédits déjà ajoutés à votre compte restent disponibles après la résiliation',
-    'Les abonnés récurrents bénéficient d’une remise de 10 % par rapport au prix du paiement à l’usage',
+    'Les abonnés mensuels bénéficient d’une remise de 25 % et les abonnés annuels d’une remise de 40 % par rapport au prix du paiement à l’usage',
   ]},
   { heading: '6. Utilisation et gestion des crédits' },
   { heading: '6.1 Consommation des crédits', level: 3, paragraphs: ['Les crédits sont consommés comme suit :'], list: [
@@ -176,7 +177,7 @@ export default function ConditionsPage() {
       path="/fr/conditions"
       title="Conditions"
       accent="d’utilisation"
-      updated="22 octobre 2026"
+      updated="2 décembre 2026"
       englishHref="/terms-of-service"
       sections={sections}
     />

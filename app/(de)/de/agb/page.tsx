@@ -32,7 +32,7 @@ const sections: LegalSection[] = [
   { heading: '2.2 Credit-System', level: 3, paragraphs: ['Unser Dienst arbeitet mit einem Credit-Modell. Dabei gilt:'], list: [
     '1 Credit = 1 E-Mail-Prüfung: Jede Prüfung einer E-Mail-Adresse verbraucht genau 1 Credit von Ihrem Kontoguthaben',
     'Pay as you go: Sie können jederzeit Credits in Paketen von 3.000 bis 1.000.000 Credits kaufen',
-    'Wiederkehrende Abonnements: Sie können monatlich wiederkehrende Credit-Pakete mit 10 % Rabatt auf den regulären Preis abonnieren',
+    'Wiederkehrende Abonnements: Sie können monatliche Credit-Pakete mit 25 % Rabatt oder jährliche Credit-Pakete mit 40 % Rabatt auf den regulären Preis abonnieren',
     'Kein Verfall: Credits verfallen nie und bleiben auf Ihrem Konto verfügbar, bis sie genutzt werden',
     'Kostenloser Test: Neue Konten erhalten 1.000 kostenlose Credits, um den Dienst zu testen',
   ]},
@@ -60,7 +60,8 @@ const sections: LegalSection[] = [
   ]},
   { heading: '4.1 Kaufarten für Credits', level: 3, paragraphs: ['Sie können Credits auf folgende Weise kaufen:'], list: [
     'Einmalkauf (Pay as you go): Kauf von Credit-Paketen nach Bedarf mit sofortiger Gutschrift auf Ihrem Konto',
-    'Monatlich wiederkehrendes Abonnement: Automatische monatliche Gutschrift von Credits mit 10 % Rabatt',
+    'Monatlich wiederkehrendes Abonnement: Automatische monatliche Gutschrift von Credits mit 25 % Rabatt',
+    'Jahresabonnement: Zahlung einmal im Jahr mit 40 % Rabatt und Gutschrift der Credits für alle 12 Monate auf einmal',
   ]},
   { heading: '4.2 Preise und Abrechnung', level: 3, paragraphs: [
     'Alle Preise werden in US-Dollar angezeigt und enthalten die anfallenden Gebühren. Credits werden Ihrem Konto sofort nach erfolgreicher Zahlungsbestätigung gutgeschrieben. Alle Credit-Käufe sind nicht erstattbar, es sei denn, dies ist gesetzlich vorgeschrieben oder in unserer Rückerstattungsrichtlinie ausdrücklich vorgesehen.',
@@ -72,12 +73,12 @@ const sections: LegalSection[] = [
     'Können zur Prüfung von bis zu 1.000 E-Mail-Adressen genutzt werden',
     'Helfen Ihnen, die Qualität unseres Dienstes vor einem Kauf zu bewerten',
   ]},
-  { heading: '5. Wiederkehrende Abonnements', paragraphs: ['Monatlich wiederkehrende Credit-Abonnements werden jeden Monat automatisch abgerechnet. Die Abrechnung erfolgt monatlich wiederkehrend im Voraus, und die Credits werden Ihrem Konto nach erfolgreicher Zahlung gutgeschrieben. Die wichtigsten Bedingungen:'], list: [
+  { heading: '5. Wiederkehrende Abonnements', paragraphs: ['Wiederkehrende Credit-Abonnements werden automatisch und im Voraus abgerechnet, bei einem Monatsabonnement jeden Monat und bei einem Jahresabonnement jedes Jahr. Die Credits werden Ihrem Konto nach erfolgreicher Zahlung gutgeschrieben. Bei einem Jahresabonnement werden die Credits für alle 12 Monate zu Beginn jedes jährlichen Abrechnungszeitraums gutgeschrieben. Die wichtigsten Bedingungen:'], list: [
     'Abonnements verlängern sich am Ende jedes Abrechnungszeitraums automatisch, sofern sie nicht gekündigt werden',
     'Sie können Ihr Abonnement jederzeit vor dem nächsten Abrechnungsdatum kündigen',
     'Kündigungen werden zum Ende des laufenden Abrechnungszeitraums wirksam',
     'Bereits auf Ihr Konto gutgeschriebene Credits bleiben nach der Kündigung verfügbar',
-    'Abonnenten erhalten 10 % Rabatt gegenüber den Pay-as-you-go-Preisen',
+    'Monatsabonnenten erhalten 25 % Rabatt und Jahresabonnenten 40 % Rabatt gegenüber den Pay-as-you-go-Preisen',
   ]},
   { heading: '6. Nutzung und Verwaltung der Credits' },
   { heading: '6.1 Verbrauch der Credits', level: 3, paragraphs: ['Credits werden wie folgt verbraucht:'], list: [
@@ -166,7 +167,7 @@ export default function AgbPage() {
       path="/de/agb"
       title="Allgemeine"
       accent="Geschäftsbedingungen"
-      updated="22. Oktober 2026"
+      updated="2. Dezember 2026"
       englishHref="/terms-of-service"
       sections={sections}
     />

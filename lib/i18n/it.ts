@@ -162,7 +162,10 @@ export const consoleStrings = {
 export const pricing = {
   payg: 'A consumo (una tantum)',
   subscription: 'Abbonamento mensile',
-  save: 'Risparmia il 10%',
+  save: 'Risparmia il 25%',
+  yearly: 'Abbonamento annuale',
+  saveYearly: 'Risparmia il 40%',
+  billedYearly: '{total} fatturati ogni anno',
   colVolume: 'Crediti',
   colRate: 'Prezzo per credito',
   colSave: 'Risparmio',

@@ -32,7 +32,7 @@ const sections: LegalSection[] = [
   { heading: '2.2 Sistema de créditos', level: 3, paragraphs: ['Nuestro servicio funciona con un modelo de créditos en el que:'], list: [
     '1 crédito = 1 verificación de correo: cada verificación de una dirección de correo consume exactamente 1 crédito del saldo de tu cuenta',
     'Pago por uso: compra créditos en paquetes de 3.000 a 1.000.000 de créditos en cualquier momento',
-    'Suscripciones recurrentes: suscríbete a paquetes mensuales recurrentes de créditos con un 10 % de descuento sobre el precio normal',
+    'Suscripciones recurrentes: suscríbete a paquetes mensuales de créditos con un 25 % de descuento, o a paquetes anuales de créditos con un 40 % de descuento, sobre el precio normal',
     'Sin caducidad: los créditos nunca caducan y siguen disponibles en tu cuenta hasta que se usan',
     'Prueba gratuita: las cuentas nuevas reciben 1.000 créditos de cortesía para probar el servicio',
   ]},
@@ -60,7 +60,8 @@ const sections: LegalSection[] = [
   ]},
   { heading: '4.1 Modalidades de compra de créditos', level: 3, paragraphs: ['Puedes comprar créditos mediante las siguientes modalidades:'], list: [
     'Compra única (pago por uso): compra paquetes de créditos cuando los necesites, que se añaden a tu cuenta de inmediato',
-    'Suscripción mensual recurrente: recibe créditos automáticamente cada mes con un 10 % de descuento',
+    'Suscripción mensual recurrente: recibe créditos automáticamente cada mes con un 25 % de descuento',
+    'Suscripción anual: paga una vez al año con un 40 % de descuento y recibe los créditos de los 12 meses de una vez',
   ]},
   { heading: '4.2 Precios y facturación', level: 3, paragraphs: [
     'Todos los precios se muestran en USD e incluyen los cargos aplicables. Los créditos se añaden a tu cuenta de inmediato tras la confirmación del pago. Todas las compras de créditos son no reembolsables, salvo cuando lo exija la ley o cuando nuestra Política de reembolsos lo indique expresamente.',
@@ -72,12 +73,12 @@ const sections: LegalSection[] = [
     'Permiten verificar hasta 1.000 direcciones de correo',
     'Te ayudan a evaluar la calidad de nuestro servicio antes de comprar',
   ]},
-  { heading: '5. Servicios de suscripción recurrente', paragraphs: ['Las suscripciones mensuales recurrentes de créditos se cobran automáticamente cada mes. Se te cobrará por adelantado de forma mensual y recurrente, y los créditos se añadirán a tu cuenta cuando el pago se complete. Las condiciones principales son:'], list: [
+  { heading: '5. Servicios de suscripción recurrente', paragraphs: ['Las suscripciones recurrentes de créditos se cobran automáticamente y por adelantado, cada mes en un plan mensual y cada año en un plan anual. Los créditos se añaden a tu cuenta cuando el pago se completa. Un plan anual añade los créditos de los 12 meses al inicio de cada periodo de facturación anual. Las condiciones principales son:'], list: [
     'Las suscripciones se renuevan automáticamente al final de cada ciclo de facturación, salvo que se cancelen',
     'Puedes cancelar tu suscripción en cualquier momento antes de la siguiente fecha de facturación',
     'Las cancelaciones surten efecto al final del periodo de facturación en curso',
     'Los créditos ya añadidos a tu cuenta siguen disponibles después de la cancelación',
-    'Los suscriptores recurrentes reciben un 10 % de descuento en comparación con los precios de pago por uso',
+    'Los suscriptores mensuales reciben un 25 % de descuento y los suscriptores anuales un 40 % de descuento en comparación con los precios de pago por uso',
   ]},
   { heading: '6. Uso y gestión de los créditos' },
   { heading: '6.1 Consumo de créditos', level: 3, paragraphs: ['Los créditos se consumen de la siguiente manera:'], list: [
@@ -168,7 +169,7 @@ export default function TerminosPage() {
       path="/es/terminos"
       title="Términos del"
       accent="servicio"
-      updated="22 de octubre de 2026"
+      updated="2 de diciembre de 2026"
       englishHref="/terms-of-service"
       sections={sections}
     />

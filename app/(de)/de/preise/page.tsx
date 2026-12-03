@@ -4,7 +4,7 @@ import { hreflangAlternates } from '@/lib/i18n/clusters'
 
 const PATH = '/de/preise'
 const DESC =
-  'Preise für die E-Mail-Verifizierung: ab 9,90 $ für 10.000 Credits, bis 0,0007 $ pro E-Mail. Einmalig oder im Abo mit 10 % Rabatt. Credits verfallen nicht.'
+  'E-Mail-Verifizierung ab 9,90 $ für 10.000 Credits, bis 0,0007 $ pro E-Mail. Einmalig oder im Abo: 25 % Rabatt monatlich, 40 % jährlich. Credits verfallen nicht.'
 
 export const metadata: Metadata = {
   title: { absolute: 'Preise E-Mail-Verifizierung: 10.000 Credits, 9,90 $ | Giggal.ai' },
@@ -28,7 +28,7 @@ const content: PricingContent = {
   h1Accent: 'E-Mail-Verifizierung',
   intro: (
     <>
-      Sie zahlen nur, was Sie nutzen. Keine Grundgebühr, keine versteckten Kosten, und Credits verfallen nicht.
+      Kaufen Sie Credits einmalig oder sparen Sie im Abo 25 % monatlich bzw. 40 % jährlich. Keine versteckten Kosten, und Credits verfallen nicht.
       Sie starten mit <strong className="text-indigo-600 font-extrabold">1.000 kostenlosen Test-Credits</strong>, ohne Karte.
     </>
   ),
@@ -53,7 +53,7 @@ const content: PricingContent = {
   rules: [
     { title: '1 Credit = 1 E-Mail', body: 'Jede Prüfung verbraucht genau einen Credit Ihres Guthabens, auch bei Catch-all-Adressen und hinter Sicherheits-Gateways.' },
     { title: 'Mengenrabatt', body: 'Je mehr Credits Sie kaufen, desto weniger zahlen Sie pro Credit: von 0,0017 $ bis 0,0007 $.' },
-    { title: '10 % Rabatt im Abo', body: 'Mit dem Monatsabo sparen Sie automatisch 10 % auf jedes Paket.' },
+    { title: '25 % Rabatt monatlich, 40 % jährlich', body: 'Mit dem Monatsabo sparen Sie 25 % auf jedes Paket. Mit jährlicher Zahlung sparen Sie 40 %, und alle Credits für 12 Monate werden auf einmal gutgeschrieben.' },
     { title: 'Credits verfallen nicht', body: 'Nutzen Sie sie, wann Sie wollen. Sie bleiben auf Ihrem Konto, solange Sie sie brauchen.' },
   ],
   faqTitle: 'Häufige Fragen',
@@ -61,6 +61,7 @@ const content: PricingContent = {
   faq: [
     { q: 'Welche Zahlungsarten akzeptieren Sie?', a: 'Alle gängigen Kredit- und Debitkarten über Stripe. Die Preise sind in US-Dollar; Ihre Bank rechnet um.' },
     { q: 'Kann ich das Abo jederzeit kündigen?', a: 'Ja, jederzeit. Alle Credits auf Ihrem Konto bleiben erhalten, und es wird nichts weiter abgebucht.' },
+    { q: 'Wie funktioniert das Jahresabo?', a: 'Sie zahlen einmal im Jahr und erhalten 40 % Rabatt. Alle Credits für 12 Monate werden Ihrem Konto auf einmal gutgeschrieben, und sie verfallen nicht.' },
     { q: 'Was passiert, wenn die Credits aufgebraucht sind?', a: 'Sie kaufen nach, wann Sie wollen. Das Guthaben ist sofort aktualisiert.' },
     { q: 'Gibt es Rückerstattungen?', a: 'Credits sind in der Regel nicht erstattbar. Ausnahmefälle prüfen wir einzeln; "unbekannt"-Ergebnisse werden in Credits erstattet. Details stehen in der Rückerstattungsrichtlinie.' },
     { q: 'Gibt es einen Mindestkauf?', a: 'Das kleinste Paket sind 3.000 Credits (5,00 $). Vor dem Kauf haben Sie 1.000 kostenlose Test-Credits.' },

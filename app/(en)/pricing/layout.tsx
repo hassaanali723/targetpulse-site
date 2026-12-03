@@ -3,7 +3,7 @@ import { hreflangAlternates } from '@/lib/i18n/clusters'
 
 export const metadata: Metadata = {
   title: { absolute: 'Email Verification Pricing: $9.90 per 10k Credits | Giggal.ai' },
-  description: 'Email verification pricing from $9.90 per 10,000 credits, $0.0007 per email at volume. Pay as you go or save 10% monthly. Credits never expire. 1,000 free.',
+  description: 'Email verification from $9.90 per 10,000 credits, $0.0007 per email at volume. Pay as you go, or save 25% monthly or 40% yearly. Credits never expire.',
   alternates: {
     canonical: '/pricing',
     languages: hreflangAlternates('pricing'),
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     siteName: 'Giggal.ai',
     images: [{ url: '/og-card.png', width: 1200, height: 630, alt: 'Giggal.ai email verification' }],
     title: 'Email Verification Pricing: $9.90 per 10k Credits',
-    description: 'Email verification pricing from $9.90 per 10,000 credits. Pay as you go or save 10% monthly. Credits never expire. 1,000 free to start.',
+    description: 'Email verification pricing from $9.90 per 10,000 credits. Pay as you go, or save 25% monthly or 40% yearly. Credits never expire.',
     url: 'https://giggal.ai/pricing',
     type: 'website',
   },

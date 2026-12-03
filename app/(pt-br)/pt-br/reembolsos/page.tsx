@@ -22,7 +22,7 @@ const sections: LegalSection[] = [
   { heading: '2. Como funciona o nosso sistema de créditos', paragraphs: ['A Giggal.ai funciona com um sistema baseado em créditos para a verificação de e-mail:'], list: [
     '1 crédito = 1 validação de e-mail: cada verificação de endereço de e-mail consome 1 crédito da sua conta',
     'Pagamento pelo uso: compre créditos em volume a qualquer momento (pacotes de 3.000 a 1.000.000 de créditos)',
-    'Créditos recorrentes: assine pacotes mensais recorrentes de créditos com 10 % de desconto',
+    'Créditos recorrentes: assine pacotes mensais de créditos com 25 % de desconto, ou pacotes anuais de créditos com 40 % de desconto',
     'Sem validade: os créditos nunca expiram e permanecem na sua conta até serem usados',
   ]},
   { heading: '3. Créditos de teste grátis', paragraphs: ['Os novos usuários recebem 1.000 créditos de teste grátis para testar o nosso serviço de verificação de e-mail. Observe que:'], list: [
@@ -37,8 +37,8 @@ const sections: LegalSection[] = [
     'Os créditos não expiram e mantêm o seu valor por tempo indeterminado',
     'Você tem a flexibilidade de usá-los a qualquer momento',
   ]},
-  { heading: '4.2 Assinaturas de créditos recorrentes', level: 3, paragraphs: ['Para as assinaturas mensais recorrentes de créditos:'], list: [
-    'Os créditos são cobrados e adicionados à sua conta todo mês',
+  { heading: '4.2 Assinaturas de créditos recorrentes', level: 3, paragraphs: ['Para as assinaturas recorrentes de créditos, mensais e anuais:'], list: [
+    'Os créditos são cobrados e adicionados à sua conta todo mês, ou os dos 12 meses de uma vez no plano anual',
     'Você pode cancelar a sua assinatura a qualquer momento antes do próximo ciclo de cobrança',
     'Os créditos já adicionados à sua conta não são reembolsáveis',
     'O cancelamento produz efeito ao fim do período de cobrança em curso',
@@ -106,7 +106,7 @@ export default function ReembolsosPage() {
       path="/pt-br/reembolsos"
       title="Política de"
       accent="reembolso"
-      updated="22 de outubro de 2026"
+      updated="2 de dezembro de 2026"
       englishHref="/refund-policy"
       sections={sections}
     />

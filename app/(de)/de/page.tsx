@@ -88,7 +88,7 @@ const content: HomeContent = {
       { title: 'Catch-all-Verifizierung', body: 'Ein klares Ergebnis für Catch-all-Domains statt „riskant“.', points: ['Ein Credit, wie jede andere Prüfung', 'Funktioniert hinter Gateways wie Mimecast und Proofpoint'], link: 'So funktioniert die Catch-all-Verifizierung' },
       { title: 'API für Entwickler', body: 'Prüfen Sie Adressen in Anmeldeformularen und in Ihren Apps.', points: ['Eine Adresse oder eine ganze Liste pro Aufruf', 'API-Schlüssel aus Ihrem Dashboard'], link: 'API-Dokumentation' },
       { title: 'CRM- und App-Integrationen', body: 'Senden Sie bereinigte Kontakte an HubSpot, Mailchimp und weitere Tools.', points: ['Funktioniert mit den Tools, die Sie schon nutzen', 'Zapier und n8n für alles andere'], link: 'Alle Integrationen ansehen' },
-      { title: 'Bezahlung nach Verbrauch', body: 'Alle Preise sind öffentlich einsehbar. Credits verfallen nicht.', points: ['Kein Abo nötig', 'Nachkaufen nach Bedarf'], link: 'Alle Preise ansehen' },
+      { title: 'Bezahlung nach Verbrauch oder Sparen im Abo', body: 'Alle Preise sind öffentlich einsehbar. Credits verfallen nicht.', points: ['Einmalige Pakete ohne Bindung', '25 % sparen monatlich, 40 % jährlich'], link: 'Alle Preise ansehen' },
       { title: 'Priorisierter Support', body: 'Hängen Sie fest? Unsere Techniker helfen Ihnen direkt.', points: ['Echte Menschen, kein Bot', 'Per E-Mail oder über das Kontaktformular'], link: 'Support kontaktieren' },
     ],
     preview: {
@@ -111,7 +111,7 @@ const content: HomeContent = {
     fallbackTitle: 'Einfache Preise, in US-Dollar',
     priceLine: (p) => `${p} für 10.000 E-Mails, Catch-all-Prüfung inklusive.`,
     claim: { before: '', link: 'Mit anderen Verifizierern vergleichen', after: '.' },
-    text: 'Sie zahlen nur, was Sie nutzen. Credits verfallen nicht.',
+    text: 'Keine versteckten Kosten. Wählen Sie einmalige Credit-Pakete, ein Monatsabo mit 25 % Rabatt oder ein Jahresabo mit 40 % Rabatt. Credits verfallen nicht.',
   },
   switcher: {
     id: 'alternativen',

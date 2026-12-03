@@ -39,7 +39,7 @@ const sections: LegalSection[] = [
   { heading: '2.2 System kredytów', level: 3, paragraphs: ['Usługa działa w modelu opartym na kredytach, w którym:'], list: [
     '1 kredyt = 1 weryfikacja adresu e-mail: każda weryfikacja adresu zużywa dokładnie 1 kredyt z salda konta',
     `Płatność za użycie: pakiety od 3000 do 1${K}000${K}000 kredytów można kupić w dowolnej chwili`,
-    'Abonamenty cykliczne: miesięczne pakiety kredytów z rabatem 10% od ceny standardowej',
+    'Abonamenty cykliczne: miesięczne pakiety kredytów z rabatem 25% lub roczne pakiety kredytów z rabatem 40% od ceny standardowej',
     'Bez terminu ważności: kredyty nigdy nie wygasają i pozostają na koncie do czasu ich wykorzystania',
     'Okres próbny: nowe konta otrzymują 1000 darmowych kredytów do przetestowania usługi',
   ]},
@@ -67,7 +67,8 @@ const sections: LegalSection[] = [
   ]},
   { heading: '4.1 Sposoby zakupu kredytów', level: 3, paragraphs: ['Kredyty możesz kupić w następujący sposób:'], list: [
     'Zakup jednorazowy (płatność za użycie): pakiety kredytów kupowane w razie potrzeby i dodawane do konta od razu',
-    'Abonament miesięczny: kredyty dodawane automatycznie co miesiąc, z rabatem 10%',
+    'Abonament miesięczny: kredyty dodawane automatycznie co miesiąc, z rabatem 25%',
+    'Abonament roczny: płatność raz w roku z rabatem 40% i kredyty za wszystkie 12 miesięcy dodawane od razu',
   ]},
   { heading: '4.2 Ceny i rozliczenia', level: 3, paragraphs: [
     'Wszystkie ceny są podane w USD i zawierają mające zastosowanie opłaty. Kredyty są dodawane do konta od razu po potwierdzeniu płatności. Żaden zakup kredytów nie podlega zwrotowi, chyba że wymaga tego prawo lub wyraźnie przewiduje to nasza Polityka zwrotów.',
@@ -79,12 +80,12 @@ const sections: LegalSection[] = [
     'Pozwalają zweryfikować do 1000 adresów e-mail',
     'Pomagają ocenić jakość usługi przed zakupem',
   ]},
-  { heading: '5. Abonamenty cykliczne', paragraphs: ['Miesięczne abonamenty kredytowe są rozliczane automatycznie co miesiąc. Opłata jest pobierana z góry w cyklu miesięcznym, a kredyty są dodawane do konta po udanej płatności. Najważniejsze warunki:'], list: [
+  { heading: '5. Abonamenty cykliczne', paragraphs: ['Abonamenty kredytowe są rozliczane automatycznie i z góry: co miesiąc w abonamencie miesięcznym i co rok w abonamencie rocznym. Kredyty są dodawane do konta po udanej płatności. W abonamencie rocznym kredyty za wszystkie 12 miesięcy są dodawane na początku każdego rocznego okresu rozliczeniowego. Najważniejsze warunki:'], list: [
     'Abonament odnawia się automatycznie na koniec każdego okresu rozliczeniowego, chyba że zostanie anulowany',
     'Możesz zrezygnować z abonamentu w dowolnej chwili przed kolejną datą rozliczenia',
     'Rezygnacja zaczyna obowiązywać na koniec bieżącego okresu rozliczeniowego',
     'Kredyty już dodane do konta pozostają dostępne po rezygnacji',
-    'Abonenci otrzymują rabat 10% w porównaniu z ceną przy płatności za użycie',
+    'Abonenci miesięczni otrzymują rabat 25%, a abonenci roczni rabat 40% w porównaniu z ceną przy płatności za użycie',
   ]},
   { heading: '6. Wykorzystanie kredytów i zarządzanie nimi' },
   { heading: '6.1 Zużycie kredytów', level: 3, paragraphs: ['Kredyty są zużywane w następujący sposób:'], list: [
@@ -172,7 +173,7 @@ export default function RegulaminPage() {
       path="/pl/regulamin"
       title="Regulamin"
       accent="korzystania z usługi"
-      updated="22 października 2026"
+      updated="2 grudnia 2026"
       englishHref="/terms-of-service"
       sections={sections}
     />

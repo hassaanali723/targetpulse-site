@@ -166,7 +166,10 @@ export const consoleStrings = {
 export const pricing = {
   payg: '従量課金（買い切り）',
   subscription: '月額サブスクリプション',
-  save: '10%お得',
+  save: '25%お得',
+  yearly: '年額サブスクリプション',
+  saveYearly: '40%お得',
+  billedYearly: '{total}を年1回請求',
   colVolume: 'クレジット',
   colRate: '1クレジットあたりの料金',
   colSave: '割引',
