@@ -32,6 +32,11 @@ const outboundLinks = [
   { name: 'QuickMail verifier', href: '/verify-for/quickmail' },
   { name: 'Close CRM verifier', href: '/verify-for/close' },
   { name: 'Overloop verifier', href: '/verify-for/overloop' },
+  { name: 'Salesloft verifier', href: '/verify-for/salesloft' },
+  { name: 'Waalaxy verifier', href: '/verify-for/waalaxy' },
+  { name: 'Reply.io verifier', href: '/verify-for/reply-io' },
+  { name: 'La Growth Machine verifier', href: '/verify-for/la-growth-machine' },
+  { name: 'Outreach.io verifier', href: '/verify-for/outreach-io' },
 ]
 
 const scrapedLeadsLinks = [

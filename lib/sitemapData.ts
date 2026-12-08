@@ -215,12 +215,25 @@ export const VERIFY_FOR_SLUGS = [
   'quickmail',
   'close',
   'overloop',
+  'salesloft',
+  'waalaxy',
+  'reply-io',
+  'la-growth-machine',
+  'outreach-io',
 ] as const
+
+const VERIFY_FOR_WAVE2_SLUGS = new Set<string>([
+  'salesloft',
+  'waalaxy',
+  'reply-io',
+  'la-growth-machine',
+  'outreach-io',
+])
 
 export function verifyForEntries(): SitemapEntry[] {
   return VERIFY_FOR_SLUGS.map((slug) => ({
     path: `/verify-for/${slug}`,
-    lastModified: '2026-11-22',
+    lastModified: VERIFY_FOR_WAVE2_SLUGS.has(slug) ? '2026-12-08' : '2026-11-22',
     priority: '0.85',
   }))
 }
