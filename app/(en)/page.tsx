@@ -14,6 +14,7 @@ import IntegrationOrbit from '@/components/landing/IntegrationOrbit'
 import { getSourceForgeStats } from '@/lib/reviewStats'
 import ReviewWall from '@/components/landing/ReviewWall'
 import McpSection from '@/components/landing/McpSection'
+import FeaturedOn from '@/components/landing/FeaturedOn'
 import PricingBlock from '@/components/landing/PricingBlock'
 import FaqAccordion, { type FaqItem } from '@/components/landing/FaqAccordion'
 import JsonLd from '@/components/JsonLd'
@@ -786,6 +787,11 @@ export default async function Home() {
 
       {/* MCP — connect your favourite AI (compact; full guide lives on /mcp) */}
       <McpSection detailsHref="/mcp" divider={false} />
+
+      <SectionRule />
+
+      {/* Launch-directory badges (reciprocal links, see lib/featuredBadges.ts) */}
+      <FeaturedOn />
 
       <SectionRule />
 

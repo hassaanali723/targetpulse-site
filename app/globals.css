@@ -1198,3 +1198,55 @@ html[lang='ko'] body {
   word-break: keep-all;
   overflow-wrap: break-word;
 }
+
+/* "Featured on" section above the FAQ on the home page (components/landing/FeaturedOn.tsx).
+   The badge code comes in as raw HTML, so these rules are global and prefixed with fo-. */
+.fo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(10.5rem, 100%), 1fr));
+  gap: .625rem;
+}
+/* Closed: about three rows show, the rest sit under a fade. They stay in the HTML (never display:none),
+   because the directories' checkers look for their badge on the page. */
+.fo-clip { position: relative; max-height: 16.5rem; overflow: hidden; }
+.fo-clip::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 7rem;
+  background: linear-gradient(to bottom, rgba(248, 250, 252, 0), #f8fafc 85%);
+  pointer-events: none;
+}
+#featured-on[data-fo-open] .fo-clip { max-height: none; overflow: visible; }
+#featured-on[data-fo-open] .fo-clip::after { display: none; }
+.fo-tile {
+  /* Flex, not grid: a badge wider than its tile then overflows evenly on both sides, so scaling it keeps it centred. */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 5rem;
+  padding: .7rem .9rem;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 0 0 1px #e2e8f0;
+  transition: box-shadow .2s, transform .2s;
+}
+.fo-tile:hover, .fo-tile:focus-within {
+  box-shadow: 0 0 0 2px #818cf8, 0 12px 24px -16px rgba(49, 46, 129, .5);
+  transform: translateY(-2px);
+}
+.fo-tile > div { width: 100%; justify-content: center; }
+.fo-tile a { font-size: .85rem; font-weight: 700; color: #334155; max-width: 100%; }
+.fo-tile a:not([style]) { display: grid; place-items: center; width: 100%; height: 100%; text-align: center; }
+.fo-tile img { width: auto !important; height: auto !important; max-width: 100%; max-height: 3rem; }
+/* Badges built from inline-styled HTML are scaled down to fit a tile. */
+.fo-tile > a[style] { flex: none; max-width: none; scale: .78; transform-origin: center; white-space: nowrap; }
+/* Tools Network's badge is one long line of text, too wide for a tile: icon on the left, the two phrases stacked. */
+.fo-tile > a[href*="toolsnetwork.co"] { display: inline-grid !important; grid-template-columns: auto auto; align-items: center; gap: 1px 8px !important; line-height: 1.2; }
+.fo-tile > a[href*="toolsnetwork.co"] svg { grid-row: span 2; }
+.fo-chevron { transition: transform .2s; }
+#featured-on[data-fo-open] .fo-chevron { transform: rotate(180deg); }
+@media (max-width: 639px) {
+  .fo-tile { height: 4.25rem; padding: .5rem .6rem; }
+  .fo-tile > a[style] { scale: .72; }
+}

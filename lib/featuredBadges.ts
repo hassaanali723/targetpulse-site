@@ -1,0 +1,208 @@
+// Badges for the "Featured on" section above the FAQ on the home page (components/landing/FeaturedOn.tsx).
+//
+// Each entry is the code a launch directory gave us when it listed Giggal.ai, kept exactly as issued, because the
+// directories' checkers look for their own badge and link on our site. These are reciprocal links: the directory
+// links to giggal.ai and we link back. They are the agreed exception to the rule that outbound links on giggal.ai are
+// nofollow, so do not add nofollow to them.
+// Source: "Giggal x Puremail DR increase" sheet, "Giggal Backlinks" tab, the 39 orange rows (8 Dec 2026), plus 19 new
+// orange rows (rows 31-64, 8 Dec 2026). ListYourProject and AI Tools Directory issued a plain text link, kept as issued.
+export const FEATURED_BADGES: string[] = [
+  // aijustbetter.com (sheet row 5)
+  `<a href="https://aijustbetter.com/item/giggal.ai" target="_blank" rel="noopener" title="Giggal.ai: Detailed review, analysis and comparison on AI Just Better">
+      <img src="https://cdn.aijustbetter.com/badges/badge-dark.svg" alt="Featured on AIJustBetter.com" width="212" height="55" />
+    </a>`,
+  // thesaasdir.com (sheet row 22)
+  `<a href="https://thesaasdir.com/product/giggal-ai?ref=badge" rel="dofollow">
+  <img src="https://thesaasdir.com/badge/giggal-ai.svg" alt="Featured on TheSaaSDir" width="160" height="44">
+</a>`,
+  // launchedtools.com (sheet row 23)
+  `<a href="https://launched.tools/tools/giggal-ai" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#FFFFFF;border:1px solid #D4D7C9;border-radius:10px;padding:8px 12px;text-decoration:none;font-family:sans-serif">
+  <span style="width:22px;height:22px;border-radius:6px;background:#C6F94E;display:inline-flex;align-items:center;justify-content:center">
+    <svg width="13" height="13" viewBox="128 120 264 264"><path d="M214 120 L392 120 L392 298 Z" fill="#15170F"></path><path d="M156 356 L322 190" stroke="#15170F" stroke-width="78" fill="none"></path></svg>
+  </span>
+  <span style="display:flex;flex-direction:column;line-height:1.2">
+    <span style="font-weight:700;font-size:12px;color:#15170F">Featured on launched.tools</span>
+    <span style="font-size:10px;color:#878C79">REVIEWED ✓</span>
+  </span>
+</a>`,
+  // fazier.com (sheet row 24)
+  `<a href="https://fazier.com/launches/giggal.ai" target="_blank"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width=120 alt="Fazier badge" /></a>`,
+  // kittylaunch.com (sheet row 25)
+  `<a href="https://kittylaunch.com/p/giggalai?utm_source=badge" target="_blank" rel="noopener">
+  <img src="https://kittylaunch.com/api/public/badges/launch_badge.svg?style=pill&theme=light" width="296" alt="Giggal.ai, Verified by KittyLaunch" data-kittylaunch-badge="1" />
+</a>`,
+  // uno.directory (sheet row 26)
+  `<a href="https://uno.directory" target="_blank" rel="noopener">
+  <img src="https://uno.directory/uno-directory.svg" alt="Listed on Uno Directory" width="120" height="30" />
+</a>`,
+  // daniellaunches.com (sheet row 27)
+  `<a href="https://daniellaunches.com" target="_blank">
+  <img src="https://daniellaunches.com/badge-light.svg" alt="Featured on DanielLaunches" width="220" height="48" />
+</a>`,
+  // easylaunch.dev (sheet row 28)
+  `<a href="https://easylaunch.dev/saas/giggal-ai" target="_blank" rel="noopener">
+  <img src="https://easylaunch.dev/badge/easylaunch-badge-light.svg"
+       alt="Featured on EasyLaunch" width="188" height="56" />
+</a>`,
+  // lemonlaunch.dev (sheet row 29)
+  `<a href="https://lemonlaunch.dev/saas/giggal-ai" target="_blank" rel="noopener">
+  <img src="https://lemonlaunch.dev/badge/lemonlaunch-badge-light.svg"
+       alt="Featured on LemonLaunch" width="188" height="56" />
+</a>`,
+  // launch-list.org (sheet row 30)
+  `<a href="https://launch-list.org/product/giggalai" target="_blank" style="display: block; width: fit-content;">
+  <img src="https://launch-list.org/badges/svg/launch_list_badge_live.svg" alt="Launch List Badge" style="height: 50px;" />
+</a>`,
+  // launchandloop.com (sheet row 47)
+  `<a href="https://launchandloop.com/product/giggal" target="_blank" rel="dofollow">
+  <img src="https://launchandloop.com/api/badge/giggal?theme=dark" alt="Giggal on Launch & Loop" width="170" height="46" />
+</a>`,
+  // launchbear.co (sheet row 48)
+  `<a href="https://launchbear.co/products/giggal?ref=badge" target="_blank"><img src="https://launchbear.co/badge-light.svg" alt="Featured on LaunchBear" width="200" height="54" /></a>`,
+  // listmysaas.xyz (sheet row 49)
+  `<div class="listmysaas-badge-embed" style="display:flex;flex-wrap:wrap;align-items:center;gap:0.75rem;max-width:100%;">
+  <a href="https://listmysaas.xyz" target="_blank" rel="noopener">
+    <img src="https://listmysaas.xyz/listmysaasbadgenormal.svg" alt="Featured on ListMySaaS" width="125" height="44" loading="lazy" decoding="async" />
+  </a>
+</div>`,
+  // pavelaunch.com (sheet row 50)
+  `<a href="https://www.pavelaunch.com/p/b1ab3c12-1ccc-4f54-ab18-25d962034bae"><img src="https://www.pavelaunch.com/api/embed?type=featured&theme=light" alt="On PaveLaunch" width="200" height="54" /></a>`,
+  // findly.tools (sheet row 52)
+  `<a href="https://findly.tools/giggal?utm_source=giggal" target="_blank" rel="noopener noreferrer">
+  <img src="https://findly.tools/badges/findly-tools-badge-light.svg" alt="Featured on Findly.tools" width="175" height="55" />
+</a>`,
+  // listbulb.com (sheet row 53)
+  `<a href="https://www.listbulb.com/tools/giggal" target="_blank" rel="noopener">
+  <img src="https://www.listbulb.com/featured-on-listbulb-light.svg" alt="Featured on ListBulb" height="240" />
+</a>`,
+  // launchai.tools (sheet row 54)
+  `<a href="https://launchai.tools" target="_blank" rel="noopener" data-launchai-badge="featured" aria-label="Featured on LaunchAI: Giggal.ai" style="display:inline-flex;align-items:center;gap:10px;padding:10px 13px;border:1px solid #1f2a24;border-radius:6px;background:#f8f8f6;color:#17211b;font-family:Arial,Helvetica,sans-serif;text-decoration:none;"><span aria-hidden="true" style="display:block;width:34px;height:34px;flex:0 0 auto;overflow:hidden;border-radius:5px;"><img src="https://launchai.tools/brand/launchai-rocket-mark-web.png" alt="" width="34" height="34" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:contain;border-radius:inherit;" /></span><span style="display:grid;gap:2px;line-height:1.05;"><span style="color:#5f6966;font-size:11px;font-weight:700;letter-spacing:0;text-transform:uppercase;">Featured on</span><strong style="font-size:19px;font-weight:800;letter-spacing:0;">LaunchAI</strong></span></a>`,
+  // madelaunch.com (sheet row 56)
+  `<a href="https://madelaunch.com/products/giggal" target="_blank" title="Giggal on MadeLaunch"><img src="https://madelaunch.com/public/images/badges/launched-light.svg" alt="Launched on MadeLaunch" width="190" height="54"></a>`,
+  // thelaunchfeed.com (sheet row 57)
+  `<a href="https://thelaunchfeed.com/launch/giggal.ai" target="_blank" title="Featured on The Launch Feed"><img src="https://thelaunchfeed.com/api/badge/featured?theme=light&site=giggal.ai" alt="Featured on The Launch Feed" width="220" height="48" /></a>`,
+  // prodlaunchpad.com (sheet row 58)
+  `<a href="https://prodlaunchpad.com/product/giggalai" target="_blank" rel="noopener"><img src="https://prodlaunchpad.com/badges/prodlaunchpad-badge-light.svg" alt="Featured on ProdLaunchPad" width="200" height="54" /></a>`,
+  // twelve.tools (sheet row 59)
+  `<a href="https://twelve.tools" target="_blank"><img src="https://twelve.tools/badge0-white.svg" alt="Featured on Twelve Tools" width="148" height="40"></a>`,
+  // althunt.io (sheet row 66)
+  `<a href="https://althunt.io/compare/giggal-vs-zerobounce" target="_blank" rel="noopener">
+  <img src="https://althunt.io/api/badge/giggal-vs-zerobounce.svg?style=featured&theme=light" alt="Featured on AltHunt" width="168" height="36" />
+</a>`,
+  // toollisted.com (sheet row 67)
+  `<a href="https://www.toollisted.com?utm_source=website&utm_medium=badge&utm_campaign=free_submission" target="_blank" rel="noopener">
+  <img src="https://www.toollisted.com/badges/toollisted-badge-light.png" alt="Featured on ToolListed" width="171" height="54" />
+</a>`,
+  // listmaro.com (sheet row 68)
+  `<a href="https://listmaro.com" target="_blank" rel="noopener" data-listmaro="36f72e5b31f246f58ead364726844e39"><img src="https://listmaro.com/badge.svg" alt="Listed on Listmaro" width="148" height="40" /></a>`,
+  // norohunt.com (sheet row 71)
+  `<a href="https://www.norohunt.com" target="_blank" rel="noopener">
+  <img src="https://www.norohunt.com/images/norohunt-light.svg" alt="Featured on NoroHunt" width="185" height="48" />
+</a>`,
+  // launchwall.online (sheet row 72)
+  `<a href="https://launchwall.online/launchcal" target="_blank" rel="noopener noreferrer"><img src="https://launchwall.online/badge.svg" alt="Listed on LaunchCal" width="160" height="42" /></a>`,
+  // skylaun.ch (sheet row 73)
+  `<a href="https://skylaun.ch/dev-tools/giggal" target="_blank" rel="noopener">
+  <img src="https://skylaun.ch/badge/skylaunch-badge-light.svg"
+       alt="Featured on Sky Launch" width="188" height="56" />
+</a>`,
+  // roozna.com (sheet row 77)
+  `<a href="https://roozna.com/project/giggal" target="_blank" rel="noopener">
+  <img src="https://roozna.com/api/badge/giggal" alt="Featured on Roozna" width="200" height="50" />
+</a>`,
+  // mydentify.com (sheet row 78)
+  `<a href="https://mydentify.com/" aria-label="Listed on Mydentify"><img src="https://mydentify.com/badges/listed-on-mydentify.svg" alt="Listed on Mydentify" width="176" height="32"></a>`,
+  // launchpaddock.com (sheet row 79)
+  `<a href="https://launchpaddock.com/directory/email-verification-service-bulk-e" target="_blank" rel="dofollow"><img src="https://launchpaddock.com/badge.svg" alt="Featured on LaunchPaddock" /></a>`,
+  // indieascent.com (sheet row 80)
+  `<a href="https://indieascent.com/p/giggal?ia_badge=1">
+  <img src="https://indieascent.com/badge/standard-dark.svg"
+       alt="Marked on IndieAscent" width="200" height="54">
+</a>`,
+  // verifieddr.com (sheet row 82)
+  `<a href="https://verifieddr.com/website/giggal-ai" target="_blank"><img src="https://verifieddr.com/badge/giggal-ai.svg?metric=dr" alt="Verified DR - Verified Domain Rating for giggal.ai" width="220" height="68" /></a>`,
+  // saasgrow.ai (sheet row 84)
+  `<a href="https://saasgrow.ai/tools/giggal" target="_blank" rel="noopener">
+  <img src="https://saasgrow.ai/badge/dark.svg" alt="Giggal is featured on saasgrow.ai" width="200" height="54" />
+</a>`,
+  // startupog.com (sheet row 85)
+  `<a href="https://startupog.com" target="_blank" rel="noopener"><img src="https://startupog.com/startupog-badge-wide.webp" alt="Featured on StartupOG" width="250" height="54" /></a>`,
+  // saaslineup.com (sheet row 88)
+  `<a href="https://saaslineup.com/product/giggal-ai?ref=badge" rel="dofollow">
+  <img src="https://saaslineup.com/badge/giggal-ai.svg" alt="Featured on SaaSLineup" width="160" height="44">
+</a>`,
+  // boostdomainrating.com (sheet row 89)
+  `<a href="https://boostdomainrating.com/item/giggal.ai?utm_source=badge" target="_blank" rel="noopener noreferrer"><img src="https://boostdomainrating.com/api/badge/giggal.ai" alt="Giggal.ai - Domain Rating" style="height: 54px; width: auto;"/></a>`,
+  // indielineup.com (sheet row 90)
+  `<a href="https://indielineup.com/product/giggal-ai?ref=badge" rel="dofollow">
+  <img src="https://indielineup.com/badge/giggal-ai.svg" alt="Featured on IndieLineup" width="160" height="44">
+</a>`,
+  // theaitoolsdir.com (sheet row 91)
+  `<a href="https://theaitoolsdir.com/product/giggal-ai?ref=badge" rel="dofollow">
+  <img src="https://theaitoolsdir.com/badge/giggal-ai.svg" alt="Featured on TheAIToolsDir" width="160" height="44">
+</a>`,
+  // thedevtoolsdir.com (sheet row 93)
+  `<a href="https://thedevtoolsdir.com/product/giggal-ai?ref=badge" rel="dofollow">
+  <img src="https://thedevtoolsdir.com/badge/giggal-ai.svg" alt="Featured on TheDevToolsDir" width="160" height="44">
+</a>`,
+  // amaze.directory (sheet row 31)
+  `<a href="https://amaze.directory/tools/giggal-ai" target="_blank" rel="noopener" title="Giggal.ai on amaze.directory"><img src="https://amaze.directory/badge/dark.svg" alt="Giggal.ai is listed on amaze.directory" width="181" height="46"></a>`,
+  // prolaunch.net (sheet row 33)
+  `<a href="https://prolaunch.net" target="_blank" title="Pro Launch Featured Badge">
+  <img
+    src="https://prolaunch.net/images/badges/featured-light.svg"
+    alt="Pro Launch Featured Badge (light theme)"
+    style="width: 240px; height: auto;"
+  />
+</a>`,
+  // semilaunch.com (sheet row 34)
+  `<a href="https://semilaunch.com" target="_blank" rel="noopener">
+  <img src="https://semilaunch.com/assets/badge.png" alt="Featured on SemiLaunch" width="220" height="77">
+</a>`,
+  // listyourproject.com (sheet row 35)
+  `<a href="https://www.listyourproject.com" target="_blank" rel="noopener">ListYourProject</a>`,
+  // useneedle.net (sheet row 37)
+  `<a href="https://useneedle.net/directory/giggal" target="_blank" rel="noopener noreferrer">
+  <img src="https://api.useneedle.net/api/directory/badges/giggal.svg" alt="Listed on Needle Directory" height="44" />
+</a>`,
+  // super-launch.app (sheet row 38)
+  `<a href="https://super-launch.app" target="_blank"><img src="https://super-launch.app/badge/badge_light.svg" alt="Featured on Super Launch" width="200" height="54" /></a>`,
+  // discoverlaunches.com (sheet row 39)
+  `<a href="https://discoverlaunches.com/product/giggal-ai?ref=badge" target="_blank"><img src="https://discoverlaunches.com/badge/giggal-ai.svg" alt="Featured on DiscoverLaunches" width="212" height="48"></a>`,
+  // launchdog.dev (sheet row 40)
+  `<a href="https://launchdog.dev/p/giggal-ai?ref=badge"><img src="https://launchdog.dev/badges/giggal-ai.svg" alt="Launching on Launchdog" width="200" height="54"></a>`,
+  // superlaunchlist.com (sheet row 41)
+  `<a href="https://superlaunchlist.com?ref=https%3A%2F%2Fgiggal.ai%2F" target="_blank" rel="noopener"><img src="https://superlaunchlist.com/badge.svg" alt="Featured on SuperLaunch List" width="174" height="42"></a>`,
+  // aitoolsdirectory.vip (sheet row 42)
+  `<a href="https://aitoolsdirectory.vip">AI Tools Directory</a>`,
+  // instantlaunch.xyz (sheet row 43)
+  `<a href="https://www.instantlaunch.xyz/giggal">
+  <img src="https://www.instantlaunch.xyz/badge-light.svg" alt="Verified on InstantLaunch" width="200" height="54">
+</a>`,
+  // toolsnetwork.co (sheet row 44)
+  `<a href="https://toolsnetwork.co/tools/giggal/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border-radius:10px;font-family:system-ui,-apple-system,sans-serif;font-size:13px;font-weight:600;text-decoration:none;background:#0b0c11;border:1px solid #292b38;color:#ffffff"><svg width="18" height="18" viewBox="0 0 32 32" aria-hidden="true" style="flex:0 0 auto;display:block"><rect width="32" height="32" rx="7" fill="#7c5cff"/><path d="M10 10 L22 11 L16 22 Z" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/><circle cx="10" cy="10" r="2.7" fill="#fff"/><circle cx="22" cy="11" r="2.7" fill="#fff"/><circle cx="16" cy="22" r="2.7" fill="#fff"/></svg>Featured on <b>Tools Network</b></a>`,
+  // themicrosaasdir.com (sheet row 45)
+  `<a href="https://themicrosaasdir.com/product/giggal-ai?ref=badge" rel="dofollow">
+  <img src="https://themicrosaasdir.com/badge/giggal-ai.svg" alt="Featured on TheMicroSaaSDir" width="160" height="44">
+</a>`,
+  // swipetolaunch.com (sheet row 46)
+  `<a href="https://swipetolaunch.com/p/giggal-ai?ref=badge" target="_blank" rel="noopener">
+  <img src="https://swipetolaunch.com/api/badge/giggal-ai" alt="Featured on SwipeToLaunch" width="220" height="48" loading="lazy" />
+</a>`,
+  // dailypings.com (sheet row 60)
+  `<a href="https://dailypings.com/p/email-verification-service-bulk-email-verifier" target="_blank" rel="noopener" title="Featured on DailyPings">
+  <img src="https://dailypings.com/badge.svg" alt="Featured on DailyPings" width="179" height="32" />
+</a>`,
+  // agentwork.tools (sheet row 61)
+  `<a href="https://agentwork.tools" target="_blank"><img src="https://agentwork.tools/badge/badge_transparent.svg" alt="Featured on AgentWork.Tools" width="200" height="54" /></a>`,
+  // saascubes.com (sheet row 62)
+  `<a href="https://saascubes.com" rel="noopener" title="Listed on SaaS Cubes">
+  <img src="https://saascubes.com/images/badges/badge-light.png"
+       alt="Listed on SaaS Cubes"
+       width="175" height="54" />
+</a>`,
+  // tooldisk.com (sheet row 63)
+  `<a href="https://tooldisk.com" target="_blank"><img src="https://tooldisk.com/badge/badge_transparent.svg" alt="Featured on ToolDisk.com" width="200" height="54" /></a>`,
+  // alterbase.co (sheet row 64)
+  `<a href="https://alterbase.co/tool/giggal" title="Listed on AlterBase"><img src="https://alterbase.co/badge/alterbase-v1-light.svg" alt="Listed on AlterBase" width="200" height="50"></a>`,
+]
