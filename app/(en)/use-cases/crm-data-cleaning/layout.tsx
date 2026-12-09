@@ -1,9 +1,9 @@
 import type { Metadata } from 'next'
 import { hreflangAlternates } from '@/lib/i18n/clusters'
 
-const TITLE = 'CRM Data Cleaning & Email Hygiene for HubSpot and Salesforce'
+const TITLE = 'CRM Data Cleansing and Cleanup: A CRM Hygiene Guide'
 const DESC =
-  'Keep your CRM database accurate and deliverable. Clean bad CRM data, verify HubSpot and Salesforce email lists, resolve catch-all contacts, and cut wasted bounce costs.'
+  'CRM data cleansing in 7 steps: find bad records, verify every email, keep catch-all contacts and set a CRM hygiene schedule for HubSpot, Salesforce or CSV.'
 
 export const metadata: Metadata = {
   title: { absolute: `${TITLE} | Giggal.ai` },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     siteName: 'Giggal.ai',
-    images: [{ url: '/blog/covers/outreach-email-deliverability.webp', width: 1600, height: 840, alt: 'Giggal.ai CRM Data Cleaning and Email Hygiene' }],
+    images: [{ url: '/blog/covers/outreach-email-deliverability.webp', width: 1600, height: 840, alt: 'Giggal.ai CRM data cleansing and CRM hygiene' }],
     title: TITLE,
     description: DESC,
     url: 'https://giggal.ai/use-cases/crm-data-cleaning',

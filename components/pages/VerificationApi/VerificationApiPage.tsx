@@ -684,6 +684,29 @@ export default function VerificationApiPage({ locale }: { locale: Locale }) {
         </p>
       </section>
 
+      {/* ── 9b. PLATFORMS AND DATA PROVIDERS (English only for now) ── */}
+      {s.platformsTitle && s.platformsCards && (
+        <section className="cv-section max-w-6xl mx-auto px-6 pt-12 pb-16 border-t border-slate-200 space-y-8">
+          <div className="space-y-3">
+            <h2 className={sectionTitle}>{s.platformsTitle}</h2>
+            {s.platformsIntro && <p className={proseP}>{s.platformsIntro}</p>}
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {s.platformsCards.map((c) => (
+              <div key={c.title} className="rounded-2xl border border-slate-200 bg-white p-6 space-y-3 shadow-sm">
+                <h3 className="text-base font-bold text-slate-900">{c.title}</h3>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{c.body}</p>
+              </div>
+            ))}
+          </div>
+          {s.platformsNote && (
+            <p className="text-sm md:text-base text-slate-600 font-medium">
+              <Rich text={s.platformsNote} locale={locale} />
+            </p>
+          )}
+        </section>
+      )}
+
       {/* ── 10. REVIEWS ────────────────────────────────────────── */}
       <section className="cv-section max-w-6xl mx-auto px-6 pt-12 pb-16 border-t border-slate-200 space-y-8">
         <div className="text-center max-w-2xl mx-auto space-y-3">

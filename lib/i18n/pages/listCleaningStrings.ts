@@ -78,6 +78,15 @@ export interface ListCleaningStrings {
   /** Carries the link to /pricing. */
   pricingFootnote: string
 
+  // Large lists and choosing a service. Optional: English only for now.
+  largeTitle?: string
+  /** Rich text; may carry links. */
+  largeParas?: string[]
+  chooseTitle?: string
+  chooseIntro?: string
+  chooseCols?: [string, string, string]
+  chooseRows?: [string, string, string][]
+
   // How often to clean
   oftenTitle: string
   oftenIntro: string
@@ -124,10 +133,10 @@ interface RelatedCopy {
 }
 
 const en: ListCleaningStrings = {
-  metaTitle: 'Email List Cleaning Service That Resolves Catch-All Leads | Giggal.ai',
+  metaTitle: 'Email List Cleaning Service That Resolves Catch-Alls | Giggal.ai',
   ogTitle: 'Email List Cleaning Service That Keeps Catch-All Leads',
   description:
-    'Email list cleaning service that removes invalid, disposable and duplicate emails and resolves catch-alls instead of deleting them. 1,000 free credits.',
+    'Email list cleaning service that removes invalid, disposable and duplicate emails and checks catch-alls, for small lists and million-contact databases.',
   ogAlt: 'Giggal.ai email list cleaning service',
   crumb: 'Email list cleaning',
 
@@ -187,9 +196,9 @@ const en: ListCleaningStrings = {
       action: 'Keep if valid, remove if invalid',
     },
     {
-      result: 'Unknown',
-      meaning: "The server didn't answer in time or asked us to retry later (greylisting).",
-      action: 'Retry later. Unknown results are refunded.',
+      result: 'Free webmail',
+      meaning: 'A personal Gmail, Outlook or Yahoo address, not a work address.',
+      action: 'Keep for B2C lists, review for B2B outreach',
     },
   ],
   removesOutro:
@@ -223,6 +232,28 @@ const en: ListCleaningStrings = {
   pricingIntro:
     'Pay for the emails you clean, with no monthly commitment. One credit cleans one address, catch-all checks included. Credits never expire, and your first 1,000 are free.',
   pricingFootnote: 'Cleaning a 10,000-contact list costs $9.90. Monthly plans save 25% and yearly plans save 40%. [See all prices](/pricing)',
+
+  largeTitle: 'Email list verification service for large lists',
+  largeParas: [
+    'Each file you upload can hold up to 50,000 addresses. A standard account can queue 2 files at a time, so a list of 500,000 contacts goes in as 10 files. The results come back per file, and you can download each one as CSV, Excel or JSON.',
+    'For lists that change every day, use the API instead of files. One batch job holds up to 50,000 addresses, and a standard API key can start 30 batch jobs every 15 minutes.',
+    'At high volume the price per address drops. A pack of 1,000,000 credits costs $680. On the yearly plan, the same monthly volume costs $408 a month, which is about $0.41 per 1,000 emails.',
+    'Cleaning more than 1 million emails a month, or running an agency or data business? Our [enterprise email verification](/enterprise) plans add custom volume pricing, higher API limits, more files at once and a dedicated IP verification pool.',
+  ],
+
+  chooseTitle: 'How to choose the best email list cleaning service',
+  chooseIntro:
+    'Every email list cleaning service claims high accuracy. These seven checks show the real differences. Test two or three services on the same sample of your own list before you buy.',
+  chooseCols: ['What to check', 'Why it matters', 'Giggal.ai'],
+  chooseRows: [
+    ['Catch-all results', 'On B2B lists, many addresses sit on catch-all domains. A service that marks them risky leaves you to guess.', 'Valid or invalid on every catch-all address'],
+    ['Secure email gateway results', 'Proofpoint, Mimecast and similar gateways hide the mailbox. Many services return unknown for these.', 'Valid or invalid, with 15 gateways detected'],
+    ['Price per address at your volume', 'Compare the cost of your real list size, not the smallest pack.', 'From $0.0017 down to $0.0007 per credit'],
+    ['Extra cost for hard addresses', 'Some services charge more credits for catch-all checks.', '1 credit for every address'],
+    ['Credit expiry', 'Credits that expire force you to buy again for the next list.', 'Credits never expire'],
+    ['File size and formats', 'Large lists need big files or an API.', 'CSV or Excel up to 50,000 per file, plus an API'],
+    ['Free test', 'You should test on your own data before you pay.', '1,000 free credits, no card'],
+  ],
 
   oftenTitle: 'How often should you clean your email list?',
   oftenIntro:
@@ -286,8 +317,12 @@ const en: ListCleaningStrings = {
       a: 'Yes. Email scrubbing, list cleaning and email hygiene all describe the same job: removing addresses that won’t receive your mail.',
     },
     {
-      q: 'What does "unknown" mean, and do I pay for it?',
-      a: 'Unknown means the mail server didn’t give a clear answer, often because of greylisting. Try again later. Credits for unknown results are refunded.',
+      q: 'Can you clean a list of 1 million emails?',
+      a: 'Yes. Upload it as files of up to 50,000 addresses, or send it through the API in batch jobs of the same size. For more than 1 million emails a month, see our enterprise plans for volume pricing and higher limits.',
+    },
+    {
+      q: 'What is the best email list cleaning service?',
+      a: 'The best one is the one that gives clear results on your own list at a price that fits your volume. Check how it handles catch-all and gateway addresses, whether credits expire, and the cost at your list size. Then test two or three services on the same sample.',
     },
   ],
 

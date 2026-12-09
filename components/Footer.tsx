@@ -111,6 +111,7 @@ const productLinks = [
   { name: 'Integrations', href: '/integrations' },
   { name: 'Email verification API', href: '/email-verification-api' },
   { name: 'Pricing', href: '/pricing' },
+  { name: 'Enterprise', href: '/enterprise' },
 ]
 
 const companyLinks = [

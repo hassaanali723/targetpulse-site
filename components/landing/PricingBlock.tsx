@@ -42,7 +42,7 @@ export default function PricingBlock() {
             <h4 className="text-slate-900 font-extrabold text-base leading-tight">Need a custom credit volume?</h4>
             <p className="text-slate-500 text-xs mt-0.5">We offer bespoke plans and dedicated IP verification pool setups for high-volume enterprises.</p>
           </div>
-          <Link href="/contact-us" className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black rounded-xl transition-all shadow shrink-0 whitespace-nowrap">
+          <Link href="/enterprise#quote" className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black rounded-xl transition-all shadow shrink-0 whitespace-nowrap">
             Contact Sales
           </Link>
         </div>

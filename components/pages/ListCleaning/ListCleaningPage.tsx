@@ -365,6 +365,36 @@ export default function ListCleaningPage({ locale }: { locale: Locale }) {
       {/* ── 5. BEFORE AND AFTER (DATA DRIVEN) ──────────────────── */}
       <BeforeAfterSection data={beforeAfter} s={s} />
 
+      {/* ── 5b. HOW TO CHOOSE A SERVICE (English only for now) ── */}
+      {s.chooseTitle && s.chooseCols && s.chooseRows && (
+        <section className="cv-section max-w-6xl mx-auto px-6 pt-12 pb-16 border-t border-slate-200 space-y-8">
+          <div className="text-center max-w-2xl mx-auto space-y-3">
+            <h2 className={sectionTitle}>{s.chooseTitle}</h2>
+            {s.chooseIntro && <p className={proseP}>{s.chooseIntro}</p>}
+          </div>
+          <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+            <table className="w-full min-w-[680px] text-left text-sm">
+              <thead className="bg-slate-50">
+                <tr>
+                  {s.chooseCols.map((c) => (
+                    <th key={c} className="py-3.5 px-4 font-bold text-slate-900">{c}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {s.chooseRows.map(([what, why, ours]) => (
+                  <tr key={what}>
+                    <td className="py-3.5 px-4 font-bold text-slate-900">{what}</td>
+                    <td className="py-3.5 px-4 text-slate-600">{why}</td>
+                    <td className="py-3.5 px-4 font-semibold text-emerald-700">{ours}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
       {/* ── 6. PRICING ─────────────────────────────────────────── */}
       <section id="pricing" className="cv-section max-w-6xl mx-auto px-6 pt-12 pb-16 border-t border-slate-200 space-y-8 scroll-mt-28">
         <div className="text-center max-w-2xl mx-auto space-y-3">
@@ -380,6 +410,18 @@ export default function ListCleaningPage({ locale }: { locale: Locale }) {
           <Rich text={s.pricingFootnote} locale={locale} />
         </p>
       </section>
+
+      {/* ── 6b. LARGE LISTS (English only for now) ──────────────── */}
+      {s.largeTitle && s.largeParas && (
+        <section className="cv-section max-w-3xl mx-auto px-6 pt-12 pb-16 border-t border-slate-200 space-y-6">
+          <h2 className={sectionTitle}>{s.largeTitle}</h2>
+          {s.largeParas.map((para, i) => (
+            <p key={i} className={proseP}>
+              <Rich text={para} locale={locale} />
+            </p>
+          ))}
+        </section>
+      )}
 
       {/* ── 7. HOW OFTEN TO CLEAN ──────────────────────────────── */}
       <section className="cv-section max-w-3xl mx-auto px-6 pt-12 pb-16 border-t border-slate-200 space-y-6">

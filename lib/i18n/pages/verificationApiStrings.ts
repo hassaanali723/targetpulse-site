@@ -169,6 +169,13 @@ export interface VerificationApiStrings {
   errorsNote: string
 
   // Reviews
+  // Platforms and data providers at volume. Optional: English only for now.
+  platformsTitle?: string
+  platformsIntro?: string
+  platformsCards?: { title: string; body: string }[]
+  /** Rich text; carries the /enterprise link. */
+  platformsNote?: string
+
   reviewsTitle: string
   reviewsIntro: string
   /** G2, SourceForge, Product Hunt. Quotes are the customers' own words. */
@@ -223,7 +230,7 @@ const en: VerificationApiStrings = {
       action: 'Do not send. Remove from campaigns to avoid hard bounces.',
     },
     {
-      meaning: 'Inconclusive server response, typically due to greylisting or connection timeout.',
+      meaning: 'The mail server did not give a clear answer for this address.',
       action: 'Retry check later. Credits used for unknown answers are refunded automatically.',
     },
   ],
@@ -361,6 +368,37 @@ const en: VerificationApiStrings = {
   errorsNote:
     'Detailed error response envelopes and payload descriptions are available in the [API errors documentation](/public/docs).',
 
+  platformsTitle: 'Email verification API for platforms and data providers',
+  platformsIntro:
+    'Some teams send millions of addresses through the API: B2B data providers, lead databases, SaaS platforms and agencies that verify lists for clients. Here is what the email verifier API offers at that volume.',
+  platformsCards: [
+    {
+      title: 'Batch jobs at volume',
+      body: 'One batch job holds up to 50,000 addresses. A standard API key can create 30 batch jobs every 15 minutes, which is up to 1.5 million addresses in each window.',
+    },
+    {
+      title: 'Higher rate limits on request',
+      body: 'The general limit is 300 requests every 15 minutes per account. For high-volume accounts, we raise this limit on your account. Your code does not change.',
+    },
+    {
+      title: 'Verify data before you sell it',
+      body: 'Data providers can verify records before each delivery or refresh. Catch-all and gateway contacts get valid or invalid, so buyers do not receive a pile of risky rows.',
+    },
+    {
+      title: 'Verification inside your product',
+      body: 'SaaS platforms can call the email check API from their backend when users import contacts or sign up. Each result comes back as JSON with a status, a score and flags.',
+    },
+    {
+      title: 'Volume pricing',
+      body: 'A pack of 1,000,000 credits costs $680. On the yearly plan, the same monthly volume costs $408 a month. Above 1 million credits a month, we quote a custom price.',
+    },
+    {
+      title: 'Resale and white label by agreement',
+      body: 'Our terms do not allow reselling verification without permission. If you want to resell it or offer it under your own brand, contact us first and we agree the terms.',
+    },
+  ],
+  platformsNote: 'Get volume pricing, higher limits and a dedicated IP verification pool on the [enterprise email verification](/enterprise) page.',
+
   reviewsTitle: 'What customers say',
   reviewsIntro: 'Real feedback from engineering, sales and growth teams using Giggal.ai.',
   reviews: [
@@ -403,6 +441,10 @@ const en: VerificationApiStrings = {
     {
       q: 'How many emails can I verify per request?',
       a: 'Single verification requests check one email synchronously per call with a direct JSON response. For list verification, our bulk API endpoint accepts up to 50,000 email addresses per batch job asynchronously. You can track progress through job polling and retrieve paginated results when processing completes.',
+    },
+    {
+      q: 'Can the email verification API handle millions of emails?',
+      a: 'Yes. Send them as batch jobs of up to 50,000 addresses each. A standard API key can create 30 batch jobs every 15 minutes. For larger or steady volumes, we raise the rate limit on your account and quote volume pricing.',
     },
     {
       q: 'Can I verify emails from Claude, ChatGPT or Cursor?',
@@ -474,7 +516,7 @@ const ko: VerificationApiStrings = {
       action: '발송하지 마십시오. 하드 바운스를 피하려면 캠페인에서 지우십시오.',
     },
     {
-      meaning: '서버 응답이 분명하지 않습니다. 보통 그레이리스팅이나 연결 시간 초과 때문입니다.',
+      meaning: '메일 서버가 이 주소에 대해 분명한 답을 주지 않았습니다.',
       action: '나중에 다시 검사하십시오. 알 수 없음 결과에 사용한 크레딧은 자동으로 환불됩니다.',
     },
   ],
@@ -715,7 +757,7 @@ const tr: VerificationApiStrings = {
       action: "Göndermeyin. Hard bounce'u önlemek için kampanyalardan çıkarın.",
     },
     {
-      meaning: 'Sunucunun yanıtı kesin değil. Bunun nedeni genellikle greylisting veya bağlantı zaman aşımıdır.',
+      meaning: 'E-posta sunucusu bu adres için net bir yanıt vermedi.',
       action: 'Kontrolü daha sonra tekrarlayın. Bilinmiyor sonuçları için kullanılan krediler otomatik olarak iade edilir.',
     },
   ],
@@ -962,7 +1004,7 @@ const fr: VerificationApiStrings = {
       action: 'Ne pas envoyer. Retirez l’adresse des campagnes pour éviter les hard bounces.',
     },
     {
-      meaning: 'La réponse du serveur n’est pas concluante, en général à cause du greylisting ou d’un délai de connexion dépassé.',
+      meaning: 'Le serveur de messagerie n’a pas donné de réponse claire pour cette adresse.',
       action: 'Relancez la vérification plus tard. Les crédits des réponses inconnues sont remboursés automatiquement.',
     },
   ],
@@ -1213,7 +1255,7 @@ const nl: VerificationApiStrings = {
       action: 'Niet versturen. Haal het adres uit je campagnes om hard bounces te voorkomen.',
     },
     {
-      meaning: 'De server gaf geen duidelijk antwoord, meestal door greylisting of een time-out van de verbinding.',
+      meaning: 'De mailserver gaf geen duidelijk antwoord voor dit adres.',
       action: 'Controleer het adres later opnieuw. Credits voor onbekende antwoorden worden automatisch terugbetaald.',
     },
   ],
@@ -1473,7 +1515,7 @@ const pl: VerificationApiStrings = {
       action: 'Nie wysyłaj. Usuń adres z kampanii, aby uniknąć twardych odbić.',
     },
     {
-      meaning: 'Odpowiedź serwera nie daje jasnego wyniku, zwykle z powodu greylistingu lub przekroczenia czasu połączenia.',
+      meaning: 'Serwer pocztowy nie dał jasnej odpowiedzi dla tego adresu.',
       action: 'Sprawdź adres ponownie później. Kredyty za nieznane wyniki są zwracane automatycznie.',
     },
   ],
@@ -1721,7 +1763,7 @@ const id: VerificationApiStrings = {
       action: 'Jangan kirim. Hapus dari kampanye agar tidak terjadi hard bounce.',
     },
     {
-      meaning: 'Respons server tidak jelas, biasanya karena greylisting atau batas waktu koneksi habis.',
+      meaning: 'Server email tidak memberi jawaban yang jelas untuk alamat ini.',
       action: 'Cek ulang nanti. Kredit untuk jawaban tidak diketahui dikembalikan secara otomatis.',
     },
   ],
@@ -1971,7 +2013,7 @@ const it: VerificationApiStrings = {
       action: 'Non inviare. Rimuovi l\'indirizzo dalle campagne per evitare hard bounce.',
     },
     {
-      meaning: 'Risposta del server non conclusiva, di solito per greylisting o per timeout della connessione.',
+      meaning: 'Il server di posta non ha dato una risposta chiara per questo indirizzo.',
       action: 'Ricontrolla più tardi. I crediti usati per le risposte sconosciute vengono rimborsati in automatico.',
     },
   ],
@@ -2221,7 +2263,7 @@ const de: VerificationApiStrings = {
       action: 'Nicht senden. Aus den Kampagnen entfernen, um Hard Bounces zu vermeiden.',
     },
     {
-      meaning: 'Keine eindeutige Antwort des Servers, meist wegen Greylisting oder einer Zeitüberschreitung der Verbindung.',
+      meaning: 'Der Mailserver hat für diese Adresse keine eindeutige Antwort gegeben.',
       action: 'Später erneut prüfen. Credits für unbekannte Antworten werden automatisch erstattet.',
     },
   ],
@@ -2471,7 +2513,7 @@ const es: VerificationApiStrings = {
       action: 'No envíes. Elimínalo de las campañas para evitar rebotes duros.',
     },
     {
-      meaning: 'Respuesta del servidor no concluyente, normalmente por greylisting o por un tiempo de espera agotado.',
+      meaning: 'El servidor de correo no dio una respuesta clara para esta dirección.',
       action: 'Vuelve a comprobarlo más tarde. Los créditos de las respuestas desconocidas se reembolsan automáticamente.',
     },
   ],
@@ -2721,7 +2763,7 @@ const ptBr: VerificationApiStrings = {
       action: 'Não envie. Remova das campanhas para evitar hard bounces.',
     },
     {
-      meaning: 'Resposta inconclusiva do servidor, normalmente por greylisting ou por tempo de conexão esgotado.',
+      meaning: 'O servidor de e-mail não deu uma resposta clara para este endereço.',
       action: 'Verifique de novo mais tarde. Os créditos das respostas desconhecidas são reembolsados automaticamente.',
     },
   ],
@@ -2968,7 +3010,7 @@ const ja: VerificationApiStrings = {
       action: '送信しないでください。ハードバウンスを避けるため、キャンペーンから削除してください。',
     },
     {
-      meaning: 'サーバーの応答から結論が出ませんでした。グレーリスティングや接続のタイムアウトが主な原因です。',
+      meaning: 'メールサーバーがこのアドレスについてはっきりした答えを返しませんでした。',
       action: '後でもう一度チェックしてください。不明の結果に使ったクレジットは自動で返却されます。',
     },
   ],
