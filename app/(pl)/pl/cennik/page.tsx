@@ -35,7 +35,7 @@ const content: PricingContent = {
       Na start dostajesz <strong className="text-indigo-600 font-extrabold">1000 darmowych kredytów próbnych</strong>, bez karty.
     </>
   ),
-  contactHref: '/pl/kontakt',
+  contactHref: '/pl/weryfikacja-email-dla-firm#quote',
   includedTitle: 'Każdy pakiet zawiera wszystko',
   includedText: 'Wszystkie funkcje w każdym pakiecie. Bez poziomów i bez blokad.',
   features: [

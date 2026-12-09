@@ -17,6 +17,17 @@
 
 import type { Locale } from '@/lib/i18n/clusters'
 import type { FaqItem } from '@/components/landing/FaqAccordion'
+import { l10n as add_it } from '@/lib/i18n/pages/verificationApiL10n/it'
+import { l10n as add_de } from '@/lib/i18n/pages/verificationApiL10n/de'
+import { l10n as add_es } from '@/lib/i18n/pages/verificationApiL10n/es'
+import { l10n as add_ptBr } from '@/lib/i18n/pages/verificationApiL10n/pt-br'
+import { l10n as add_fr } from '@/lib/i18n/pages/verificationApiL10n/fr'
+import { l10n as add_nl } from '@/lib/i18n/pages/verificationApiL10n/nl'
+import { l10n as add_pl } from '@/lib/i18n/pages/verificationApiL10n/pl'
+import { l10n as add_id } from '@/lib/i18n/pages/verificationApiL10n/id'
+import { l10n as add_ja } from '@/lib/i18n/pages/verificationApiL10n/ja'
+import { l10n as add_ko } from '@/lib/i18n/pages/verificationApiL10n/ko'
+import { l10n as add_tr } from '@/lib/i18n/pages/verificationApiL10n/tr'
 
 /** A row of the response status table. The status value itself is data in the page. */
 export interface VerificationApiStatusRow {
@@ -3224,6 +3235,23 @@ export const VERIFICATION_API_STRINGS: Partial<Record<Locale, VerificationApiStr
 }
 
 /** The page copy for `locale`, English when that language has none yet. */
+// December 2026 additions per language, in lib/i18n/pages/verificationApiL10n/<locale>.ts.
+const ADDITIONS: Partial<Record<Locale, Partial<VerificationApiStrings>>> = {
+  it: add_it,
+  de: add_de,
+  es: add_es,
+  'pt-br': add_ptBr,
+  fr: add_fr,
+  nl: add_nl,
+  pl: add_pl,
+  id: add_id,
+  ja: add_ja,
+  ko: add_ko,
+  tr: add_tr,
+}
+
 export function getVerificationApiStrings(locale: Locale): VerificationApiStrings {
-  return VERIFICATION_API_STRINGS[locale] ?? VERIFICATION_API_STRINGS.en
+  const base = VERIFICATION_API_STRINGS[locale] ?? VERIFICATION_API_STRINGS.en
+  const add = ADDITIONS[locale]
+  return add ? { ...base, ...add } : base
 }

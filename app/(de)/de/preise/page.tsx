@@ -32,7 +32,7 @@ const content: PricingContent = {
       Sie starten mit <strong className="text-indigo-600 font-extrabold">1.000 kostenlosen Test-Credits</strong>, ohne Karte.
     </>
   ),
-  contactHref: '/de/kontakt',
+  contactHref: '/de/e-mail-verifizierung-enterprise#quote',
   includedTitle: 'In jedem Paket enthalten',
   includedText: 'Alle Funktionen, in allen Paketen. Keine Stufen, keine Sperren.',
   features: [

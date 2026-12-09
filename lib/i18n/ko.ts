@@ -75,6 +75,7 @@ export const footer = {
       { name: '연동', href: '/ko/integrations' },
       { name: '이메일 검증 API', href: '/ko/email-verification-api' },
       { name: '요금', href: '/ko/pricing' },
+      { name: '엔터프라이즈', href: '/ko/enterprise' },
     ],
   },
   company: {

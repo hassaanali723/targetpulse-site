@@ -102,7 +102,7 @@ export default function PrezziPage() {
               <h4 className="text-slate-900 font-extrabold text-base leading-tight">{pricing.customTitle}</h4>
               <p className="text-slate-500 text-xs mt-0.5">{pricing.customText}</p>
             </div>
-            <Link href="/it/contatti" className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black rounded-xl transition-all shadow shrink-0 whitespace-nowrap">
+            <Link href="/it/verifica-email-enterprise#quote" className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black rounded-xl transition-all shadow shrink-0 whitespace-nowrap">
               {pricing.customButton}
             </Link>
           </div>

@@ -32,7 +32,7 @@ const content: PricingContent = {
       Comece com <strong className="text-indigo-600 font-extrabold">1.000 créditos de teste grátis</strong>, sem cartão.
     </>
   ),
-  contactHref: '/pt-br/contato',
+  contactHref: '/pt-br/verificacao-de-email-empresarial#quote',
   includedTitle: 'Tudo incluído em cada pacote',
   includedText: 'Todos os recursos, em todos os pacotes. Sem níveis, sem bloqueios.',
   features: [

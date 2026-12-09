@@ -78,6 +78,7 @@ export const footer = {
       { name: 'Integracje', href: '/pl/integracje' },
       { name: 'API do weryfikacji e-mail', href: '/pl/api-weryfikacji-email' },
       { name: 'Cennik', href: '/pl/cennik' },
+      { name: 'Dla firm', href: '/pl/weryfikacja-email-dla-firm' },
     ],
   },
   company: {

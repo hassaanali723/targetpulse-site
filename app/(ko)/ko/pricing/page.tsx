@@ -37,7 +37,7 @@ const content: PricingContent = {
       <strong className="text-indigo-600 font-extrabold">무료 체험 크레딧 1,000개</strong>로 시작할 수 있으며, 신용카드는 필요 없습니다.
     </>
   ),
-  contactHref: '/ko/contact',
+  contactHref: '/ko/enterprise#quote',
   includedTitle: '모든 패키지에 포함된 기능',
   includedText: '모든 패키지에서 모든 기능을 쓸 수 있습니다. 등급별 제한이나 유료 잠금 기능은 없습니다.',
   features: [

@@ -515,7 +515,7 @@ export default async function HomeL10n({ locale, content: c }: { locale: L10nLoc
               <p className="text-slate-900 font-extrabold text-base leading-tight">{pricing.customTitle}</p>
               <p className="text-slate-500 text-xs mt-0.5">{pricing.customText}</p>
             </div>
-            <Link href={CLUSTERS.contact[locale]} className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black rounded-xl transition-all shadow shrink-0 whitespace-nowrap">
+            <Link href={`${CLUSTERS.enterprise[locale]}#quote`} className="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-black rounded-xl transition-all shadow shrink-0 whitespace-nowrap">
               {pricing.customButton}
             </Link>
           </div>

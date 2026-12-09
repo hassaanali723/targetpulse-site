@@ -32,7 +32,7 @@ const content: PricingContent = {
       Vous commencez avec <strong className="text-indigo-600 font-extrabold">1&nbsp;000 crédits d&apos;essai offerts</strong>, sans carte.
     </>
   ),
-  contactHref: '/fr/contact',
+  contactHref: '/fr/verification-email-entreprise#quote',
   includedTitle: 'Tout est compris dans chaque pack',
   includedText: 'Toutes les fonctions, dans tous les packs. Pas de paliers, pas de blocages.',
   features: [

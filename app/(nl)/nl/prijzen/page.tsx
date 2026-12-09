@@ -37,7 +37,7 @@ const content: PricingContent = {
       Je start met <strong className="text-indigo-600 font-extrabold">1.000 gratis testcredits</strong>, zonder creditcard.
     </>
   ),
-  contactHref: '/nl/contact',
+  contactHref: '/nl/e-mailverificatie-voor-bedrijven#quote',
   includedTitle: 'Alles zit in elk pakket',
   includedText: 'Alle functies, in elk pakket. Geen niveaus en geen afgeschermde functies.',
   features: [

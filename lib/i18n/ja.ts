@@ -76,6 +76,7 @@ export const footer = {
       { name: '連携', href: '/ja/integrations' },
       { name: 'メールアドレス検証API', href: '/ja/email-verification-api' },
       { name: '料金', href: '/ja/pricing' },
+      { name: 'エンタープライズ', href: '/ja/enterprise' },
     ],
   },
   company: {

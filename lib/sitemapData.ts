@@ -337,6 +337,12 @@ for (const versus of CMP_L10N_PAIRS) {
     if (loc !== 'en') ALT_BRAND_L10N_SHIPPED[path] = '2026-11-28'
 }
 
+// The big-buyer pages (enterprise, CRM data cleansing) shipped in every language,
+// and the list cleaning and API pages gained new sections, on this date.
+for (const id of ['enterprise', 'useCaseCrmDataCleaning', 'listCleaning', 'verificationApi'] as const) {
+  for (const [loc, path] of Object.entries(CLUSTERS[id] as Cluster)) if (loc !== 'en') ALT_BRAND_L10N_SHIPPED[path] = '2026-12-10'
+}
+
 // The disposable email checker and providers directory shipped in all
 // languages on this date.
 const DISPOSABLE_PROVIDERS_SHIPPED = '2026-10-02'

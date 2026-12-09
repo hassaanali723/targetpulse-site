@@ -37,7 +37,7 @@ const content: PricingContent = {
       Anda mulai dengan <strong className="text-indigo-600 font-extrabold">1.000 kredit uji coba gratis</strong>, tanpa kartu kredit.
     </>
   ),
-  contactHref: '/id/kontak',
+  contactHref: '/id/verifikasi-email-enterprise#quote',
   includedTitle: 'Semua fitur ada di setiap paket',
   includedText: 'Semua fitur, di setiap paket. Tanpa tingkatan dan tanpa fitur yang dikunci.',
   features: [

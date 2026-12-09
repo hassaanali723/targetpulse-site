@@ -37,7 +37,7 @@ const content: PricingContent = {
       <strong className="text-indigo-600 font-extrabold">1.000 ücretsiz deneme kredisiyle</strong> başlarsınız, kart gerekmez.
     </>
   ),
-  contactHref: '/tr/iletisim',
+  contactHref: '/tr/kurumsal-mail-dogrulama#quote',
   includedTitle: 'Her pakette tüm özellikler dahil',
   includedText: 'Tüm özellikler, tüm paketlerde. Kademe yok, ücretli kilit yok.',
   features: [

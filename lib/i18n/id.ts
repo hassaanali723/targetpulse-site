@@ -75,6 +75,7 @@ export const footer = {
       { name: 'Integrasi', href: '/id/integrasi' },
       { name: 'API verifikasi email', href: '/id/api-verifikasi-email' },
       { name: 'Harga', href: '/id/harga' },
+      { name: 'Enterprise', href: '/id/verifikasi-email-enterprise' },
     ],
   },
   company: {

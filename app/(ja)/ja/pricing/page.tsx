@@ -37,7 +37,7 @@ const content: PricingContent = {
       }まずは<strong className="text-indigo-600 font-extrabold">1,000件分の無料トライアルクレジット</strong>から始められます。クレジットカードは不要です。
     </>
   ),
-  contactHref: '/ja/contact',
+  contactHref: '/ja/enterprise#quote',
   includedTitle: 'すべてのプランにすべての機能',
   includedText: 'どのプランでもすべての機能を使えます。プランの階層や機能の制限はありません。',
   features: [

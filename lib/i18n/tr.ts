@@ -80,6 +80,7 @@ export const footer = {
       { name: 'Entegrasyonlar', href: '/tr/entegrasyonlar' },
       { name: "E-posta doğrulama API'si", href: '/tr/email-dogrulama-api' },
       { name: 'Fiyatlar', href: '/tr/fiyatlar' },
+      { name: 'Kurumsal', href: '/tr/kurumsal-mail-dogrulama' },
     ],
   },
   company: {
