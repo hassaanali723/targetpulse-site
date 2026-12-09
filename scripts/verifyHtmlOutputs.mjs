@@ -2,6 +2,11 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const pages = [
+  { slug: 'verify-for/salesloft', h1Snippet: 'Salesloft email verification' },
+  { slug: 'verify-for/waalaxy', h1Snippet: 'Waalaxy email verification' },
+  { slug: 'verify-for/reply-io', h1Snippet: 'Reply.io email verification' },
+  { slug: 'verify-for/la-growth-machine', h1Snippet: 'La Growth Machine email verification' },
+  { slug: 'verify-for/outreach-io', h1Snippet: 'Outreach.io email verification' },
   { slug: 'b2b-leads', h1Snippet: 'B2B lead database' },
   { slug: 'b2b-leads/signalhire', h1Snippet: 'SignalHire email verification' },
   { slug: 'b2b-leads/skrapp', h1Snippet: 'Skrapp.io email verification' },
