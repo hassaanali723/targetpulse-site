@@ -3,6 +3,7 @@ import '../../globals.css'
 import DeferredAnalytics from '@/components/DeferredAnalytics'
 import { EmailOffRoot } from '@/components/EmailOff'
 import { jakarta, jetbrainsMono } from '@/lib/fontsPl'
+import AssetReload from '@/components/AssetReload'
 
 // Root layout for the Polish site, so that <html lang="pl">
 // is set on the server for every /pl/ page (the English layout in app/(en)
@@ -78,6 +79,7 @@ export default function PolishRootLayout({ children }: { children: React.ReactNo
   return (
     <html lang="pl" className={`scroll-smooth ${jakarta.variable} ${jetbrainsMono.variable}`}>
       <head>
+        <AssetReload />
         <meta name="theme-color" content="#4f46e5" />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://www.clarity.ms" />

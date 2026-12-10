@@ -6,6 +6,7 @@ import { EmailOffRoot } from '@/components/EmailOff'
 // in the hero verifier. Both are preloaded; the definitions live in lib/fonts
 // so the Italian root layout in app/(it) renders the same font CSS.
 import { jakarta, jetbrainsMono } from '@/lib/fonts'
+import AssetReload from '@/components/AssetReload'
 
 const baseUrl = 'https://giggal.ai'
 
@@ -216,6 +217,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`scroll-smooth ${jakarta.variable} ${jetbrainsMono.variable}`}>
       <head>
+        <AssetReload />
         <meta name="theme-color" content="#4f46e5" />
         {/* Warm up TCP/TLS to the third-party analytics origins so their
             scripts don't stall the main thread during the LCP window. */}

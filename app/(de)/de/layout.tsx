@@ -3,6 +3,7 @@ import '../../globals.css'
 import DeferredAnalytics from '@/components/DeferredAnalytics'
 import { EmailOffRoot } from '@/components/EmailOff'
 import { jakarta, jetbrainsMono } from '@/lib/fonts'
+import AssetReload from '@/components/AssetReload'
 
 // Root layout for the German site, so that <html lang="de">
 // is set on the server for every /de/ page (the English layout in app/(en)
@@ -77,6 +78,7 @@ export default function GermanRootLayout({ children }: { children: React.ReactNo
   return (
     <html lang="de" className={`scroll-smooth ${jakarta.variable} ${jetbrainsMono.variable}`}>
       <head>
+        <AssetReload />
         <meta name="theme-color" content="#4f46e5" />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://www.clarity.ms" />

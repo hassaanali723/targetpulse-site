@@ -3,6 +3,7 @@ import '../../globals.css'
 import DeferredAnalytics from '@/components/DeferredAnalytics'
 import { EmailOffRoot } from '@/components/EmailOff'
 import { jakarta, jetbrainsMono } from '@/lib/fontsPl'
+import AssetReload from '@/components/AssetReload'
 
 // Root layout for the Turkish site, so that <html lang="tr">
 // is set on the server for every /tr/ page (the English layout in app/(en)
@@ -79,6 +80,7 @@ export default function TurkishRootLayout({ children }: { children: React.ReactN
   return (
     <html lang="tr" className={`scroll-smooth ${jakarta.variable} ${jetbrainsMono.variable}`}>
       <head>
+        <AssetReload />
         <meta name="theme-color" content="#4f46e5" />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://www.clarity.ms" />
