@@ -51,6 +51,10 @@ export function coreEntries(): SitemapEntry[] {
     { path: '/use-cases/spam-suspension-resolution', lastModified: '2026-11-18', priority: '0.85' },
     { path: '/use-cases/email-list-scrubbing', lastModified: '2026-11-19', priority: '0.85' },
     { path: '/use-cases/prevent-fake-signups', lastModified: '2026-11-19', priority: '0.85' },
+    { path: '/email-types', lastModified: '2026-12-10', priority: '0.85' },
+    { path: '/email-types/no-reply-emails', lastModified: '2026-12-10', priority: '0.85' },
+    { path: '/email-types/ai-managed-mailboxes', lastModified: '2026-12-10', priority: '0.85' },
+    { path: '/email-types/email-abuse', lastModified: '2026-12-10', priority: '0.85' },
     { path: '/seg-email-verification', lastModified: '2026-08-02' },
     ...(MIMECAST_PAGE_LIVE
       ? [{ path: '/mimecast-email-verification', lastModified: '2026-08-02' }]
