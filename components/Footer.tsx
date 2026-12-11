@@ -68,6 +68,13 @@ const b2bLeadsLinks = [
   { name: 'AeroLeads verification', href: '/b2b-leads/aeroleads' },
 ]
 
+const emailTypesLinks = [
+  { name: 'Email types taxonomy', href: '/email-types' },
+  { name: 'No-reply emails', href: '/email-types/no-reply-emails' },
+  { name: 'AI-managed mailboxes', href: '/email-types/ai-managed-mailboxes' },
+  { name: 'Email abuse & FBL', href: '/email-types/email-abuse' },
+]
+
 const useCasesLinks = [
   { name: 'B2B Lead Enrichment', href: '/use-cases/b2b-lead-enrichment' },
   { name: 'Outreach Deliverability', href: '/use-cases/outreach-email-deliverability' },
@@ -356,6 +363,18 @@ export default function Footer() {
               <p className={headingClass}>B2B Leads</p>
               <ul className="space-y-2.5">
                 {b2bLeadsLinks.map((link) => (
+                  <li key={link.name}>
+                    <Link href={link.href} className={linkClass}>
+                      {link.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <p className={headingClass}>Email Types</p>
+              <ul className="space-y-2.5">
+                {emailTypesLinks.map((link) => (
                   <li key={link.name}>
                     <Link href={link.href} className={linkClass}>
                       {link.name}

@@ -57,6 +57,13 @@ const files = [
   'components/tools/BimiGenerator/BimiGeneratorTool.tsx',
   'components/tools/SpamWordChecker/SpamWordCheckerTool.tsx',
   'components/tools/EmailSignature/EmailSignatureTool.tsx',
+  'lib/emailTypesData.ts',
+  'components/email-types/MailboxRiskInspector.tsx',
+  'components/email-types/EmailTypeSpokePage.tsx',
+  'app/(en)/email-types/page.tsx',
+  'app/(en)/email-types/no-reply-emails/page.tsx',
+  'app/(en)/email-types/ai-managed-mailboxes/page.tsx',
+  'app/(en)/email-types/email-abuse/page.tsx',
 ]
 
 // Since plan 30 the English copy of these tools lives in strings modules next to

@@ -2,6 +2,10 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const pages = [
+  { slug: 'email-types', h1Snippet: 'Email address types' },
+  { slug: 'email-types/no-reply-emails', h1Snippet: 'No-reply email addresses:' },
+  { slug: 'email-types/ai-managed-mailboxes', h1Snippet: 'AI-managed mailboxes:' },
+  { slug: 'email-types/email-abuse', h1Snippet: 'Email abuse addresses:' },
   { slug: 'verify-for/salesloft', h1Snippet: 'Salesloft email verification' },
   { slug: 'verify-for/waalaxy', h1Snippet: 'Waalaxy email verification' },
   { slug: 'verify-for/reply-io', h1Snippet: 'Reply.io email verification' },

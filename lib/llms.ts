@@ -68,6 +68,7 @@ returns valid or invalid instead of a shrug.
 - [SEG verification](${SITE}/seg-email-verification): Proofpoint, Mimecast and Barracuda
 - [Enterprise](${SITE}/enterprise): high-volume email verification for agencies, data providers, SaaS platforms and sales teams, volume pricing and quote form
 - [Bulk email verifier](${SITE}/bulk-email-verifier): verify a CSV or Excel list of up to 50,000 addresses, a result on every row, catch-all resolved
+- [Email address taxonomy](${SITE}/email-types): mailbox classification guides covering noreply@ headers, AI-managed mailboxes (Apple Mail and Gmail Gemini), abuse@ RFC 2142 compliance, and ISP feedback loops
 - [Cold email sequencers](${SITE}/verify-for/salesloft): pre-import email verification and catch-all recovery guides for Salesloft, Waalaxy, Reply.io, La Growth Machine, Outreach.io, Smartlead, Woodpecker, Lemlist, and peer outbound tools
 - [B2B lead databases](${SITE}/b2b-leads): verify CSV exports from SignalHire, Skrapp.io, Evaboot, ContactOut, GetProspect, RocketReach, Wiza and AeroLeads at ${GIGGAL.claimedAccuracy.replace('Claims ', '')} accuracy with ${GIGGAL.freeTier}
 - [Email checker](${SITE}/email-checker): one address at a time, catch-all resolved, no account
