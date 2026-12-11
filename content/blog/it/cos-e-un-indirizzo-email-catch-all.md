@@ -27,7 +27,7 @@ Gli alias di reparto condivisi sono il caso più comune. Indirizzi come info@, l
 
 Il turnover del personale spinge nella stessa direzione. Quando qualcuno se ne va, la posta continua ad arrivare al vecchio indirizzo per mesi, e girarla a un responsabile o a una casella condivisa è più facile che rifiutarla. Fusioni e acquisizioni aggiungono altri casi, perché due aziende spesso consolidano più domini e preferiscono accettare tutto piuttosto che controllare ogni vecchio indirizzo.
 
-In pratica, la maggior parte dei domini catch-all è gestita da un piccolo team IT che ha deciso che accettare la posta era meno lavoro che mantenere una lista di destinatari validi.
+In pratica, la maggior parte dei domini catch-all è gestita da un piccolo team IT che ha deciso che accettare la posta era meno lavoro che mantenere una lista di destinatari validi. Le piccole aziende spesso attivano il catch-all quando configurano per la prima volta l'[email aziendale con il proprio dominio](https://jobbit.uk/it/blog/business-email-own-domain-2026) e poi dimenticano che è attivo.
 
 ## Indirizzo email catch-all e accept-all: la stessa configurazione
 

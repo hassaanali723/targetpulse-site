@@ -27,7 +27,7 @@ Los alias de departamento compartidos son el motivo habitual. Direcciones como i
 
 La rotación de personal empuja en la misma dirección. Cuando alguien se va, sigue llegando correo a su antigua dirección durante meses, y enviarlo a un responsable o a un buzón compartido es más fácil que rechazarlo. Las fusiones y adquisiciones suman, porque dos empresas suelen unificar varios dominios y prefieren aceptar todo antes que revisar cada dirección heredada.
 
-En la práctica, la mayoría de los dominios catch-all los gestiona un pequeño equipo de TI que decidió que aceptar correo daba menos trabajo que mantener una lista de destinatarios válidos.
+En la práctica, la mayoría de los dominios catch-all los gestiona un pequeño equipo de TI que decidió que aceptar correo daba menos trabajo que mantener una lista de destinatarios válidos. Las empresas pequeñas suelen activar el catch-all cuando configuran por primera vez el [correo profesional con su propio dominio](https://jobbit.uk/es/blog/business-email-own-domain-2026) y luego olvidan que sigue activo.
 
 ## Correo catch-all frente a accept-all: la misma configuración
 

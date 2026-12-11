@@ -27,7 +27,7 @@ Os aliases compartilhados de departamento são o motivo mais comum. Endereços c
 
 A rotatividade de pessoal empurra as empresas na mesma direção. Quando alguém sai, continuam chegando mensagens para o endereço antigo por meses, e encaminhá-las para um gestor ou uma caixa compartilhada é mais fácil do que recusá-las. Fusões e aquisições aumentam a pilha, porque duas empresas costumam unificar vários domínios e preferem aceitar tudo a revisar cada endereço herdado.
 
-Na prática, a maioria dos domínios catch-all é mantida por uma pequena equipe de TI que decidiu que aceitar e-mail dava menos trabalho do que manter uma lista de destinatários válidos.
+Na prática, a maioria dos domínios catch-all é mantida por uma pequena equipe de TI que decidiu que aceitar e-mail dava menos trabalho do que manter uma lista de destinatários válidos. Pequenas empresas costumam ativar o catch-all quando configuram pela primeira vez um [e-mail profissional com domínio próprio](https://jobbit.uk/pt/blog/business-email-own-domain-2026) e depois esquecem que ele continua ligado.
 
 ## E-mail catch-all e accept-all: a mesma configuração
 

@@ -84,6 +84,22 @@ function glossaryTermWritten(enSlug: string, locale: BlogLocale): boolean {
   return !!slug && fs.existsSync(path.join(dir, `${slug}.md`))
 }
 
+// External links are nofollow, except to sites we have a link swap with:
+// they give us a followed link, so theirs is followed too. Add a domain here
+// only for an agreed swap, and remove it if the deal ends.
+const FOLLOWED_PARTNER_DOMAINS = [
+  'jobbit.uk', // swap agreed 2026-12-11: their AI lead generation guide links us
+]
+
+function isFollowedPartner(href: string): boolean {
+  try {
+    const host = new URL(href).hostname.toLowerCase().replace(/^www\./, '')
+    return FOLLOWED_PARTNER_DOMAINS.some((d) => host === d || host.endsWith(`.${d}`))
+  } catch {
+    return false
+  }
+}
+
 // Inline formatting for a single text run: escape, then links, then bold.
 // In a localized post, internal links go to the same page in that language
 // when it exists; links that stay on an English page are marked hreflang="en".
@@ -93,7 +109,10 @@ function inline(text: string, locale: BlogLocale = 'en'): string {
   let out = escapeHtml(text)
   out = out.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_m, label: string, href: string) => {
     const external = /^https?:\/\//.test(href)
-    if (external) return `<a href="${href}" class="blog-link" target="_blank" rel="noopener noreferrer nofollow">${label}</a>`
+    if (external) {
+      const rel = isFollowedPartner(href) ? 'noopener noreferrer' : 'noopener noreferrer nofollow'
+      return `<a href="${href}" class="blog-link" target="_blank" rel="${rel}">${label}</a>`
+    }
     const term = /^\/glossary\/([a-z0-9-]+)\/?$/.exec(href.split(/[?#]/)[0])
     if (term && !glossaryTermWritten(term[1], locale)) return label
     const loc = localizeHref(href, locale)

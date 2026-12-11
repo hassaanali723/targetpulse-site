@@ -27,7 +27,7 @@ Les alias de service partagés sont la raison la plus courante. Des adresses com
 
 Le renouvellement du personnel pousse dans le même sens. Quand quelqu'un part, du courrier continue d'arriver à son ancienne adresse pendant des mois, et le diriger vers un responsable ou une boîte partagée est plus simple que de le refuser. Les fusions et acquisitions s'ajoutent, car deux entreprises regroupent souvent plusieurs domaines et préfèrent tout accepter plutôt que d'auditer chaque ancienne adresse.
 
-En pratique, la plupart des domaines catch-all sont gérés par une petite équipe informatique qui a jugé qu'accepter le courrier demandait moins de travail que de tenir une liste de destinataires valides.
+En pratique, la plupart des domaines catch-all sont gérés par une petite équipe informatique qui a jugé qu'accepter le courrier demandait moins de travail que de tenir une liste de destinataires valides. Les petites entreprises activent souvent le catch-all quand elles mettent en place pour la première fois une [adresse email professionnelle sur leur propre domaine](https://jobbit.uk/fr/blog/business-email-own-domain-2026), puis oublient qu'il est actif.
 
 ## Adresse email catch-all et accept-all : la même configuration
 

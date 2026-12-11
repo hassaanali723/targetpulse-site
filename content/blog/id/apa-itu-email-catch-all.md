@@ -28,7 +28,7 @@ Alias bersama untuk departemen adalah alasan yang paling umum. Alamat seperti in
 
 Pergantian karyawan juga mendorong perusahaan ke arah yang sama. Saat seseorang keluar, email untuk alamat lamanya tetap datang selama berbulan-bulan. Meneruskannya ke manajer atau kotak masuk bersama lebih mudah daripada menolaknya. Merger dan akuisisi menambah jumlahnya. Dua perusahaan sering menggabungkan beberapa domain, dan mereka lebih memilih menerima semua email daripada memeriksa setiap alamat lama.
 
-Dalam praktiknya, sebagian besar domain catch-all dikelola oleh tim IT kecil. Tim itu memutuskan bahwa menerima semua email lebih mudah daripada merawat daftar penerima yang valid.
+Dalam praktiknya, sebagian besar domain catch-all dikelola oleh tim IT kecil. Tim itu memutuskan bahwa menerima semua email lebih mudah daripada merawat daftar penerima yang valid. Bisnis kecil sering menyalakan catch-all saat pertama kali menyiapkan [email bisnis dengan domain sendiri](https://jobbit.uk/id/blog/business-email-own-domain-2026), lalu lupa bahwa fitur itu masih aktif.
 
 ## Alamat email catch-all vs accept-all: setelan yang sama
 
