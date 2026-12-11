@@ -28,7 +28,7 @@ Gedeelde afdelingsadressen zijn de meest voorkomende reden. Adressen zoals info@
 
 Personeelsverloop duwt bedrijven dezelfde kant op. Als iemand vertrekt, blijft er maandenlang mail binnenkomen op het oude adres. Die mail doorsturen naar een manager of een gedeelde inbox is makkelijker dan hem weigeren. Fusies en overnames maken de stapel groter. Twee bedrijven voegen vaak meerdere domeinen samen en accepteren liever alles dan elk oud adres te controleren.
 
-In de praktijk worden de meeste catch-all-domeinen beheerd door een klein IT-team. Dat team besloot dat mail accepteren minder werk is dan een lijst met geldige ontvangers bijhouden.
+In de praktijk worden de meeste catch-all-domeinen beheerd door een klein IT-team. Dat team besloot dat mail accepteren minder werk is dan een lijst met geldige ontvangers bijhouden. Kleine bedrijven zetten catch-all vaak aan wanneer ze voor het eerst [zakelijke e-mail op hun eigen domein](https://jobbit.uk/en/blog/business-email-own-domain-2026) instellen, en vergeten daarna dat het aanstaat.
 
 ## Catch-all e-mailadres vs accept-all: dezelfde instelling
 

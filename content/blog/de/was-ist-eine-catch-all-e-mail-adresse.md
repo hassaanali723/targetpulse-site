@@ -27,7 +27,7 @@ Gemeinsame Abteilungsaliase sind der häufigste Grund. Adressen wie info@, karri
 
 Personalwechsel drängt Firmen in dieselbe Richtung. Wenn jemand geht, kommt noch monatelang Post an die alte Adresse, und sie an eine Führungskraft oder ein gemeinsames Postfach zu leiten ist einfacher, als sie abzulehnen. Fusionen und Übernahmen kommen hinzu, denn zwei Firmen legen oft mehrere Domains zusammen und nehmen lieber alles an, als jede Altadresse zu prüfen.
 
-In der Praxis werden die meisten Catch-all-Domains von einem kleinen IT-Team betrieben, das entschieden hat, dass Post anzunehmen weniger Arbeit ist, als eine Liste gültiger Empfänger zu pflegen.
+In der Praxis werden die meisten Catch-all-Domains von einem kleinen IT-Team betrieben, das entschieden hat, dass Post anzunehmen weniger Arbeit ist, als eine Liste gültiger Empfänger zu pflegen. Kleine Firmen schalten Catch-all oft ein, wenn sie zum ersten Mal [geschäftliche E-Mail mit eigener Domain](https://jobbit.uk/de/blog/business-email-own-domain-2026) einrichten, und vergessen dann, dass es aktiv ist.
 
 ## Catch-all-E-Mail-Adresse und Accept-all: dieselbe Einrichtung
 

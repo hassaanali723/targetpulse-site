@@ -27,7 +27,7 @@ Shared department aliases are the common one. Addresses like info@, careers@ and
 
 Staff turnover pushes companies the same way. When someone leaves, mail keeps arriving for their old address for months, and routing it to a manager or a shared inbox is easier than refusing it. Mergers and acquisitions add to the pile, because two companies often consolidate several domains and would rather accept everything than audit every legacy address.
 
-In practice, most catch-all domains are run by a small IT team that decided accepting mail was less work than maintaining a list of valid recipients.
+In practice, most catch-all domains are run by a small IT team that decided accepting mail was less work than maintaining a list of valid recipients. Small firms often switch catch-all on when they first set up [business email on their own domain](https://jobbit.uk/en/blog/business-email-own-domain-2026), and then forget it is there.
 
 ## Catch-all email address vs accept-all: the same setup
 

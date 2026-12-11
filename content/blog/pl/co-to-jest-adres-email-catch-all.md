@@ -28,7 +28,7 @@ Najczęstszym powodem są wspólne aliasy działów. Adresy takie jak info@, car
 
 W tę samą stronę popycha firmy rotacja pracowników. Gdy ktoś odchodzi, poczta na jego stary adres przychodzi jeszcze miesiącami. Przekierowanie jej do przełożonego albo do wspólnej skrzynki jest prostsze niż jej odrzucanie. Fuzje i przejęcia dokładają kolejne powody, bo dwie firmy często łączą kilka domen i wolą przyjmować wszystko, niż sprawdzać każdy stary adres.
 
-W praktyce większością domen catch-all zarządza mały dział IT, który uznał, że przyjmowanie poczty to mniej pracy niż utrzymywanie listy prawidłowych odbiorców.
+W praktyce większością domen catch-all zarządza mały dział IT, który uznał, że przyjmowanie poczty to mniej pracy niż utrzymywanie listy prawidłowych odbiorców. Małe firmy często włączają catch-all, gdy po raz pierwszy konfigurują [firmową pocztę we własnej domenie](https://jobbit.uk/pl/blog/business-email-own-domain-2026), a potem zapominają, że jest włączony.
 
 ## Adres email catch-all a accept-all: to samo ustawienie
 

@@ -29,7 +29,7 @@ En yaygın neden ortak departman takma adlarıdır. Örneğin info@, careers@ ve
 
 Personel değişimi de şirketleri aynı yöne iter. Biri işten ayrıldığında eski adresine aylarca e-posta gelmeye devam eder. Bu e-postaları bir yöneticiye veya ortak bir gelen kutusuna yönlendirmek, reddetmekten daha kolaydır. Birleşmeler ve satın almalar da buna eklenir. Çünkü iki şirket çoğu zaman birkaç alan adını birleştirir ve eski adreslerin hepsini tek tek denetlemek yerine her şeyi kabul etmeyi tercih eder.
 
-Uygulamada catch-all alan adlarının çoğunu küçük bir BT ekibi yönetir. Bu ekip, e-postayı kabul etmenin geçerli alıcıların listesini tutmaktan daha az iş olduğuna karar vermiştir.
+Uygulamada catch-all alan adlarının çoğunu küçük bir BT ekibi yönetir. Bu ekip, e-postayı kabul etmenin geçerli alıcıların listesini tutmaktan daha az iş olduğuna karar vermiştir. Küçük firmalar, [kendi alan adlarında kurumsal e-posta](https://jobbit.uk/tr/blog/business-email-own-domain-2026) kurarken catch-all özelliğini çoğu zaman açar ve sonra açık kaldığını unutur.
 
 ## Catch-all e-posta adresi ve accept-all: aynı yapılandırma
 
