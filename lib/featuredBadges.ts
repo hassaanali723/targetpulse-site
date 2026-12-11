@@ -5,7 +5,8 @@
 // links to giggal.ai and we link back. They are the agreed exception to the rule that outbound links on giggal.ai are
 // nofollow, so do not add nofollow to them.
 // Source: "Giggal x Puremail DR increase" sheet, "Giggal Backlinks" tab, the 39 orange rows (8 Dec 2026), plus 19 new
-// orange rows (rows 31-64, 8 Dec 2026). ListYourProject and AI Tools Directory issued a plain text link, kept as issued.
+// orange rows (rows 31-64, 8 Dec 2026), plus 28 new orange rows
+// (rows 69-238, 11 Dec 2026). ListYourProject and AI Tools Directory issued a plain text link, kept as issued.
 export const FEATURED_BADGES: string[] = [
   // aijustbetter.com (sheet row 5)
   `<a href="https://aijustbetter.com/item/giggal.ai" target="_blank" rel="noopener" title="Giggal.ai: Detailed review, analysis and comparison on AI Just Better">
@@ -205,4 +206,142 @@ export const FEATURED_BADGES: string[] = [
   `<a href="https://tooldisk.com" target="_blank"><img src="https://tooldisk.com/badge/badge_transparent.svg" alt="Featured on ToolDisk.com" width="200" height="54" /></a>`,
   // alterbase.co (sheet row 64)
   `<a href="https://alterbase.co/tool/giggal" title="Listed on AlterBase"><img src="https://alterbase.co/badge/alterbase-v1-light.svg" alt="Listed on AlterBase" width="200" height="50"></a>`,
+  // productlaunchify.com (sheet row 69)
+  `<a 
+  href="https://www.productlaunchify.com/projects/giggal"
+  target="_blank"
+  rel="noopener noreferrer"
+  title="Featured on Product Launchify"
+  aria-label="Featured on Product Launchify"
+>
+  <img
+    src="https://www.productlaunchify.com/images/badges/powered-by-light.svg"
+    alt="Featured on Product Launchify"
+    width="231"
+    height="55"
+  />
+</a>`,
+  // peerpush.net (sheet row 83)
+  `<a href="https://peerpush.com/p/giggalai"
+  target="_blank"
+  rel="noopener"
+>
+  <img
+    src="https://peerpush.com/p/giggalai/badge.png"
+    alt="Giggal.ai on PeerPush"
+    width="230"
+    height="65"
+    loading="lazy"
+    style="width: 230px; height: auto;"
+  />
+</a>`,
+  // aitooldiscovery.com (sheet row 101)
+  `<a href="https://aitooldiscovery.com" target="_blank">
+  <img src="https://aitooldiscovery.com/badges/featured-1.svg"
+       alt="Featured on AI Tool Discovery"
+       width="200"
+       height="54">
+</a>`,
+  // indishmarketer.com (sheet row 102)
+  `<a href="https://www.indishmarketer.com/tools/marketing-automation/giggal-ai" target="_blank" rel="noopener">
+  <img src="https://www.indishmarketer.com/api/directory/badge?theme=light"
+       alt="Giggal.ai is featured on Indish Marketer" width="200" height="56" />
+</a>`,
+  // softwarecomoservicio.com (sheet row 105)
+  `<a href="https://softwarecomoservicio.com">
+  <img
+    src="https://softwarecomoservicio.com/badge/badge-dark.svg"
+    alt="Featured on Software Como Servicio"
+    width="178"
+    height="40"
+  />
+</a>`,
+  // microsaasdirectory.com (sheet row 150)
+  `<a href="https://microsaasdirectory.com" target="_blank" rel="noopener">
+  <img src="https://microsaasdirectory.com/badge-dark.svg" alt="Featured on MicroSaaS Directory" height="44">
+</a>`,
+  // shipnlaunch.com (sheet row 152)
+  `<a href="https://www.shipnlaunch.com/" target="_blank" rel="noopener noreferrer">
+  <img src="https://www.shipnlaunch.com/badges/featured-light.svg" alt="Featured on ShipNLaunch" width="240" height="56" />
+</a>`,
+  // codetrendy.com (sheet row 153)
+  `<a href="https://codetrendy.com/?utm_source=giggal.ai&utm_medium=badge" target="_blank" rel="nofollow noopener noreferrer">
+  <img src="https://codetrendy.com/api/badge?style=classic" alt="Visit Email Verification Service &amp; Bulk Email Verifier" height="54" />
+</a>`,
+  // launchumo.com (sheet row 155)
+  `<a href="https://launchumo.com" target="_blank" rel="noopener noreferrer" >
+  <img
+    src="https://launchumo.com/images/badge.webp"
+    alt="Listed on Launchumo, an AI SaaS directory for indie makers"
+    width="240"
+    height="60"
+  />
+</a>`,
+  // launchfinds.com (sheet row 156)
+  `<a href="https://launchfinds.com/projects/giggal-ai?utm_source=badge" target="_blank" rel="noopener noreferrer">
+  <img src="https://launchfinds.com/launchfinds/images/badges/featured-on-light.svg" alt="Featured on Launch Finds" style="height:44px;width:auto"/>
+</a>`,
+  // sameproduct.com (sheet row 219)
+  `<a href="https://sameproduct.com" target="_blank" rel="noopener noreferrer"> 
+    <img src="https://sameproduct.com/badages-awards.svg"
+    alt="Featured on Same Product" style="height: 54px; width: auto;"/>
+</a>`,
+  // newtools.site (sheet row 220)
+  `<a href="https://newtools.site/item/giggalai" target="_blank" rel="noopener noreferrer">
+  <img src="https://newtools.site/badges/newtool-light.png" alt="Featured on NewTools.site" height="54px" width="auto" />
+</a>`,
+  // fastd.top (sheet row 221)
+  `<a href="https://fastd.top/?utm_source=badge" target="_blank" rel="noopener"><img src="https://fastd.top/brand/fastd/badge-light.svg" alt="Featured on FastD" width="172" height="40" /></a>`,
+  // supalaun.ch (sheet row 222)
+  `<a href="https://supalaun.ch/projects/giggal-ai?utm_source=badge" target="_blank" rel="noopener noreferrer">
+  <img src="https://supalaun.ch/supalaunch/images/badges/featured-on-light.svg" alt="Featured on Supa Launch" style="height:44px;width:auto"/>
+</a>`,
+  // launchbison.com (sheet row 223)
+  `<a href="https://launchbison.com" target="_blank" rel="noopener">
+  <img src="https://launchbison.com/badge-light.png" alt="Featured on Launchbison" width="198" height="62" />
+</a>`,
+  // makerpocket.com (sheet row 224)
+  `<a href="https://makerpocket.com/projects/giggal-ai?utm_source=badge" target="_blank" rel="noopener noreferrer">
+  <img src="https://makerpocket.com/makerpocket/images/badges/featured-on-light.svg" alt="Featured on Maker Pocket" style="height:44px;width:auto"/>
+</a>`,
+  // startupfinds.com (sheet row 225)
+  `<a href="https://startupfinds.com/projects/giggal-ai?utm_source=badge" target="_blank" rel="noopener noreferrer">
+  <img src="https://startupfinds.com/startupfinds/images/badges/featured-on-light.svg" alt="Featured on Startup Finds" style="height:44px;width:auto"/>
+</a>`,
+  // toolcurio.com (sheet row 226)
+  `<a href="https://toolcurio.com" target="_blank" rel="dofollow"><img src="https://toolcurio.com/badge-light.png" alt="Featured on Toolcurio" width="200" height="54" /></a>`,
+  // xlayers.dev (sheet row 227)
+  `<a href="https://xlayers.dev/?utm_source=badge" target="_blank" rel="noopener"><img src="https://xlayers.dev/brand/xlayers/badge-light.svg" alt="Featured on Xlayers" width="172" height="40" /></a>`,
+  // smolfind.com (sheet row 228)
+  `<a href="https://smolfind.com/projects/giggal-ai?utm_source=badge" target="_blank" rel="noopener noreferrer">
+  <img src="https://smolfind.com/smolfind/images/badges/featured-on-light.svg" alt="Featured on Smol Find" style="height:44px;width:auto"/>
+</a>`,
+  // buildfinds.com (sheet row 229)
+  `<a href="https://buildfinds.com/projects/giggal-ai?utm_source=badge" target="_blank" rel="noopener noreferrer">
+  <img src="https://buildfinds.com/buildfinds/images/badges/featured-on-light.svg" alt="Featured on Build Finds" style="height:44px;width:auto"/>
+</a>`,
+  // launchfeeds.com (sheet row 230)
+  `<a href="https://launchfeeds.com/projects/giggal-ai?utm_source=badge" target="_blank" rel="noopener noreferrer">
+  <img src="https://launchfeeds.com/launchfeeds/images/badges/featured-on-light.svg" alt="Featured on Launch Feeds" style="height:44px;width:auto"/>
+</a>`,
+  // launchranking.com (sheet row 231)
+  `<a href="https://launchranking.com/projects/giggal-ai?utm_source=badge" target="_blank" rel="noopener noreferrer">
+  <img src="https://launchranking.com/launchranking/images/badges/featured-on-light.svg" alt="Featured on Launch Ranking" style="height:44px;width:auto"/>
+</a>`,
+  // shiplaun.ch (sheet row 232)
+  `<a href="https://shiplaun.ch/projects/giggal-ai?utm_source=badge" target="_blank" rel="noopener noreferrer">
+  <img src="https://shiplaun.ch/shiplaunch/images/badges/featured-on-light.svg" alt="Featured on Ship Launch" style="height:44px;width:auto"/>
+</a>`,
+  // tooldirs.com (sheet row 234)
+  `<a href="https://tooldirs.com" target="_blank"><img src="https://tooldirs.com/badge/badge_dark.svg" alt="Featured on ToolDirs" width="200" height="54" /></a>`,
+  // aiextension.ai (sheet row 235)
+  `<a href="https://aiextension.ai/unknown-product-giggalai" target="_blank" rel="noopener">
+  <img src="https://aiextension.ai/badges/aiextension-light.svg" alt="Featured on AIExtension.ai" width="200" height="54" />
+</a>`,
+  // altern.ai (sheet row 237)
+  `<a href="https://altern.ai/ai/giggal" target="_blank" rel="noopener"><img src="https://data.altern.ai/alternbadge.png" alt="Featured on Altern" width="200" height="43"></a>`,
+  // mossai.org (sheet row 238)
+  `<a href="https://mossai.org" title="Featured on MossAI">
+  <img src="https://mossai.org/badge/featured.svg" alt="Featured on MossAI" width="140" height="54" loading="lazy" />
+</a>`,
 ]
