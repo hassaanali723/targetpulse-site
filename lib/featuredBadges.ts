@@ -6,7 +6,7 @@
 // nofollow, so do not add nofollow to them.
 // Source: "Giggal x Puremail DR increase" sheet, "Giggal Backlinks" tab, the 39 orange rows (8 Dec 2026), plus 19 new
 // orange rows (rows 31-64, 8 Dec 2026), plus 28 new orange rows
-// (rows 69-238, 11 Dec 2026). ListYourProject and AI Tools Directory issued a plain text link, kept as issued.
+// (rows 69-238, 11 Dec 2026), plus 23 new orange rows (rows 127-218, 14 Dec 2026). ListYourProject and AI Tools Directory issued a plain text link, kept as issued.
 export const FEATURED_BADGES: string[] = [
   // aijustbetter.com (sheet row 5)
   `<a href="https://aijustbetter.com/item/giggal.ai" target="_blank" rel="noopener" title="Giggal.ai: Detailed review, analysis and comparison on AI Just Better">
@@ -343,5 +343,85 @@ export const FEATURED_BADGES: string[] = [
   // mossai.org (sheet row 238)
   `<a href="https://mossai.org" title="Featured on MossAI">
   <img src="https://mossai.org/badge/featured.svg" alt="Featured on MossAI" width="140" height="54" loading="lazy" />
+</a>`,
+  // toolfame.com (sheet row 127)
+  `<a href="https://toolfame.com/" target="_blank" rel="noopener noreferrer">
+<img src="https://toolfame.com/badge-light.svg" alt="Featured on toolfame.com" style="height: 54px; width: auto;" />
+</a>`,
+  // dofollow.tools (sheet row 128)
+  `<a href="https://dofollow.tools" target="_blank"><img src="https://dofollow.tools/badge/badge_light.svg" alt="Featured on Dofollow.Tools" width="200" height="54" /></a>`,
+  // scrolllaunch.com (sheet row 129)
+  `<a href="https://www.scrolllaunch.com/products/giggal-ai?ref=badge" target="_blank" rel="noopener">
+  <img src="https://www.scrolllaunch.com/api/badge/giggal-ai" alt="Featured on ScrollLaunch" width="220" height="48" loading="lazy" />
+</a>`,
+  // mcpshelf.co (sheet row 151)
+  `<a href="https://mcpshelf.co" title="On the shelf at MCP Shelf"><img src="https://mcpshelf.co/badge/on-the-shelf-light.svg" alt="On the shelf at MCP Shelf" width="220" height="54"></a>`,
+  // newtool.site (sheet row 158)
+  `<a href="https://newtool.site/item/giggalai?utm_source=giggal.ai" target="_blank" rel="noopener">
+  <img src="https://newtool.site/badges/newtool-light.svg" alt="Featured on NewTool.site" height = "54px" width = "auto" />
+</a>`,
+  // saasbadge.com (sheet row 159)
+  `<a href="https://saasbadge.com/products/giggal"><img src="https://saasbadge.com/assets/images/badge.png" alt="Listed on SaaS Badge" height="54"></a>`,
+  // sohamlaunches.com (sheet row 161)
+  `<a href="https://sohamlaunches.com" target="_blank" rel="noopener"><img src="https://sohamlaunches.com/badge.svg?theme=light" alt="Launched on SohamLaunches" width="250" height="54" /></a>`,
+  // saashub.com (sheet row 163)
+  `<a href='https://www.saashub.com/giggal-ai?utm_source=badge&utm_campaign=badge&utm_content=giggal-ai&badge_variant=color&badge_kind=approved' target='_blank'><img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="Giggal.ai badge" style="max-width: 150px;"/></a>`,
+  // toolrain.com (sheet row 164)
+  `<a href="https://toolrain.com/item/giggal" target="_blank" rel="noopener noreferrer">
+  <img src="https://toolrain.com/badges/badge-listed-light.svg" alt="Listed on ToolRain" style="height: 60px; width: auto;" />
+</a>`,
+  // sumodir.com (sheet row 165)
+  `<a href="https://sumodir.com" target="_blank" rel="dofollow"><img src="https://sumodir.com/badge.png" alt="Featured on SumoDir" width="200" height="54" /></a>`,
+  // publishyoursaas.com (sheet row 166)
+  `<a href="https://publishyoursaas.com/listing/giggal-ai" target="_blank" rel="noopener" data-publishyoursaas-badge="giggal-ai">
+  <img src="https://publishyoursaas.com/publishyoursaas-badge.svg" alt="Giggal.ai is listed on publishyoursaas" width="240" height="60">
+</a>`,
+  // bestsky.tools (sheet row 204)
+  `<a href="https://bestsky.tools?utm_source=badge" target="_blank"><img src="https://assets.bestsky.tools/badges/featured-light.svg" alt="Featured on BestskyTools" width="150" /></a>`,
+  // aifinder.site (sheet row 205)
+  `<a href="https://aifinder.site" target="_blank" rel="noopener noreferrer">
+  <img src="https://aifinder.site/light-badge.png" alt="Discover more AI tools at aifinder.site" style="width: 200px; height: auto;">
+</a>`,
+  // collectai.tools (sheet row 206)
+  `<a href="https://collectai.tools" target="_blank"><img src="https://collectai.tools/badge.svg" alt="Listed on CollectAI" width="220" height="56" /></a>`,
+  // direct2app.com (sheet row 207)
+  `<a href="https://www.direct2app.com" target="_blank" rel="noopener">
+  <img src="https://www.direct2app.com/featured-light.svg" alt="Featured On Direct2App" style="height: 54px; width: auto;" />
+</a>`,
+  // webspot.app (sheet row 208)
+  `<a href="https://webspot.app" target="_blank" rel="noopener noreferrer">
+  <img src="https://webspot.app/featured-light.svg" alt="Featured on Webspot" style="height: 54px; width: auto;" />
+</a>`,
+  // soproduct.com (sheet row 209)
+  `<a href="https://soproduct.com" target="_blank" rel="noopener noreferrer"> 
+    <img src="https://soproduct.com/badages-awards.svg"
+    alt="Featured on So Product" style="height: 54px; width: auto;"/>
+</a>`,
+  // smollist.com (sheet row 210)
+  `<a href="https://smollist.com/projects/giggal-ai?utm_source=badge" target="_blank" rel="noopener noreferrer">
+  <img src="https://smollist.com/smollist/images/badges/featured-on-light.svg" alt="Featured on Smol List" style="height:44px;width:auto"/>
+</a>`,
+  // startuptostartup.com (sheet row 214)
+  `<a href="https://startuptostartup.com" target="_blank" rel="noopener noreferrer"> 
+    <img src="https://startuptostartup.com/badages-awards.svg"
+    alt="Featured on Startup To Startup" style="height: 54px; width: auto;"/>
+</a>`,
+  // producthot.com (sheet row 215)
+  `<a href="https://producthot.com" target="_blank" rel="noopener noreferrer"> 
+    <img src="https://producthot.com/badages-awards.svg"
+    alt="Featured on Product Hot" style="height: 54px; width: auto;"/>
+</a>`,
+  // findtop.tools (sheet row 216)
+  `<a href="https://findtop.tools/projects/giggal-ai-9195?utm_source=badge" target="_blank" rel="noopener noreferrer">
+  <img src="https://findtop.tools/findtoptools/images/badges/featured-on-light.svg" alt="Featured on Find Top Tools" style="height:44px;width:auto"/>
+</a>`,
+  // productwill.com (sheet row 217)
+  `<a href="https://productwill.com" target="_blank" rel="noopener noreferrer"> 
+    <img src="https://productwill.com/badages-awards.svg"
+    alt="Featured on Product Will" style="height: 54px; width: auto;"/>
+</a>`,
+  // listpitch.com (sheet row 218)
+  `<a href="https://listpitch.com" target="_blank" rel="noopener">
+  <img src="https://listpitch.com/badge.svg" alt="Listed on listpitch.com" />
 </a>`,
 ]
