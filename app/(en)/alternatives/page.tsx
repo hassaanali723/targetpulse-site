@@ -16,6 +16,7 @@ import {
   fmtCredits,
   type PricingTier,
 } from '@/lib/competitorPricing'
+import { ALT_WAVE2_LIST } from '@/lib/altWave2Data'
 import { Check, X, ArrowRight } from 'lucide-react'
 
 // Tool count is derived, not typed, so the headline never goes stale when a
@@ -572,6 +573,32 @@ export default function AlternativesHubPage() {
             Bounceless, at varying depth and price. Giggal.ai resolves it at a flat 1 credit and also
             verifies behind 15 named secure email gateways.
           </p>
+        </div>
+      </section>
+
+      {/* ── WAVE 2 ALTERNATIVE GUIDES ────────────────────────── */}
+      <section className="cv-section max-w-6xl mx-auto px-6 pt-12 pb-20 border-t border-slate-200 space-y-6">
+        <div className="space-y-2">
+          <h2 className={sectionTitle}>More B2B verifier and data platform alternatives</h2>
+          <p className={proseP}>
+            Detailed pricing, credit expiration, and catch-all comparisons for five additional verification and B2B contact platforms.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          {ALT_WAVE2_LIST.map((item) => (
+            <Link
+              key={item.slug}
+              href={`/${item.slug}-alternative`}
+              className="rounded-2xl border border-slate-200 bg-white p-5 hover:border-indigo-300 transition-colors space-y-2 group"
+            >
+              <span className="block text-sm font-extrabold text-slate-900 group-hover:text-indigo-700 transition-colors">
+                {item.name} alternative →
+              </span>
+              <span className="block text-xs text-slate-600 font-medium leading-relaxed">
+                {item.blufCards[0].note}
+              </span>
+            </Link>
+          ))}
         </div>
       </section>
 

@@ -134,6 +134,11 @@ const ALT_DATES: Record<string, string> = {
   anymailfinder: '2026-11-27',
   no2bounce: '2026-11-27',
   instantly: '2026-08-21',
+  prospeo: '2026-12-16',
+  verifalia: '2026-12-16',
+  captainverify: '2026-12-16',
+  cognism: '2026-12-16',
+  emailhippo: '2026-12-16',
 }
 
 export function alternativesEntries(): SitemapEntry[] {

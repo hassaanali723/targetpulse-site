@@ -2,6 +2,11 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const pages = [
+  { slug: 'prospeo-alternative', h1Snippet: 'Prospeo alternative' },
+  { slug: 'verifalia-alternative', h1Snippet: 'Verifalia alternative' },
+  { slug: 'captainverify-alternative', h1Snippet: 'Captain Verify alternative' },
+  { slug: 'cognism-alternative', h1Snippet: 'Cognism alternative' },
+  { slug: 'emailhippo-alternative', h1Snippet: 'EmailHippo alternative' },
   { slug: 'email-types', h1Snippet: 'Email address types' },
   { slug: 'email-types/no-reply-emails', h1Snippet: 'No-reply email addresses:' },
   { slug: 'email-types/ai-managed-mailboxes', h1Snippet: 'AI-managed mailboxes:' },

@@ -64,6 +64,14 @@ const files = [
   'app/(en)/email-types/no-reply-emails/page.tsx',
   'app/(en)/email-types/ai-managed-mailboxes/page.tsx',
   'app/(en)/email-types/email-abuse/page.tsx',
+  'lib/altWave2Data.ts',
+  'components/alternatives/AltWave2SavingsCalculator.tsx',
+  'components/alternatives/AltWave2Page.tsx',
+  'app/(en)/prospeo-alternative/page.tsx',
+  'app/(en)/verifalia-alternative/page.tsx',
+  'app/(en)/captainverify-alternative/page.tsx',
+  'app/(en)/cognism-alternative/page.tsx',
+  'app/(en)/emailhippo-alternative/page.tsx',
 ]
 
 // Since plan 30 the English copy of these tools lives in strings modules next to
