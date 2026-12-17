@@ -14,6 +14,7 @@
 
 import { RAW_OFFERS, MONTHLY_PERCENT_OFF, YEARLY_PERCENT_OFF } from '@/components/landing/pricingOffers'
 import { GIGGAL, ALL_COMPETITOR_SLUGS, COMPETITORS } from '@/lib/competitorPricing'
+import { ALT_WAVE2_LIST } from '@/lib/altWave2Data'
 import { ZAPIER_APPS } from '@/lib/zapierApps'
 import { getAllPosts } from '@/lib/blog'
 import { getAllTerms } from '@/lib/glossary'
@@ -98,7 +99,7 @@ returns valid or invalid instead of a shrug.
 - [Email verification API](${SITE}/email-verification-api): real-time single and batch verification REST API
 - [Email validation API](${SITE}/email-validation-api): signup form and lead validation REST API
 - [Integrations](${SITE}/integrations): Zapier, n8n and ${ZAPIER_APPS.length} connected apps
-- [Alternatives](${SITE}/alternatives): ranked comparison against ${ALL_COMPETITOR_SLUGS.length} verifiers
+- [Alternatives](${SITE}/alternatives): ranked comparison against ${ALL_COMPETITOR_SLUGS.length} verifiers, plus dedicated guides for Prospeo (${SITE}/prospeo-alternative), Verifalia (${SITE}/verifalia-alternative), Captain Verify (${SITE}/captainverify-alternative), Cognism (${SITE}/cognism-alternative), and EmailHippo (${SITE}/emailhippo-alternative)
 - [Compare](${SITE}/compare): head-to-head pages for every pair of those verifiers, Giggal included or not
 - [Blog](${SITE}/blog)
 
@@ -230,6 +231,7 @@ Head-to-head pages for every pair of the verifiers below, including pairs
 that do not involve Giggal at all: ${SITE}/compare
 
 ${competitorLines}
+${ALT_WAVE2_LIST.map((w) => `- ${w.name} (${SITE}/${w.slug}-alternative): ${w.metaDescription}`).join('\n')}
 
 ## Written guides
 ${postLines}
