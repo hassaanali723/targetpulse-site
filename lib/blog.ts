@@ -89,6 +89,7 @@ function glossaryTermWritten(enSlug: string, locale: BlogLocale): boolean {
 // only for an agreed swap, and remove it if the deal ends.
 const FOLLOWED_PARTNER_DOMAINS = [
   'jobbit.uk', // swap agreed 2026-12-11: their AI lead generation guide links us
+  'pipecorn.com', // swap agreed 2026-12-17: links us; we link their phone enrichment comparison from the Lusha pricing post
 ]
 
 function isFollowedPartner(href: string): boolean {

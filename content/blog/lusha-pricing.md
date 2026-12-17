@@ -201,6 +201,10 @@ This table divides each entry price by its credits. It is our arithmetic, rounde
 
 These figures assume you use every credit. Unused credits that expire raise the real cost.
 
+## A Lusha alternative for phone numbers
+
+Lusha takes every contact from its own database, so when a number isn't there, you need a second tool. Waterfall enrichment tools work the other way. They ask several data providers in turn and stop at the first one that finds the number. Pipecorn is one of them. It checks more than 100 providers, routed by country, and charges only when it finds something. A mobile number costs 30 credits, about $0.49 at entry prices, and a miss costs nothing. Its free plan gives 150 credits a month without a card, and paid credits roll over. In a call test Hyperline ran on 290 contacts in the US, UK and France, Pipecorn found a phone number for 83% of them. For a side-by-side of the options, see this comparison of [phone number enrichment tools](https://pipecorn.com/blog/best-phone-number-enrichment-tools-for-cold-calling).
+
 ## Where email verification fits in a Lusha budget
 
 Lusha shows a confidence rating next to each email it reveals: high, medium or low. Its help center says medium means the email "follows a known pattern but hasn't been fully verified". It says low means verification is limited, and suggests using high confidence emails first. A separate help article names the ratings A+ and A, where A+ is the most likely to be delivered. Lusha also states that no B2B data provider has 100% coverage or accuracy.
