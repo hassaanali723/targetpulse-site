@@ -50,8 +50,9 @@ Checking for blacklist listings involves querying DNSBL servers to see if your s
 
 ### 1. Automated Multi-RBL Scanners
 
-Multi-RBL lookup services query dozens of public blacklists simultaneously within a few seconds. The most reliable free scanners include:
+Multi-RBL lookup services query dozens of public blacklists simultaneously within a few seconds. Reliable free scanners include:
 
+- **Giggal.ai [Email Domain & MX Blacklist Checker](/blacklist-checker)**: Scans your sending domain across Spamhaus DBL, SURBL, and URIBL alongside your resolved MX mail server IPs (or use the [IP Reputation Checker](/ip-reputation-checker) for a raw server IPv4 or IPv6).
 - **MXToolbox Blacklist Check**: Scans over 100 DNSBLs for your sending IP or domain name.
 - **DNSChecker Email Blacklist**: Fast simultaneous lookup across 50+ DNSBL and SURBL databases.
 - **MultiRBL (valli.org)**: A lightweight, developer-focused lookup engine that queries more than 200 blacklists.

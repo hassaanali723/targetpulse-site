@@ -52,7 +52,7 @@ Both words mean the same thing. Spamhaus now uses the word "blocklist". Many too
 ## How to check if you are on an email blacklist
 
 1. Find your sending IP address and domain. Your ESP or IT team can tell you.
-2. Enter them into a blacklist checker such as MXToolbox. It checks many lists at once.
+2. Run your sending domain through our [Blacklist Checker](/blacklist-checker) to scan Spamhaus DBL, SURBL, URIBL, and resolved MX server IPs, or enter a raw relay IP into our [IP Reputation Checker](/ip-reputation-checker).
 3. If a list shows you as listed, go to that list's own website. Confirm the listing and read the reason.
 4. Read your bounce messages. A block message often names the list, as in the Orbit example.
 
