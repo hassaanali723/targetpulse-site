@@ -127,7 +127,7 @@ export default function FreeEmailProvidersPage({ locale }: { locale: Locale }) {
       </section>
 
       {/* PureMail: business versions of Gmail and Outlook, right under the tool. English only for now. */}
-      {isEn && <PureMailCards />}
+      <PureMailCards locale={locale} />
 
       {/* COPY BELOW THE TOOL */}
       <section className="cv-section max-w-3xl mx-auto px-6 pt-12 pb-16 border-t border-slate-200 space-y-12">
