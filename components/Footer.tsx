@@ -109,6 +109,11 @@ const freeToolsLinks = [
   { name: 'BIMI generator', href: '/bimi-generator' },
   { name: 'Spam word checker', href: '/spam-word-checker' },
   { name: 'Email signature generator', href: '/email-signature-generator' },
+  { name: 'Email deliverability test', href: '/email-deliverability-test' },
+  { name: 'Blacklist checker', href: '/blacklist-checker' },
+  { name: 'BIMI checker', href: '/bimi-checker' },
+  { name: 'Reverse email lookup', href: '/reverse-email-lookup' },
+  { name: 'Duplicate email remover', href: '/duplicate-email-remover' },
 ]
 
 // The paid product only. The home page is the verification service, so its

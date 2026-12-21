@@ -72,6 +72,18 @@ const files = [
   'app/(en)/captainverify-alternative/page.tsx',
   'app/(en)/cognism-alternative/page.tsx',
   'app/(en)/emailhippo-alternative/page.tsx',
+  'lib/tools/wave2ToolPagesData.ts',
+  'components/tools/Wave2ToolPage.tsx',
+  'components/tools/EmailDeliverabilityTest/EmailDeliverabilityTestTool.tsx',
+  'components/tools/BlacklistChecker/BlacklistCheckerTool.tsx',
+  'components/tools/BimiChecker/BimiCheckerTool.tsx',
+  'components/tools/ReverseEmailLookup/ReverseEmailLookupTool.tsx',
+  'components/tools/DuplicateEmailRemover/DuplicateEmailRemoverTool.tsx',
+  'app/(en)/email-deliverability-test/page.tsx',
+  'app/(en)/blacklist-checker/page.tsx',
+  'app/(en)/bimi-checker/page.tsx',
+  'app/(en)/reverse-email-lookup/page.tsx',
+  'app/(en)/duplicate-email-remover/page.tsx',
 ]
 
 // Since plan 30 the English copy of these tools lives in strings modules next to

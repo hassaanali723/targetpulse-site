@@ -2,6 +2,11 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const pages = [
+  { slug: 'email-deliverability-test', h1Snippet: 'Email Deliverability Test' },
+  { slug: 'blacklist-checker', h1Snippet: 'Email Domain and MX Blacklist Checker' },
+  { slug: 'bimi-checker', h1Snippet: 'BIMI Record Checker and VMC Validator' },
+  { slug: 'reverse-email-lookup', h1Snippet: 'Free Reverse Email and Domain Owner Lookup' },
+  { slug: 'duplicate-email-remover', h1Snippet: 'Duplicate Email Remover and CSV List Cleaner' },
   { slug: 'prospeo-alternative', h1Snippet: 'Prospeo alternative' },
   { slug: 'verifalia-alternative', h1Snippet: 'Verifalia alternative' },
   { slug: 'captainverify-alternative', h1Snippet: 'Captain Verify alternative' },

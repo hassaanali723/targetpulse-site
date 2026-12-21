@@ -93,6 +93,11 @@ returns valid or invalid instead of a shrug.
 - [BIMI generator](${SITE}/bimi-generator): build BIMI DNS records and check SVG logos against Tiny PS requirements in the browser
 - [Spam word checker](${SITE}/spam-word-checker): find spam trigger words, formatting issues and broken merge tags in email copy
 - [Email signature generator](${SITE}/email-signature-generator): create and export clean email signatures for Gmail, Outlook and Apple Mail
+- [Email deliverability test](${SITE}/email-deliverability-test): live 5-layer MX, SPF, DMARC, DKIM, BIMI, and blacklist audit with a 100-point score
+- [Blacklist checker](${SITE}/blacklist-checker): scan domains across Spamhaus DBL, SURBL, URIBL, and resolved MX server IP blocklists
+- [BIMI checker](${SITE}/bimi-checker): verify live _bimi DNS TXT records, DMARC enforcement, SVG Tiny PS compliance, and VMC certificates
+- [Reverse email lookup](${SITE}/reverse-email-lookup): inspect mailbox type, MX host, RDAP WHOIS age, BIMI branding, and public Gravatar profiles
+- [Duplicate email remover](${SITE}/duplicate-email-remover): remove duplicate rows and collapse Gmail dot or +tag aliases offline in the browser
 - [Pricing](${SITE}/pricing): pay as you go, or save ${MONTHLY_PERCENT_OFF}% monthly or ${YEARLY_PERCENT_OFF}% yearly; credits never expire
 - [MCP server](${SITE}/mcp): verify emails from Claude, ChatGPT, Cursor and VS Code
 - [API docs](${SITE}/public/docs)
@@ -232,6 +237,13 @@ that do not involve Giggal at all: ${SITE}/compare
 
 ${competitorLines}
 ${ALT_WAVE2_LIST.map((w) => `- ${w.name} (${SITE}/${w.slug}-alternative): ${w.metaDescription}`).join('\n')}
+
+## Free diagnostic tools added recently
+- [Email deliverability test](${SITE}/email-deliverability-test): live 100-point audit of MX, SPF, DMARC, DKIM, BIMI, and domain/MX blacklists
+- [Blacklist checker](${SITE}/blacklist-checker): domain RHSBL (Spamhaus DBL, SURBL, URIBL) and resolved MX server IP DNSBL lookup
+- [BIMI checker](${SITE}/bimi-checker): live _bimi TXT lookup, DMARC quarantine/reject gate check, SVG Tiny PS audit, and VMC PEM check
+- [Reverse email lookup](${SITE}/reverse-email-lookup): public DNS, MX host, RDAP domain age, BIMI logo, mailbox status, and SHA-256 Gravatar check
+- [Duplicate email remover](${SITE}/duplicate-email-remover): browser-only deduplicator with CSV column retention and Gmail dot/+tag collapse
 
 ## Written guides
 ${postLines}
