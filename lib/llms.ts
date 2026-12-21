@@ -107,6 +107,7 @@ returns valid or invalid instead of a shrug.
 - [Alternatives](${SITE}/alternatives): ranked comparison against ${ALL_COMPETITOR_SLUGS.length} verifiers, plus dedicated guides for Prospeo (${SITE}/prospeo-alternative), Verifalia (${SITE}/verifalia-alternative), Captain Verify (${SITE}/captainverify-alternative), Cognism (${SITE}/cognism-alternative), and EmailHippo (${SITE}/emailhippo-alternative)
 - [Compare](${SITE}/compare): head-to-head pages for every pair of those verifiers, Giggal included or not
 - [Blog](${SITE}/blog)
+- [Outgrow directory](${SITE}/directory/outgrow): Outgrow.co pricing packages, interactive content features, native integrations, and third-party user scores
 
 ## Other languages
 - Italiano: [Verifica email gratis](${SITE}/it/verifica-email), [pagina iniziale](${SITE}/it), [prezzi](${SITE}/it/prezzi)

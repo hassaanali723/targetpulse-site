@@ -334,6 +334,11 @@ export default function Footer() {
                     API docs
                   </Link>
                 </li>
+                <li>
+                  <Link href="/directory/outgrow" className={linkClass}>
+                    Outgrow directory
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>

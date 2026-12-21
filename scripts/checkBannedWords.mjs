@@ -84,6 +84,13 @@ const files = [
   'app/(en)/bimi-checker/page.tsx',
   'app/(en)/reverse-email-lookup/page.tsx',
   'app/(en)/duplicate-email-remover/page.tsx',
+  'app/(en)/directory/outgrow/page.tsx',
+  'content/blog/outgrow-review.md',
+  'content/blog/what-is-outgrow.md',
+  'content/blog/outgrow-login.md',
+  'content/blog/outgrow-quiz-maker.md',
+  'content/blog/outgrow-google-sheets-integration.md',
+  'content/blog/outgrow-guide.md',
 ]
 
 // Since plan 30 the English copy of these tools lives in strings modules next to
@@ -122,7 +129,8 @@ const sources = [
   ...englishBlocks.filter((f) => fs.existsSync(f)).map((f) => [`${f} (English)`, englishBlock(fs.readFileSync(f, 'utf8'))]),
 ]
 for (const [f, text] of sources) {
-  const content = text.toLowerCase()
+  // Mask Outgrow's official tier name "Essentials" before substring scanning for "essential"
+  const content = text.replace(/\bEssentials\b/g, 'TierPlanName').toLowerCase()
   for (const b of banned) {
     if (content.includes(b)) {
       console.error(`Banned word "${b}" found in ${f}`)

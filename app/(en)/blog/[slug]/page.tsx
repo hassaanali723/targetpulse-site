@@ -52,6 +52,12 @@ const CTA_HEADLINE: Record<string, string> = {
   'how-long-to-warm-up-email-domain': 'Verify your first campaign list before you send',
   'how-to-check-if-email-domain-is-blacklisted': 'Check and protect your sender reputation',
   'how-to-improve-email-deliverability': 'Protect your sender reputation before your next send',
+  'outgrow-review': 'Verify Outgrow quiz leads before sending CRM campaigns',
+  'what-is-outgrow': 'Verify calculator and quiz signups before your next send',
+  'outgrow-login': 'Clean bounced quiz signups from your Outgrow workspace',
+  'outgrow-quiz-maker': 'Stop fake Outgrow quiz emails from harming deliverability',
+  'outgrow-google-sheets-integration': 'Verify Outgrow leads synced into Google Sheets',
+  'outgrow-guide': 'Verify every lead collected from your Outgrow calculators',
 }
 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
