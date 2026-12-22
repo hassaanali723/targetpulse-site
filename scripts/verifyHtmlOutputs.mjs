@@ -43,13 +43,13 @@ const pages = [
   { slug: 'bimi-generator', h1Snippet: 'BIMI Record Generator' },
   { slug: 'spam-word-checker', h1Snippet: 'Spam Word Checker' },
   { slug: 'email-signature-generator', h1Snippet: 'Free Email Signature Generator' },
-  { slug: 'directory/outgrow', h1Snippet: 'Outgrow Pricing 2026' },
-  { slug: 'blog/outgrow-review', h1Snippet: 'Outgrow Review 2026' },
+  { slug: 'directory/outgrow', h1Snippet: 'Outgrow Pricing 2027' },
+  { slug: 'blog/outgrow-review', h1Snippet: 'Outgrow Review 2027' },
   { slug: 'blog/what-is-outgrow', h1Snippet: 'What Is Outgrow?' },
-  { slug: 'blog/outgrow-login', h1Snippet: 'Outgrow Login Guide 2026' },
+  { slug: 'blog/outgrow-login', h1Snippet: 'Outgrow Login Guide 2027' },
   { slug: 'blog/outgrow-quiz-maker', h1Snippet: 'Outgrow Quiz Maker Guide' },
   { slug: 'blog/outgrow-google-sheets-integration', h1Snippet: 'Outgrow Google Sheets Integration' },
-  { slug: 'blog/outgrow-guide', h1Snippet: 'Outgrow Guide 2026' },
+  { slug: 'blog/outgrow-guide', h1Snippet: 'Outgrow Guide 2027' },
 ]
 
 for (const p of pages) {

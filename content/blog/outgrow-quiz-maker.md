@@ -1,10 +1,10 @@
 ---
 title: "Outgrow Quiz Maker Guide: Outcome Quizzes, AI Drafts & Lead Gate"
-seoTitle: "Outgrow Quiz Maker (2026): Formats, Branching Logic & Quiz Features"
+seoTitle: "Outgrow Quiz Maker (2027): Formats, Branching Logic & Quiz Features"
 description: "Learn how to use the Outgrow quiz maker to build Outcome Quizzes, Graded Assessments, AI quizzes, conditional logic, math scoring, and clean lead capture forms."
 slug: outgrow-quiz-maker
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 author: Giggal.ai Team
 keyword: outgrow quiz maker
 image: /blog/covers/outgrow-quiz-maker.webp
@@ -13,7 +13,7 @@ imageAlt: "Outgrow quiz maker guide covering Outcome Quizzes, AI drafts, and lea
 
 Searching for **outgrow quiz** or **outgrow quiz maker** usually comes from marketers trying to replace low-converting PDFs with interactive lead funnels. Inside Outgrow, quizzes are not one rigid template. You choose between Outcome Quizzes, Graded Assessments, eCommerce Product Recommendations, and Polls depending on whether you want personality matching, right-or-wrong scoring, or catalog filtering.
 
-For full pricing tiers and monthly lead caps per quiz package, inspect our [Outgrow pricing 2026 directory](/directory/outgrow). This guide walks through the **outgrow quiz builder interface**, question formats, logic branching, AI drafting, and lead form hygiene.
+For full pricing tiers and monthly lead caps per quiz package, inspect our [Outgrow pricing 2027 directory](/directory/outgrow). This guide walks through the **outgrow quiz builder interface**, question formats, logic branching, AI drafting, and lead form hygiene.
 
 ## Why Marketers Pick Interactive Outgrow Quizzes Over Static Forms
 
@@ -109,7 +109,7 @@ Only Outgrow's top **$600/mo Business** plan includes native email validation in
 - Connect [Outgrow triggers via Zapier](/integrations/zapier/outgrow) or sync quiz submissions through our [Outgrow Google Sheets integration guide](/blog/outgrow-google-sheets-integration).
 - Run batches through [Giggal.ai Bulk Email Verifier](/bulk-email-verifier) (`98.5%` accuracy resolving catch-all and gateway domains, `1,000` free credits on signup) or automate checks using our [email validation API](/email-validation-api).
 
-For buyer reviews and contract cautions before upgrading your quiz plan, inspect our [Outgrow review 2026](/blog/outgrow-review).
+For buyer reviews and contract cautions before upgrading your quiz plan, inspect our [Outgrow review 2027](/blog/outgrow-review).
 
 ## Frequently Asked Questions About Outgrow Quiz Maker
 

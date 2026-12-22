@@ -4,7 +4,7 @@ seoTitle: "What Is Outgrow? Company History, Founders & Interactive Marketing Gu
 description: "Learn what Outgrow (outgrow.co) is, how VenturePact founders Pratham Mittal and Randy Rayess launched it in 2016, its security posture, and how marketing teams use it daily."
 slug: what-is-outgrow
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 author: Giggal.ai Team
 keyword: what is outgrow
 image: /blog/covers/what-is-outgrow.webp
@@ -88,7 +88,7 @@ Enterprise procurement reviews checking **Outgrow company** compliance find clea
 
 Outgrow builds interactive web assets quickly, yet buyers should plan around two architectural limits documented in our [Outgrow contract and billing review](/blog/outgrow-review): standard tiers allow only one native integration per workspace unless expanded via add-on, and built-in email validation lives exclusively on top-tier Business licensing.
 
-Ready to try building? Compare packages on our [Outgrow 2026 pricing page](/directory/outgrow), check our [Outgrow quiz maker guide](/blog/outgrow-quiz-maker), or follow the full [Outgrow onboarding handbook](/blog/outgrow-guide).
+Ready to try building? Compare packages on our [Outgrow 2027 pricing page](/directory/outgrow), check our [Outgrow quiz maker guide](/blog/outgrow-quiz-maker), or follow the full [Outgrow onboarding handbook](/blog/outgrow-guide).
 
 ## Frequently Asked Questions About Outgrow
 

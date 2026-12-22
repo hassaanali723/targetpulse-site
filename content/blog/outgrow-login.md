@@ -1,10 +1,10 @@
 ---
-title: "Outgrow Login Guide 2026: App Sign-In, Code, Social & SAML SSO"
+title: "Outgrow Login Guide 2027: App Sign-In, Code, Social & SAML SSO"
 seoTitle: "Outgrow Login (app.outgrow.co): Sign-In Methods, SSO Setup & Fixes"
 description: "Direct Outgrow login URL (app.outgrow.co/login), step-by-step instructions for email password, Log in with Code, Google/LinkedIn/Facebook social login, Enterprise SAML SSO, and troubleshooting."
 slug: outgrow-login
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 author: Giggal.ai Team
 keyword: outgrow login
 image: /blog/covers/outgrow-login.webp
@@ -62,7 +62,7 @@ If you click **GET STARTED** in the top-right corner of the **outgrow login** sc
 2. Choose a password (minimum 8 characters), enter your company name, and set your Outgrow subdomain URL (`[company].outgrow.us`).
 3. Open your verification inbox and click the activation link. If no message arrives after two minutes, check your spam folder and click **Resend Verification Link** shown inside the dashboard header banner.
 
-No credit card is requested at signup, and new accounts immediately start a 7-day Business-level trial. Check plan limits before day 7 expires on our [Outgrow pricing 2026 directory](/directory/outgrow).
+No credit card is requested at signup, and new accounts immediately start a 7-day Business-level trial. Check plan limits before day 7 expires on our [Outgrow pricing 2027 directory](/directory/outgrow).
 
 ## Troubleshooting Outgrow Login Issues & Account Lockouts
 

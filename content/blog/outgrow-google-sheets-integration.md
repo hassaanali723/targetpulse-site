@@ -1,10 +1,10 @@
 ---
 title: "Outgrow Google Sheets Integration: Native Setup & CRM Sync Guide"
-seoTitle: "Outgrow Google Sheets Integration + HubSpot, Slack & Webhooks (2026)"
+seoTitle: "Outgrow Google Sheets Integration + HubSpot, Slack & Webhooks (2027)"
 description: "Step-by-step Outgrow Google Sheets integration guide covering Google OAuth, Sheet vs Segment sync, Visit Trigger, Limited vs Full field mapping, HubSpot/Slack/Pipedrive, and Giggal verification."
 slug: outgrow-google-sheets-integration
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 author: Giggal.ai Team
 keyword: outgrow google sheets integration
 image: /blog/covers/outgrow-google-sheets-integration.webp
@@ -19,7 +19,7 @@ If you want automated Zapier verification triggers tied straight to Giggal.ai in
 
 Per [Outgrow's official Google Sheets documentation](https://support.outgrow.co/docs/google-sheets-and-outgrow-integration-1), gather four items first so OAuth authorization finishes without errors:
 
-1. An active Outgrow account (see plan limits inside our [Outgrow 2026 pricing directory](/directory/outgrow)).
+1. An active Outgrow account (see plan limits inside our [Outgrow 2027 pricing directory](/directory/outgrow)).
 2. A valid Google account with edit permission on your target spreadsheet.
 3. **One live published Outgrow calculator, quiz, or form** (draft-only pieces cannot test live triggers properly).
 4. A prepared Google Sheet containing clear column headers (such as `Email`, `Full Name`, `Company`, `Quiz Result`, `Budget Estimate`).

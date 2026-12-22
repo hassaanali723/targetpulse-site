@@ -23,14 +23,14 @@ const PAGE_URL = `https://giggal.ai${CANONICAL}`
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Outgrow Pricing 2026, Features, Plans & Independent Directory | Giggal.ai',
+    absolute: 'Outgrow Pricing 2027, Features, Plans & Independent Directory | Giggal.ai',
   },
   description:
     'Outgrow.co pricing packages ($0 to $600/mo annual), feature breakdown, native CRM and Google Sheets integrations, independent G2/Capterra/TrustRadius user scores, and lead email hygiene.',
   alternates: { canonical: CANONICAL },
   openGraph: {
     siteName: 'Giggal.ai',
-    title: 'Outgrow Pricing 2026, Features & Independent Directory',
+    title: 'Outgrow Pricing 2027, Features & Independent Directory',
     description:
       'Verified Outgrow.co plans, billing terms, integrations, pros and cons, and real user review scores from G2, Capterra, TrustRadius, and Trustpilot.',
     url: PAGE_URL,
@@ -40,13 +40,13 @@ export const metadata: Metadata = {
         url: '/images/outgrow/outgrow-pricing-2026-12-21.jpg',
         width: 1280,
         height: 800,
-        alt: 'Outgrow 2026 plans and pricing comparison grid captured on December 21, 2026',
+        alt: 'Outgrow plans and pricing comparison grid captured on December 21, 2026',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Outgrow Pricing 2026, Features & Directory',
+    title: 'Outgrow Pricing 2027, Features & Directory',
     description:
       'Compare every Outgrow package, coupon eligibility, integration tier, and third-party user rating in one reference page.',
     images: ['/images/outgrow/outgrow-pricing-2026-12-21.jpg'],
@@ -57,12 +57,12 @@ const directoryArticleLd: Record<string, unknown> = {
   '@context': 'https://schema.org',
   '@type': 'Article',
   '@id': `${PAGE_URL}#article`,
-  headline: 'Outgrow Pricing 2026, Features, Plans & Independent Directory',
+  headline: 'Outgrow Pricing 2027, Features, Plans & Independent Directory',
   description:
     'Structured product directory for Outgrow (outgrow.co), covering all pricing plans, interactive content builders, integrations, separate pros and cons, and verified third-party user ratings.',
   image: ['https://giggal.ai/images/outgrow/outgrow-pricing-2026-12-21.jpg'],
   datePublished: '2026-12-21',
-  dateModified: '2026-12-21',
+  dateModified: '2026-12-22',
   author: {
     '@type': 'Organization',
     name: 'Giggal.ai',
@@ -114,7 +114,7 @@ const videoObjectLd: Record<string, unknown> = {
 
 const faqs: FaqItem[] = [
   {
-    q: 'Does Outgrow offer a free trial or free package in 2026?',
+    q: 'Does Outgrow offer a free trial or free package in 2027?',
     a: 'Yes. New workspaces receive a 7-day free trial with Business-tier access and no credit card required at signup. Outgrow also lists a Free Forms and Surveys (Basic) custom plan at $0 per month covering 1 content type (Form and Survey), 4 content pieces, 1 user, and up to 1,200 leads per year (100 per month).',
   },
   {
@@ -277,7 +277,7 @@ const USER_RATINGS = [
 
 const CLUSTER_LINKS = [
   {
-    title: 'Outgrow Review 2026: Contracts, Overages & Worth It Check',
+    title: 'Outgrow Review 2027: Contracts, Overages & Worth It Check',
     href: '/blog/outgrow-review',
     summary: 'Deep look at billing renewals, 48-hour cancellation rules, no-refund terms, and buyer fit.',
   },
@@ -340,7 +340,7 @@ export default function OutgrowDirectoryPage() {
         <div className="grid gap-10 lg:grid-cols-12 items-start">
           <div className="lg:col-span-7 space-y-5">
             <h1 className="text-4xl md:text-5xl font-black tracking-tight leading-[1.08] text-slate-900">
-              Outgrow Pricing 2026, Features &amp; Independent Software Directory
+              Outgrow Pricing 2027, Features &amp; Independent Software Directory
             </h1>
             <p className="text-base md:text-lg text-slate-600 leading-relaxed font-medium">
               <strong>Outgrow</strong> (<code className="text-sm font-semibold text-indigo-700">outgrow.co</code>) is a
@@ -353,7 +353,7 @@ export default function OutgrowDirectoryPage() {
                 href="#pricing"
                 className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-3 text-sm font-bold text-white shadow-sm hover:bg-indigo-700 transition"
               >
-                Jump to 2026 Pricing
+                Jump to 2027 Pricing
                 <ArrowRight className="w-4 h-4" />
               </a>
               <Link
@@ -396,7 +396,7 @@ export default function OutgrowDirectoryPage() {
           <a href="#overview" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">Company Facts</a>
           <a href="#builders" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">Interactive Builders</a>
           <a href="#integrations" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">Integrations &amp; Lead Hygiene</a>
-          <a href="#pricing" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">2026 Pricing &amp; Packages</a>
+          <a href="#pricing" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">2027 Pricing &amp; Packages</a>
           <a href="#pros-cons" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">Pros &amp; Cons</a>
           <a href="#ratings" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">User Ratings</a>
           <a href="#guides" className="px-3 py-1.5 rounded-lg hover:bg-slate-100">Outgrow Guides</a>
@@ -570,7 +570,7 @@ export default function OutgrowDirectoryPage() {
       <section id="pricing" className="max-w-6xl mx-auto px-6 py-10 space-y-8">
         <div className="max-w-3xl space-y-3">
           <h2 className="text-2xl md:text-3xl font-extrabold text-slate-900">
-            Outgrow Pricing Official Breakdown (2026 Packages &amp; Discounts)
+            Outgrow Pricing Official Breakdown (2027 Packages &amp; Discounts)
           </h2>
           <p className="text-slate-600 leading-relaxed">
             Outgrow splits packages into Popular Plans and Custom Plans. Annual prepayment discounts listed rates by up

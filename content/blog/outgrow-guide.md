@@ -1,10 +1,10 @@
 ---
-title: "Outgrow Guide 2026: Complete Setup from Signup to WordPress Embed"
-seoTitle: "Outgrow Guide 2026: Calculators, Formulas, WordPress Embeds & CNAME"
+title: "Outgrow Guide 2027: Complete Setup from Signup to WordPress Embed"
+seoTitle: "Outgrow Guide 2027: Calculators, Formulas, WordPress Embeds & CNAME"
 description: "Complete Outgrow.co setup guide walking through 7-day no-card signup, interactive calculator formulas, all 10 webpage embed options, WordPress iloader.js snippets, custom CNAME domains, and lead verification."
 slug: outgrow-guide
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 author: Giggal.ai Team
 keyword: outgrow.co
 image: /blog/covers/outgrow-guide.webp
@@ -13,7 +13,7 @@ imageAlt: "Outgrow setup guide covering interactive calculators, WordPress embed
 
 This complete **Outgrow guide** walks you from initial account creation on `outgrow.co` to publishing a custom interactive calculator or quiz on your own domain, embedding it cleanly in WordPress, tracking conversions, and keeping invalid email addresses out of your follow-up pipeline.
 
-Already familiar with daily workflows and checking commercial terms? Review our [Outgrow pricing 2026 directory](/directory/outgrow) or read our [Outgrow contract and cancellation review](/blog/outgrow-review) first.
+Already familiar with daily workflows and checking commercial terms? Review our [Outgrow pricing 2027 directory](/directory/outgrow) or read our [Outgrow contract and cancellation review](/blog/outgrow-review) first.
 
 ## Step 1: Create Your Workspace & Start the 7-Day Trial
 
