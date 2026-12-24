@@ -2,6 +2,7 @@
 import React from 'react'
 import { Linkedin, Youtube, Facebook, Instagram } from 'lucide-react'
 import Link from 'next/link'
+import { recentArticles } from '@/lib/recentArticles'
 
 // Only profiles that carry the Giggal name. A social href is still text on the
 // page, so a profile on an old handle would put that name in the footer of
@@ -166,6 +167,7 @@ const headingClass = 'text-[11px] font-bold uppercase tracking-[0.16em] text-whi
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
+  const recent = recentArticles('en')
 
   return (
     <footer className="relative bg-slate-900 text-slate-400">
@@ -216,6 +218,20 @@ export default function Footer() {
                   <Icon className="w-4 h-4" />
                 </a>
               ))}
+            </div>
+
+            {/* Recent articles (lib/recentArticles.ts), first in the footer */}
+            <div className="pt-4">
+              <p className={headingClass}>{recent.heading}</p>
+              <ul className="space-y-2.5">
+                {recent.links.map((link) => (
+                  <li key={link.name}>
+                    <Link href={link.href} className={linkClass}>
+                      {link.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
 

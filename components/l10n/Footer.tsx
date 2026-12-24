@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { HREFLANG_CODE } from '@/lib/i18n/clusters'
 import { getStrings, STRINGS, type L10nLocale } from '@/lib/i18n/strings'
 import { gapAfter, colonAfter } from '@/lib/i18n/cjk'
+import { recentArticles } from '@/lib/recentArticles'
 
 const socials = [
   { icon: Linkedin, href: 'https://www.linkedin.com/company/giggal-ai/', label: 'LinkedIn' },
@@ -42,6 +43,7 @@ export default function FooterL10n({ locale }: { locale: L10nLocale }) {
   const s = getStrings(locale)
   const { footer, home } = s
   const currentYear = new Date().getFullYear()
+  const recent = recentArticles(locale)
   const others = (Object.keys(STRINGS) as L10nLocale[]).filter((l) => l !== locale)
 
   return (
@@ -54,7 +56,8 @@ export default function FooterL10n({ locale }: { locale: L10nLocale }) {
             labels are longer than the English ones, so the brand column always
             takes its own row here, leaving the full width to the link columns. */}
         <div className="flex flex-wrap justify-between gap-x-6 gap-y-10 mb-12">
-          <div className="basis-full space-y-4">
+          <div className="basis-full flex flex-wrap justify-between gap-x-10 gap-y-8">
+          <div className="space-y-4">
             <Link href={home} className="inline-flex items-center" aria-label={s.nav.homeAria}>
               <span className="text-2xl font-black tracking-tight leading-none text-white">
                 Gig<span className="brand-wordmark-accent-light">gal.ai</span>
@@ -87,6 +90,22 @@ export default function FooterL10n({ locale }: { locale: L10nLocale }) {
                 </React.Fragment>
               ))}
             </p>
+          </div>
+
+          {/* Recent articles (lib/recentArticles.ts), at the top of the footer */}
+          <div className="shrink-0">
+            <p className={headingClass}>{recent.heading}</p>
+            <ul className="space-y-2.5">
+              {recent.links.map((link) => (
+                <li key={link.name}>
+                  <Link href={link.href} hrefLang={link.localized ? undefined : 'en'} className={linkClass}>
+                    {link.name}
+                    {!link.localized && <ArrowUpRight className="w-3 h-3 opacity-60" />}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
           </div>
 
           <div className="shrink-0">
