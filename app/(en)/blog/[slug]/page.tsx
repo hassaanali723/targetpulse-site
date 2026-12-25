@@ -58,6 +58,12 @@ const CTA_HEADLINE: Record<string, string> = {
   'outgrow-quiz-maker': 'Stop fake Outgrow quiz emails from harming deliverability',
   'outgrow-google-sheets-integration': 'Verify Outgrow leads synced into Google Sheets',
   'outgrow-guide': 'Verify every lead collected from your Outgrow calculators',
+  'mailerlite-review': 'Clean MailerLite subscriber lists before your next send',
+  'what-is-mailerlite': 'Verify imported MailerLite contacts before sending campaigns',
+  'mailerlite-login': 'Clean bounced addresses inside your MailerLite workspace',
+  'mailerlite-automation': 'Stop fake signups from hitting MailerLite automations',
+  'mailerlite-integrations': 'Verify synced MailerLite contacts before they bounce',
+  'mailerlite-guide': 'Clean your list before launching your first MailerLite send',
 }
 
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {

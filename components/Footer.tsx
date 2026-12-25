@@ -355,6 +355,11 @@ export default function Footer() {
                     Outgrow directory
                   </Link>
                 </li>
+                <li>
+                  <Link href="/directory/mailerlite" className={linkClass}>
+                    MailerLite directory
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>

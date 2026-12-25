@@ -97,6 +97,7 @@ export function coreEntries(): SitemapEntry[] {
     { path: '/email-validation-api', lastModified: '2026-10-01' },
     { path: '/mcp', lastModified: '2026-10-16' },
     { path: '/directory/outgrow', lastModified: '2026-12-22', priority: '0.85' },
+    { path: '/directory/mailerlite', lastModified: '2026-12-25', priority: '0.85' },
     // API reference. Kept in the sitemap — the URL set is unchanged from the
     // previous single sitemap, only regrouped.
     { path: '/public/docs', lastModified: '2026-09-13' },

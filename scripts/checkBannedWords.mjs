@@ -91,6 +91,13 @@ const files = [
   'content/blog/outgrow-quiz-maker.md',
   'content/blog/outgrow-google-sheets-integration.md',
   'content/blog/outgrow-guide.md',
+  'app/(en)/directory/mailerlite/page.tsx',
+  'content/blog/mailerlite-review.md',
+  'content/blog/what-is-mailerlite.md',
+  'content/blog/mailerlite-login.md',
+  'content/blog/mailerlite-automation.md',
+  'content/blog/mailerlite-integrations.md',
+  'content/blog/mailerlite-guide.md',
 ]
 
 // Since plan 30 the English copy of these tools lives in strings modules next to

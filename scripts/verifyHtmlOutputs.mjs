@@ -50,6 +50,13 @@ const pages = [
   { slug: 'blog/outgrow-quiz-maker', h1Snippet: 'Outgrow Quiz Maker Guide' },
   { slug: 'blog/outgrow-google-sheets-integration', h1Snippet: 'Outgrow Google Sheets Integration' },
   { slug: 'blog/outgrow-guide', h1Snippet: 'Outgrow Guide 2027' },
+  { slug: 'directory/mailerlite', h1Snippet: 'MailerLite Pricing 2027' },
+  { slug: 'blog/mailerlite-review', h1Snippet: 'MailerLite Review 2027' },
+  { slug: 'blog/what-is-mailerlite', h1Snippet: 'What Is MailerLite?' },
+  { slug: 'blog/mailerlite-login', h1Snippet: 'MailerLite Login Guide 2027' },
+  { slug: 'blog/mailerlite-automation', h1Snippet: 'MailerLite Automation Guide 2027' },
+  { slug: 'blog/mailerlite-integrations', h1Snippet: 'MailerLite Integrations 2027' },
+  { slug: 'blog/mailerlite-guide', h1Snippet: 'MailerLite Guide 2027' },
 ]
 
 for (const p of pages) {

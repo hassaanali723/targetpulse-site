@@ -108,6 +108,7 @@ returns valid or invalid instead of a shrug.
 - [Compare](${SITE}/compare): head-to-head pages for every pair of those verifiers, Giggal included or not
 - [Blog](${SITE}/blog)
 - [Outgrow directory](${SITE}/directory/outgrow): Outgrow.co pricing packages, interactive content features, native integrations, and third-party user scores
+- [MailerLite directory](${SITE}/directory/mailerlite): MailerLite 2027 Free, Comfort, Power, and Enterprise plans, features, pros and cons, and public user ratings
 
 ## Other languages
 - Italiano: [Verifica email gratis](${SITE}/it/verifica-email), [pagina iniziale](${SITE}/it), [prezzi](${SITE}/it/prezzi)
